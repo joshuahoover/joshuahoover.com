@@ -20,7 +20,7 @@ wpLink: "https://joshuahoover.com/way-late-review-mr-mom/"
 
 > I understand that you little guys start out with your woobies and you think they're great... and they are, they are terrific. But pretty soon, a woobie isn't enough. You're out on the street trying to score an electric blanket, or maybe a quilt. And the next thing you know, you're strung out on bedspreads Ken. That's serious.
 
-No one will ever confuse Mr. Mom with great social commentary. We'll save that for Hulk Hogan. No, Mr. Mom delivers laughs in what is now a classic '80s family comedy. Hard to beat. ⭐⭐⭐⭐ *This post is part of my [Way late reviews](http://joshuahoover.com/2011/11/15/way-late-reviews/ "Way late reviews"). Read more reviews [here](http://joshuahoover.com/category/entertainment/movie-review/).* \[youtube width="640" height="360"\]http://www.youtube.com/watch?v=solr1W5idNY\[/youtube\]
+No one will ever confuse Mr. Mom with great social commentary. We'll save that for Hulk Hogan. No, Mr. Mom delivers laughs in what is now a classic '80s family comedy. Hard to beat. ⭐⭐⭐⭐ *This post is part of my [Way late reviews](http://joshuahoover.com/2011/11/15/way-late-reviews/ "Way late reviews"). Read more reviews [here](http://joshuahoover.com/category/entertainment/movie-review/).*
 
 ###### Related articles
 

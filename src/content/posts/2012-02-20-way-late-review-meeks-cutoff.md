@@ -26,5 +26,3 @@ I don't expect a movie that is true to its realistic tone to ever raise the stak
 ⭐⭐⭐
 
 *This post is part of my [Way late reviews](http://joshuahoover.com/2011/11/15/way-late-reviews/ "Way late reviews"). Read more reviews [here](http://joshuahoover.com/category/entertainment/movie-review/).*
-
-\[youtube width="640" height="360"\]http://www.youtube.com/watch?v=5rhNrz2hX\_o\[/youtube\]

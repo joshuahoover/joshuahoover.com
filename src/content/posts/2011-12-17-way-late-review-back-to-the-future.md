@@ -28,5 +28,3 @@ Nostalgia is strange, especially when it comes to movies. When I think of Back t
 ⭐⭐⭐⭐
 
 *This post is part of my [Way late reviews](http://joshuahoover.com/2011/11/15/way-late-reviews/ "Way late reviews"). Read more reviews [here](http://joshuahoover.com/category/entertainment/movie-review/).*
-
-\[youtube width="640" height="360"\]http://www.youtube.com/watch?v=yosuvf7Unmg\[/youtube\]

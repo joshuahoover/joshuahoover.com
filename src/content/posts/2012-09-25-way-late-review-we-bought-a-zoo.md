@@ -27,5 +27,3 @@ We Bought a Zoo is one of those films I could probably pop in and pickup at any 
 ⭐⭐⭐½
 
 *This post is part of my [Way late reviews](http://joshuahoover.com/2011/11/15/way-late-reviews/ "Way late reviews"). Read more reviews [here](http://joshuahoover.com/category/entertainment/movie-review/).*
-
-\[youtube width="640" height="360"\]http://www.youtube.com/watch?v=zUdX47LtXpw\[/youtube\]

@@ -33,5 +33,3 @@ Beauty Day is refreshingly honest. There is a nervous energy about Ralph Zavadil
 ⭐⭐⭐⭐⭐
 
 *This post is part of my [Way late reviews](http://joshuahoover.com/2011/11/15/way-late-reviews/ "Way late reviews"). Read more reviews [here](http://joshuahoover.com/category/entertainment/movie-review/).*
-
-\[vimeo width="520" height="280"\]http://vimeo.com/20169506\[/vimeo\]

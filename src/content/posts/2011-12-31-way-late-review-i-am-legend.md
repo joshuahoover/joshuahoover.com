@@ -28,5 +28,3 @@ I don't want to go into spoilers, but I will say that one surprising complaint I
 ⭐⭐⭐½
 
 *This post is part of my [Way late reviews](http://joshuahoover.com/2011/11/15/way-late-reviews/ "Way late reviews"). Read more reviews [here](http://joshuahoover.com/category/entertainment/movie-review/).*
-
-\[youtube width="640" height="360"\]http://www.youtube.com/watch?v=ewpYq9rgg3w\[/youtube\]

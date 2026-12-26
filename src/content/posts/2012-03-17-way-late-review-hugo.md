@@ -31,5 +31,3 @@ It's hard to imagine a more beautifully shot film than Hugo. Every scene is mast
 ⭐⭐⭐
 
 *This post is part of my [Way late reviews](http://joshuahoover.com/2011/11/15/way-late-reviews/ "Way late reviews"). Read more reviews [here](http://joshuahoover.com/category/entertainment/movie-review/).*
-
-\[youtube width="640" height="360"\]http://www.youtube.com/watch?v=Z5IP-78xH6g\[/youtube\]

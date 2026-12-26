@@ -27,5 +27,3 @@ It's highly doubtful I could ever argue that the good in Rocky IV outweighs the 
 ⭐⭐⭐
 
 *This post is part of my [Way late reviews](http://joshuahoover.com/2011/11/15/way-late-reviews/ "Way late reviews"). Read more reviews [here](http://joshuahoover.com/category/entertainment/movie-review/).*
-
-\[youtube width="640" height="360"\]http://www.youtube.com/watch?v=4\_vBxVpXY6c\[/youtube\]

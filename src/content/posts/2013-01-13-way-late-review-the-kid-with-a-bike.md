@@ -32,5 +32,3 @@ A tight story focusing on a boy who struggles to find real love after his father
 ⭐⭐⭐⭐½
 
 *This post is part of my [Way late reviews](http://joshuahoover.com/2011/11/15/way-late-reviews/ "Way late reviews"). Read more reviews [here](http://joshuahoover.com/category/entertainment/movie-review/).*
-
-\[youtube width="640" height="360"\]http://www.youtube.com/watch?v=5BvQSgr-DPU\[/youtube\]

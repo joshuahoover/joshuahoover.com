@@ -34,5 +34,3 @@ Big Miracle had promise being based on a true and somewhat bizarre story. Filled
 ⭐⭐
 
 *This post is part of my [Way late reviews](http://joshuahoover.com/2011/11/15/way-late-reviews/ "Way late reviews"). Read more reviews [here](http://joshuahoover.com/category/entertainment/movie-review/).*
-
-\[youtube width="640" height="360"\]http://www.youtube.com/watch?v=QKiqttTnUwI\[/youtube\]

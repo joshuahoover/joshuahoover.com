@@ -31,5 +31,3 @@ Unlike its counterparts, Better This World makes the most of its activist focuse
 ⭐⭐⭐⭐⭐
 
 *This post is part of my [Way late reviews](http://joshuahoover.com/2011/11/15/way-late-reviews/ "Way late reviews"). Read more reviews [here](http://joshuahoover.com/category/entertainment/movie-review/).*
-
-\[vimeo width="500" height="281"\]http://vimeo.com/22076812\[/vimeo\]

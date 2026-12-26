@@ -31,5 +31,3 @@ Soul Surfer is enjoyable when you go along for the ride. As long as expectations
 ⭐⭐⭐
 
 *This post is part of my [Way late reviews](http://joshuahoover.com/2011/11/15/way-late-reviews/ "Way late reviews"). Read more reviews [here](http://joshuahoover.com/category/entertainment/movie-review/).*
-
-\[youtube width="640" height="360"\]http://www.youtube.com/watch?v=MWeOjBCi3c4\[/youtube\]

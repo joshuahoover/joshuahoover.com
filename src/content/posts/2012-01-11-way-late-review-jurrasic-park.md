@@ -30,5 +30,3 @@ NOTE: I watched the Blu-ray version this time around. A good but not great looki
 ⭐⭐⭐⭐
 
 *This post is part of my [Way late reviews](http://joshuahoover.com/2011/11/15/way-late-reviews/ "Way late reviews"). Read more reviews [here](http://joshuahoover.com/category/entertainment/movie-review/).*
-
-\[youtube width="640" height="360"\]http://www.youtube.com/watch?v=Bim7RtKXv90\[/youtube\]

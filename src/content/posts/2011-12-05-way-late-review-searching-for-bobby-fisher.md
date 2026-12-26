@@ -43,4 +43,4 @@ Random thoughts as I watched the story progress:
 -   Why doesn't Netflix allow me to use half stars in my ratings?
 -   I like Rudy. I like sappy (sometimes). I still like this movie overall.
 
-⭐⭐⭐½ *This post is part of my [Way late reviews](http://joshuahoover.com/2011/11/15/way-late-reviews/ "Way late reviews"). See more reviews [here](http://joshuahoover.com/category/entertainment/movie-review/).* \[youtube width="640" height="360"\]http://www.youtube.com/watch?v=0pdY47NJv-g\[/youtube\]
+⭐⭐⭐½ *This post is part of my [Way late reviews](http://joshuahoover.com/2011/11/15/way-late-reviews/ "Way late reviews"). See more reviews [here](http://joshuahoover.com/category/entertainment/movie-review/).*

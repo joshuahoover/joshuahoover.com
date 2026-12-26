@@ -31,5 +31,3 @@ Competently made but dull overall, The Notebook desires to be more than just ano
 ⭐⭐
 
 *This post is part of my [Way late reviews](http://joshuahoover.com/2011/11/15/way-late-reviews/ "Way late reviews"). Read more reviews [here](http://joshuahoover.com/category/entertainment/movie-review/).*
-
-\[youtube width="640" height="360"\]http://www.youtube.com/watch?v=3OV\_B1y5IZw\[/youtube\]

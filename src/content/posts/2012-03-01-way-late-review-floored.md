@@ -31,5 +31,3 @@ There is little sympathy in the end for those who find themselves on the way out
 ⭐⭐⭐⭐⭐
 
 *This post is part of my [Way late reviews](http://joshuahoover.com/2011/11/15/way-late-reviews/ "Way late reviews"). Read more reviews [here](http://joshuahoover.com/category/entertainment/movie-review/).*
-
-\[youtube width="640" height="360"\]http://www.youtube.com/watch?v=1nz7hMvBJeg\[/youtube\]

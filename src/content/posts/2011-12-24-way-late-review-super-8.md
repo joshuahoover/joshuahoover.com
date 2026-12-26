@@ -30,5 +30,3 @@ There are moments in Super 8 that are enjoyable. Moments that capture some of th
 ⭐⭐⭐
 
 *This post is part of my [Way late reviews](http://joshuahoover.com/2011/11/15/way-late-reviews/ "Way late reviews"). Read more reviews [here](http://joshuahoover.com/category/entertainment/movie-review/).*
-
-\[youtube width="640" height="360"\]http://www.youtube.com/watch?v=tCRQQCKS7go\[/youtube\]

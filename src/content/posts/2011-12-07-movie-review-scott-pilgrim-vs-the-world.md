@@ -25,5 +25,3 @@ I would dare to give Scott Pilgrim vs. The World a half star if it weren't for t
 ⭐
 
 *This post is part of my [Way late reviews](http://joshuahoover.com/2011/11/15/way-late-reviews/ "Way late reviews"). See more reviews [here](http://joshuahoover.com/category/entertainment/movie-review/).*
-
-\[youtube width="640" height="360"\]http://www.youtube.com/watch?v=A1qaLmfzW3I\[/youtube\]

@@ -29,5 +29,3 @@ The tone never changes throughout, for better or worse. It's a slow burn of a fi
 ⭐⭐⭐⭐½
 
 *This post is part of my [Way late reviews](http://joshuahoover.com/2011/11/15/way-late-reviews/ "Way late reviews"). Read more reviews [here](http://joshuahoover.com/category/entertainment/movie-review/).*
-
-\[youtube width="640" height="360"\]http://www.youtube.com/watch?v=GTfUENx6uRs\[/youtube\]
