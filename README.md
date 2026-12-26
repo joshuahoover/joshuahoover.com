@@ -6,7 +6,7 @@ Personal blog migrated from WordPress to **Astro** and deployed on **Cloudflare*
 
 - Minimalist editorial design with light/dark mode (`prefers-color-scheme` + persistent toggle)
 - Exact WordPress permalink preservation via `permalink` frontmatter
-- Chronological archive (`/archive/`), categories & tags (`/categories/`, `/tags/`), and About page (`/about/`)
+- Chronological archive (`/archive/`), and categories & tags (`/categories/`, `/tags/`)
 - Client-side search powered by **Pagefind** (`/search/`)
 - RSS feed (`/rss.xml`) with automatic `/feed/` → `/rss.xml` redirect
 - XML sitemap (`/sitemap-index.xml`)

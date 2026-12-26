@@ -9,5 +9,4 @@ export const NAV_LINKS = [
 	{ href: '/', label: 'Home' },
 	{ href: '/archive/', label: 'The Archives' },
 	{ href: '/categories/', label: 'Topics' },
-	{ href: '/about/', label: 'About' },
 ] as const;
