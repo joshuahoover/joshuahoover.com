@@ -13,7 +13,7 @@ wpId: 428
 wpSlug: "one-smart-cucumber"
 wpLink: "https://joshuahoover.com/one-smart-cucumber/"
 ---
-I was messing around with some Ruby stuff tonight and was reading up on the [Cucumber](http://cukes.info/ "Cucumber site") project. Cucumber is a [behavior driven development (BDD)](http://dannorth.net/introducing-bdd "Dan North's introducing BDD") testing tool. Anyone who talks to me about user stories knows I'm kind of a stickler on [the value statement](/2008/07/12/so-that/ "My post on the importance of \"so that\" in user stories").  I think I've found a kindred soul in [Aslak Hellesoy](http://blog.aslakhellesoy.com/ "Aslak Hellesoy's blog"), the creator of Cucumber. The following comes from the [Cucumber documentation](http://wiki.github.com/aslakhellesoy/cucumber "Cucumber documentation on GitHub").
+I was messing around with some Ruby stuff tonight and was reading up on the [Cucumber](http://cukes.info/ "Cucumber site") project. Cucumber is a [behavior driven development (BDD)](http://dannorth.net/introducing-bdd "Dan North's introducing BDD") testing tool. Anyone who talks to me about user stories knows I'm kind of a stickler on [the value statement](/so-that/ "My post on the importance of \"so that\" in user stories").  I think I've found a kindred soul in [Aslak Hellesoy](http://blog.aslakhellesoy.com/ "Aslak Hellesoy's blog"), the creator of Cucumber. The following comes from the [Cucumber documentation](http://wiki.github.com/aslakhellesoy/cucumber "Cucumber documentation on GitHub").
 
 > You should discuss the “In order to” part of the feature and [pop the why stack](http://www.theregister.co.uk/2007/06/25/thoughtworks_req_manage/) max 5 times (ask why recursively) until you end up with one of the following business values:
 > 
@@ -21,7 +21,7 @@ I was messing around with some Ruby stuff tonight and was reading up on the [Cuc
 > -   Increase revenue
 > -   Manage cost
 > 
-> If you’re about to implement a feature that doesn’t support one of those values, chances are you’re about to implement a non-valuable feature. Consider tossing it altogether or pushing it down in your backlog. Focus on implementing the MMFs ([Minimum Marketable Features](http://www.softwarebynumbers.org/)) that will yield the most value. Here is an example taken from an IRC chat session in [#cucumber](irc://irc.freenode.net/cucumber):
+> If you’re about to implement a feature that doesn’t support one of those values, chances are you’re about to implement a non-valuable feature. Consider tossing it altogether or pushing it down in your backlog. Focus on implementing the MMFs ([Minimum Marketable Features](http://www.softwarebynumbers.org/)) that will yield the most value. Here is an example taken from an IRC chat session in #cucumber:
 > 
 > ```
 > [5:08pm] Luis_Byclosure: I'm having problems applying the "5 Why" rule, to the feature

@@ -16,7 +16,7 @@ wpId: 3262
 wpSlug: "way-late-review-the-hunger-games"
 wpLink: "https://joshuahoover.com/way-late-review-the-hunger-games/"
 ---
-[![](/images/wp/2012/09/the_hunger_games.jpg "Purchase on Amazon.com")](http://www.amazon.com/gp/product/B0084IG7KC/ref=as_li_ss_il?ie=UTF8&camp=1789&creative=390957&creativeASIN=B0084IG7KC&linkCode=as2&tag=imustbeanacro-20)![](http://www.assoc-amazon.com/e/ir?t=imustbeanacro-20&l=as2&o=1&a=B0084IG7KC)  
+[![](/images/wp/2012/09/the_hunger_games.jpg "Purchase on Amazon.com")](http://www.amazon.com/gp/product/B0084IG7KC/ref=as_li_ss_il?ie=UTF8&camp=1789&creative=390957&creativeASIN=B0084IG7KC&linkCode=as2&tag=imustbeanacro-20)  
 Young adult fiction is popular these days, for better or worse. The young adults who read it, obsess over it and turn out in mass for movies based on the source material aren't always so young. The obsession over and popularity of a series like [The Hunger Games](http://www.imdb.com/title/tt1392170/ "IMDB page") makes it difficult to create a good flick. Fans these days tend to demand a faithfulness to the source or they'll riot, digitally of course, but still. I'm in the envious position of never having read any of the three books. After all, my favorite novel is: I'll wait for the movie. I consider this a blessing when taking in movies based on modern day popular books. I'm more interested in a good film than allegiance to the author's writings.
 
 The story behind the film is not completely original. I won't mention other films which have used similar narratives before because it doesn't matter. It's not unlike those who bemoan the cycle of bands whose only purpose seems to be to reinvent what came before. The complaint is one of, why bother? What is missed is that it may have been done before but not for this audience, not by this set of artists. I view The Hunger Games in a similar manner. The story is an interesting one regardless of its originality or lack thereof.
@@ -35,4 +35,4 @@ There is an unevenness to The Hunger Games, which is at least partially due to t
 
 ⭐⭐⭐½
 
-*This post is part of my [Way late reviews](http://joshuahoover.com/2011/11/15/way-late-reviews/ "Way late reviews"). Read more reviews [here](http://joshuahoover.com/category/entertainment/movie-review/).*
+*This post is part of my [Way late reviews](/way-late-reviews/ "Way late reviews"). Read more reviews [here](/categories/movie-reviews/).*

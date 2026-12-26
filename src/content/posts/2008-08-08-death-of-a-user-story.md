@@ -12,7 +12,7 @@ wpId: 147
 wpSlug: "death-of-a-user-story"
 wpLink: "https://joshuahoover.com/death-of-a-user-story/"
 ---
-In [my last post](/2008/07/12/so-that/ "So That...") I wrote about user stories and how it's easy to write a user story and forget to include the value statement.  Now that we're all writing user stories with value statements, I thought it would be interesting to look at another phenomenon I've seen far too often when it comes to user stories - their death.  Yes, all good things must come to an end, but the way too many user stories die is not fitting. Let's take the example user story from the last post, which was from the Apple iPhone product owner (who am I kidding, [Steve Jobs](http://fakesteve.blogspot.com/ "Fake Steve Jobs - You'll always be my favorite fake")):
+In [my last post](/so-that/ "So That...") I wrote about user stories and how it's easy to write a user story and forget to include the value statement.  Now that we're all writing user stories with value statements, I thought it would be interesting to look at another phenomenon I've seen far too often when it comes to user stories - their death.  Yes, all good things must come to an end, but the way too many user stories die is not fitting. Let's take the example user story from the last post, which was from the Apple iPhone product owner (who am I kidding, [Steve Jobs](http://fakesteve.blogspot.com/ "Fake Steve Jobs - You'll always be my favorite fake")):
 
 > As an iPhone 3G user I want to be able to make VoIP calls over the 3G network in addition to wi-fi so that I can save money by not using my crazy expensive voice minutes.
 

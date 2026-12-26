@@ -16,7 +16,7 @@ wpId: 1968
 wpSlug: "way-late-review-certified-copy"
 wpLink: "https://joshuahoover.com/way-late-review-certified-copy/"
 ---
-[![](http://ws.assoc-amazon.com/widgets/q?_encoding=UTF8&Format=_SL160_&ASIN=B0042AEU6Y&MarketPlace=US&ID=AsinImage&WS=1&tag=imustbeanacro-20&ServiceVersion=20070822 "Purchase on Amazon.com")](http://www.amazon.com/gp/product/B0042AEU6Y/ref=as_li_ss_il?ie=UTF8&tag=imustbeanacro-20&linkCode=as2&camp=1789&creative=390957&creativeASIN=B0042AEU6Y)![](http://www.assoc-amazon.com/e/ir?t=imustbeanacro-20&l=as2&o=1&a=B0042AEU6Y)I'm still processing what [Certified Copy](http://www.imdb.com/title/tt1020773/ "IMDB page") is about exactly. The film centers on a man and a woman who meet in Tuscany. From the start we're unsure whether there is or was a romantic relationship between them or not. At times it feels as though they are antagonizing strangers. Other times they seem the closest of friends, those who know one another so well that they know what to say and do to provoke the other as well as subside any anger that was provoked.
+I'm still processing what [Certified Copy](http://www.imdb.com/title/tt1020773/ "IMDB page") is about exactly. The film centers on a man and a woman who meet in Tuscany. From the start we're unsure whether there is or was a romantic relationship between them or not. At times it feels as though they are antagonizing strangers. Other times they seem the closest of friends, those who know one another so well that they know what to say and do to provoke the other as well as subside any anger that was provoked.
 
 The gentleman is James Miller (William Shimell), an author who has just published a book on the value of a copy of art versus the original. The lady is Elle (Juliette Binoche), a mother of an 11-year old son. We learn that Elle is originally from France. She speaks Italian, English, and French. James is English. We learn that he speaks French in addition to his native language. It may seem odd to note the languages spoken by the lead characters. I find it odd too. But, when the movie switches between all three languages, even as the characters are in deep discussion with one another it's hard not to notice and not mention.
 
@@ -26,4 +26,4 @@ To speculate further on the relationship status of Elle and James is to ruin muc
 
 ⭐⭐⭐⭐
 
-*This post is part of my [Way late reviews](http://joshuahoover.com/2011/11/15/way-late-reviews/ "Way late reviews"). Read more reviews [here](http://joshuahoover.com/category/entertainment/movie-review/).*
+*This post is part of my [Way late reviews](/way-late-reviews/ "Way late reviews"). Read more reviews [here](/categories/movie-reviews/).*

@@ -16,7 +16,7 @@ wpId: 2386
 wpSlug: "way-late-review-project-nim"
 wpLink: "https://joshuahoover.com/way-late-review-project-nim/"
 ---
-[![](http://ws.assoc-amazon.com/widgets/q?_encoding=UTF8&Format=_SL160_&ASIN=B006DBY6GE&MarketPlace=US&ID=AsinImage&WS=1&tag=imustbeanacro-20&ServiceVersion=20070822 "Purchase on Amazon.com")](http://www.amazon.com/gp/product/B006DBY6GE/ref=as_li_ss_il?ie=UTF8&tag=imustbeanacro-20&linkCode=as2&camp=1789&creative=390957&creativeASIN=B006DBY6GE)![](http://www.assoc-amazon.com/e/ir?t=imustbeanacro-20&l=as2&o=1&a=B006DBY6GE)If the story of a chimp raised by humans told in [Project Nim](http://www.imdb.com/title/tt1814836/ "IMDB page") sounds vaguely familiar to the blockbuster [Rise of the Planet of the Apes](http://joshuahoover.com/2012/01/14/way-late-review-rise-of-the-planet-of-the-apes/ "Way late review: Rise of the Planet of the Apes"), there's a good reason for that. The screenwriters for Rise were well aware of Nim, the chimp whom scientists wanted to see if they could teach sign language as he was raised like a human. Spoiler: Project Nim does not end with an ape uprising that culminates in one terrific battle on the Golden Gate bridge.
+If the story of a chimp raised by humans told in [Project Nim](http://www.imdb.com/title/tt1814836/ "IMDB page") sounds vaguely familiar to the blockbuster [Rise of the Planet of the Apes](/way-late-review-rise-of-the-planet-of-the-apes/ "Way late review: Rise of the Planet of the Apes"), there's a good reason for that. The screenwriters for Rise were well aware of Nim, the chimp whom scientists wanted to see if they could teach sign language as he was raised like a human. Spoiler: Project Nim does not end with an ape uprising that culminates in one terrific battle on the Golden Gate bridge.
 
 Why some people are willing participants in documentaries, at times offering unbelievable access into their lives, can be mind boggling. Project Nim has no shortage of those who baffle with their willingness to document their involvement in the pseudo-science they practiced on Nim - Nim Chimpsky if we want to get formal.
 
@@ -34,4 +34,4 @@ Final thought: Is that one of the most hideous looking DVD covers of all time?
 
 ⭐⭐⭐⭐
 
-*This post is part of my [Way late reviews](http://joshuahoover.com/2011/11/15/way-late-reviews/ "Way late reviews"). Read more reviews [here](http://joshuahoover.com/category/entertainment/movie-review/).*
+*This post is part of my [Way late reviews](/way-late-reviews/ "Way late reviews"). Read more reviews [here](/categories/movie-reviews/).*

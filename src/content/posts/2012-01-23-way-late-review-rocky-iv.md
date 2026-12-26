@@ -16,7 +16,7 @@ wpId: 1811
 wpSlug: "way-late-review-rocky-iv"
 wpLink: "https://joshuahoover.com/way-late-review-rocky-iv/"
 ---
-[![](http://ws.assoc-amazon.com/widgets/q?_encoding=UTF8&Format=_SL160_&ASIN=B003YF9PWW&MarketPlace=US&ID=AsinImage&WS=1&tag=imustbeanacro-20&ServiceVersion=20070822 "Purchase on Amazon.com")](http://www.amazon.com/gp/product/B003YF9PWW/ref=as_li_ss_il?ie=UTF8&tag=imustbeanacro-20&linkCode=as2&camp=1789&creative=390957&creativeASIN=B003YF9PWW)![](http://www.assoc-amazon.com/e/ir?t=imustbeanacro-20&l=as2&o=1&a=B003YF9PWW)Some might say there was no need for [Rocky IV](http://www.imdb.com/title/tt0089927/ "IMDB page") to be made. Maybe. But remember, America needed Rocky IV to be made. The WORLD needed Rocky IV to be made. The US was in the midst of a cold war with the Soviet Union. Without Rocky there to remind us that good triumphs evil, nature defeats man made anything, and we can all change for the better, where might the world be today? A nuclear winter, that's where. And we all have Rocky IV to thank for saving us from that doomsday.
+Some might say there was no need for [Rocky IV](http://www.imdb.com/title/tt0089927/ "IMDB page") to be made. Maybe. But remember, America needed Rocky IV to be made. The WORLD needed Rocky IV to be made. The US was in the midst of a cold war with the Soviet Union. Without Rocky there to remind us that good triumphs evil, nature defeats man made anything, and we can all change for the better, where might the world be today? A nuclear winter, that's where. And we all have Rocky IV to thank for saving us from that doomsday.
 
 There are so many things to **not** love about the fourth installment in the series. There is the robot Paulie receives for his birthday. Then there is James Brown and a circus of performers giving the intro to the exhibition fight between Apollo Creed (Carl Weathers) and Drago (Dolph Lundgren). Speaking of Drago - there's him. He's oiled up more than any boxer ever displayed in a Rocky film. He has about four lines in the entire movie and one could argue (strongly) they were four too many. Possibly the most dreadful part of Rocky IV comes in between Creed's funeral and Rocky's match with Drago - a long montage of clips from the past three films. It's one of the laziest maneuvers a film can make.
 
@@ -26,4 +26,4 @@ It's highly doubtful I could ever argue that the good in Rocky IV outweighs the 
 
 ⭐⭐⭐
 
-*This post is part of my [Way late reviews](http://joshuahoover.com/2011/11/15/way-late-reviews/ "Way late reviews"). Read more reviews [here](http://joshuahoover.com/category/entertainment/movie-review/).*
+*This post is part of my [Way late reviews](/way-late-reviews/ "Way late reviews"). Read more reviews [here](/categories/movie-reviews/).*

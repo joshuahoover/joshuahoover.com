@@ -16,7 +16,7 @@ wpId: 2661
 wpSlug: "way-late-review-courage-under-fire"
 wpLink: "https://joshuahoover.com/way-late-review-courage-under-fire/"
 ---
-[![](/images/wp/2012/06/courage_under_fire.jpg "Purchase on Amazon.com")](http://www.amazon.com/gp/product/B000K0YLMI/ref=as_li_ss_il?ie=UTF8&tag=imustbeanacro-20&linkCode=as2&camp=1789&creative=390957&creativeASIN=B000K0YLMI)![](http://www.assoc-amazon.com/e/ir?t=imustbeanacro-20&l=as2&o=1&a=B000K0YLMI)Hollywood should thank George Bush for the war in Iraq. I think the wars there alone have provided no shortage of feature length films and documentaries - some them are even above average. Burn. The temptation is too great for most to politicize the war, no matter their political leanings. Instead of telling good stories we get messages blasted at us, most often times painfully simplistic messages that only serve the purpose to rally one side of the political aisle. Thankfully, [Courage Under Fire](http://www.imdb.com/title/tt0115956/ "IMDB page") does not fall into the trap.
+[![](/images/wp/2012/06/courage_under_fire.jpg "Purchase on Amazon.com")](http://www.amazon.com/gp/product/B000K0YLMI/ref=as_li_ss_il?ie=UTF8&tag=imustbeanacro-20&linkCode=as2&camp=1789&creative=390957&creativeASIN=B000K0YLMI)Hollywood should thank George Bush for the war in Iraq. I think the wars there alone have provided no shortage of feature length films and documentaries - some them are even above average. Burn. The temptation is too great for most to politicize the war, no matter their political leanings. Instead of telling good stories we get messages blasted at us, most often times painfully simplistic messages that only serve the purpose to rally one side of the political aisle. Thankfully, [Courage Under Fire](http://www.imdb.com/title/tt0115956/ "IMDB page") does not fall into the trap.
 
 Lt. Col. Nathaniel Serling (Denzel Washington) is in charge of an investigation to confirm Capt. Karen Walden's (Meg Ryan) worthiness of the Congressional Medal of Honor. Serling is no stranger to these investigations, nor the medals. He was in Iraq leading a brigade of tanks which resulted in friendly fire that killed one of Serling's close friends. The Army helped Serling see the truth in the matter and the potential problem disappeared. Except it didn't disappear for Serling or the parents of the man who was killed. Serling couldn't clear his conscience and the parents wanted straight answers about their son's death.
 
@@ -32,4 +32,4 @@ The ending is a bit too nicely wrapped up for my tastes. The movie has a fairly 
 
 ⭐⭐⭐⭐
 
-*This post is part of my [Way late reviews](http://joshuahoover.com/2011/11/15/way-late-reviews/ "Way late reviews"). Read more reviews [here](http://joshuahoover.com/category/entertainment/movie-review/).*
+*This post is part of my [Way late reviews](/way-late-reviews/ "Way late reviews"). Read more reviews [here](/categories/movie-reviews/).*

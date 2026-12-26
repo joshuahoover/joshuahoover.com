@@ -16,7 +16,7 @@ wpId: 2025
 wpSlug: "way-late-review-best-worse-movie"
 wpLink: "https://joshuahoover.com/way-late-review-best-worse-movie/"
 ---
-[![](http://ws.assoc-amazon.com/widgets/q?_encoding=UTF8&Format=_SL160_&ASIN=B003X3BYHE&MarketPlace=US&ID=AsinImage&WS=1&tag=imustbeanacro-20&ServiceVersion=20070822 "Purchase on Amazon.com")](http://www.amazon.com/gp/product/B003X3BYHE/ref=as_li_ss_il?ie=UTF8&tag=imustbeanacro-20&linkCode=as2&camp=1789&creative=390957&creativeASIN=B003X3BYHE)![](http://www.assoc-amazon.com/e/ir?t=imustbeanacro-20&l=as2&o=1&a=B003X3BYHE)Is it any less bold to claim that you've made the worst movie ever or that you've made the best? Both are relative claims and hold little validity either way. Troll 2, the focus of the documentary [Best Worse Movie](http://www.imdb.com/title/tt1144539/ "IMDB page"), is said to be the worst movie ever. The zero (or near zero) scores on [Rotten Tomatoes](http://www.rottentomatoes.com/m/troll-2/ "0% score for Troll 2") and [IMDB](http://www.imdb.com/title/tt0105643/ "Low IMDB score") add credibility.
+Is it any less bold to claim that you've made the worst movie ever or that you've made the best? Both are relative claims and hold little validity either way. Troll 2, the focus of the documentary [Best Worse Movie](http://www.imdb.com/title/tt1144539/ "IMDB page"), is said to be the worst movie ever. The zero (or near zero) scores on [Rotten Tomatoes](http://www.rottentomatoes.com/m/troll-2/ "0% score for Troll 2") and [IMDB](http://www.imdb.com/title/tt0105643/ "Low IMDB score") add credibility.
 
 Michael Stephenson was one of the child stars in the film and he leads the direction of the documentary. His quest is to dig deeper into the how and why Troll 2 got made and the growing cult status of the film. In order to do all this he seeks out his fellow cast members and director. Stephenson latches onto George Hardy who played the father in the 1990 film. Hardy is a likeable guy from the first moment we meet him. His charisma jumps off the screen. Hardy is a dentist. He had dreams of once becoming a movie star which is the reason he ended up starring in Troll 2. We learn that Hardy has long since given up the acting dream and has replaced it with life as a dentist. He seems to enjoy the work and the people. He even goes out of his way to perform dental work free of charge for children in low income families. While Troll 2 is the theme of the doc, Hardy is its heart and soul.
 
@@ -30,4 +30,4 @@ Not even close to the worst documentary ever, Best Worse Movie gives some intere
 
 ⭐⭐⭐
 
-*This post is part of my [Way late reviews](http://joshuahoover.com/2011/11/15/way-late-reviews/ "Way late reviews"). Read more reviews [here](http://joshuahoover.com/category/entertainment/movie-review/).*
+*This post is part of my [Way late reviews](/way-late-reviews/ "Way late reviews"). Read more reviews [here](/categories/movie-reviews/).*

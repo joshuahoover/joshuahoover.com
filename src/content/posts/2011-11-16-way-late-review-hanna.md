@@ -16,7 +16,7 @@ wpId: 1039
 wpSlug: "way-late-review-hanna"
 wpLink: "https://joshuahoover.com/way-late-review-hanna/"
 ---
-[![](http://ws.assoc-amazon.com/widgets/q?_encoding=UTF8&Format=_SL160_&ASIN=B005CMSDKA&MarketPlace=US&ID=AsinImage&WS=1&tag=imustbeanacro-20&ServiceVersion=20070822 "Purchase on Amazon.com")](http://www.amazon.com/gp/product/B005CMSDKA/ref=as_li_ss_il?ie=UTF8&tag=imustbeanacro-20&linkCode=as2&camp=217145&creative=399373&creativeASIN=B005CMSDKA) [Hanna](http://www.imdb.com/title/tt0993842/ "IMDB page") is part Bourne, part modern day fairy tale. It is more interested in sights, sounds, and odd characters than intricate plot development. The narrative holds together just as long as you don't spend too much time thinking about the details.
+ [Hanna](http://www.imdb.com/title/tt0993842/ "IMDB page") is part Bourne, part modern day fairy tale. It is more interested in sights, sounds, and odd characters than intricate plot development. The narrative holds together just as long as you don't spend too much time thinking about the details.
 
 Straight from the movie synopsis: Hanna (Saoirse Ronan) is a teenager raised and trained by her father (Eric Bana), an ex-CIA operative, to become a highly skilled assassin. But when she's sent on a deadly mission across Europe, Hanna takes to an English family and starts longing for a normal life.
 
@@ -28,4 +28,4 @@ Hanna was entertaining throughout, avoiding the temptation to add unwieldy plot 
 
 ⭐⭐⭐⭐½
 
-*This post is part of my [Way late reviews](http://joshuahoover.com/2011/11/15/way-late-reviews/ "Way late reviews"). Read more reviews [here](http://joshuahoover.com/category/entertainment/movie-review/).*
+*This post is part of my [Way late reviews](/way-late-reviews/ "Way late reviews"). Read more reviews [here](/categories/movie-reviews/).*

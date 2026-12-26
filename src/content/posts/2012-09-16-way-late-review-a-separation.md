@@ -16,7 +16,7 @@ wpId: 3188
 wpSlug: "way-late-review-a-separation"
 wpLink: "https://joshuahoover.com/way-late-review-a-separation/"
 ---
-[![](/images/wp/2012/09/a_separation.jpg "Purchase on Amazon.com")](http://www.amazon.com/gp/product/B005LAIIIK/ref=as_li_ss_il?ie=UTF8&camp=1789&creative=390957&creativeASIN=B005LAIIIK&linkCode=as2&tag=imustbeanacro-20)![](http://www.assoc-amazon.com/e/ir?t=imustbeanacro-20&l=as2&o=1&a=B005LAIIIK)Films set in a different culture than your own can be challenging. What is familiar to those entrenched in the culture can seem odd to those looking from the outside in. The outsider views the film from one angle while those on the inside may see it quite different. Enter [A Separation](http://www.imdb.com/title/tt1832382/ "IMDB page"), an Iranian film set in modern day Iran and me set in modern day USA.
+[![](/images/wp/2012/09/a_separation.jpg "Purchase on Amazon.com")](http://www.amazon.com/gp/product/B005LAIIIK/ref=as_li_ss_il?ie=UTF8&camp=1789&creative=390957&creativeASIN=B005LAIIIK&linkCode=as2&tag=imustbeanacro-20)Films set in a different culture than your own can be challenging. What is familiar to those entrenched in the culture can seem odd to those looking from the outside in. The outsider views the film from one angle while those on the inside may see it quite different. Enter [A Separation](http://www.imdb.com/title/tt1832382/ "IMDB page"), an Iranian film set in modern day Iran and me set in modern day USA.
 
 Nader (Peyman Moadi) and Simin (Leila Hatami) are husband and wife. How long they will be married is in question from the first scene. Shot from the view of the judges chair, Simin pleads with the judge to grant her a divorce since she claims her husband agreed to leave the country with her over a year ago. The paperwork is done and now he won't leave. Nader says he can't leave his father, who suffers from the later stages of Alzheimer's. He also won't give permission for Simin to take their daughter Termeh (Sarina Farhadi) with her. Simin argues that his father doesn't even know who Nader is anymore so there is no difference in who takes care of him. Not the most sensitive argument ever made. The dialogue flies fast and furious as one might expect under such conditions. Keeping up with the sub-titles can be a challenge.
 
@@ -28,4 +28,4 @@ An exhausting film, but in a good way. A Separation tells what would appear to b
 
 ⭐⭐⭐⭐
 
-*This post is part of my [Way late reviews](http://joshuahoover.com/2011/11/15/way-late-reviews/ "Way late reviews"). Read more reviews [here](http://joshuahoover.com/category/entertainment/movie-review/).*
+*This post is part of my [Way late reviews](/way-late-reviews/ "Way late reviews"). Read more reviews [here](/categories/movie-reviews/).*

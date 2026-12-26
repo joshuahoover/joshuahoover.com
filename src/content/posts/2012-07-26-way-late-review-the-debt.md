@@ -15,7 +15,7 @@ wpId: 3016
 wpSlug: "way-late-review-the-debt"
 wpLink: "https://joshuahoover.com/way-late-review-the-debt/"
 ---
-[![](/images/wp/2012/07/the_debt.jpg "Purchase on Amazon.com")](http://www.amazon.com/gp/product/B003Y5H4YI/ref=as_li_ss_il?ie=UTF8&tag=imustbeanacro-20&linkCode=as2&camp=1789&creative=390957&creativeASIN=B003Y5H4YI)![](http://www.assoc-amazon.com/e/ir?t=imustbeanacro-20&l=as2&o=1&a=B003Y5H4YI)The horror committed by the Nazis during WWII has provided no shortage of stories. As more true stories from that troubling time are told via Hollywood there is now an allure to tell fictional stories based on some loose version of that era. [The Debt](http://www.imdb.com/title/tt1226753/ "IMDB page") does its part as a film about a former Mossad intelligence agent reliving her mission to capture a Nazi war criminal. The screenplay is not based on a true story, instead it takes some horrific facts from WWII and the perpetrators and creates a smart thriller.
+[![](/images/wp/2012/07/the_debt.jpg "Purchase on Amazon.com")](http://www.amazon.com/gp/product/B003Y5H4YI/ref=as_li_ss_il?ie=UTF8&tag=imustbeanacro-20&linkCode=as2&camp=1789&creative=390957&creativeASIN=B003Y5H4YI)The horror committed by the Nazis during WWII has provided no shortage of stories. As more true stories from that troubling time are told via Hollywood there is now an allure to tell fictional stories based on some loose version of that era. [The Debt](http://www.imdb.com/title/tt1226753/ "IMDB page") does its part as a film about a former Mossad intelligence agent reliving her mission to capture a Nazi war criminal. The screenplay is not based on a true story, instead it takes some horrific facts from WWII and the perpetrators and creates a smart thriller.
 
 Rachel Singer (Helen Mirren) is legend in Israel. Her daughter recently published a book retelling the events that made mom a hero to her people. In 1965 Singer joined two other agents in a mission to capture and bring back to Israel Nazi war criminal Dieter Vogel (Jesper Christensen), aka "The Surgeon of Birkenau". Vogel is based on the real life Nazi concentration camp doctor, Josef Mengele, a man who did monstrous experiments on camp inmates.
 
@@ -29,4 +29,4 @@ An uneasy thriller that feels like the initial premise could be based on a true 
 
 ⭐⭐⭐⭐
 
-*This post is part of my [Way late reviews](http://joshuahoover.com/2011/11/15/way-late-reviews/ "Way late reviews"). Read more reviews [here](http://joshuahoover.com/category/entertainment/movie-review/).*
+*This post is part of my [Way late reviews](/way-late-reviews/ "Way late reviews"). Read more reviews [here](/categories/movie-reviews/).*

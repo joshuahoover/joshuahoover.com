@@ -16,7 +16,7 @@ wpId: 2412
 wpSlug: "way-late-review-being-elmo"
 wpLink: "https://joshuahoover.com/way-late-review-being-elmo/"
 ---
-[![](http://ws.assoc-amazon.com/widgets/q?_encoding=UTF8&Format=_SL160_&ASIN=B0064NLPV0&MarketPlace=US&ID=AsinImage&WS=1&tag=imustbeanacro-20&ServiceVersion=20070822 "Purchase on Amazon.com")](http://www.amazon.com/gp/product/B0064NLPV0/ref=as_li_ss_il?ie=UTF8&tag=imustbeanacro-20&linkCode=as2&camp=1789&creative=390957&creativeASIN=B0064NLPV0)![](http://www.assoc-amazon.com/e/ir?t=imustbeanacro-20&l=as2&o=1&a=B0064NLPV0)It's Elmo's world, we only get to watch it. That's until [Being Elmo](http://www.imdb.com/title/tt1787660/ "IMDB page") exposes the red furry one's diabolic plans to rule the world! OK, so maybe the documentary Being Elmo isn't anything like that. Part of me wishes it was or at least dared to take a bizarre twist in the third act in that direction.
+It's Elmo's world, we only get to watch it. That's until [Being Elmo](http://www.imdb.com/title/tt1787660/ "IMDB page") exposes the red furry one's diabolic plans to rule the world! OK, so maybe the documentary Being Elmo isn't anything like that. Part of me wishes it was or at least dared to take a bizarre twist in the third act in that direction.
 
 Kevin Clash is the gentle giant behind the most beloved character on Sesame Street. (Wait, did I just start a controversy with that statement? Fight amongst yourselves Big Bird, Cookie Monster, and Count fans.) His story is one of the outsider whose obsession is the world of puppetry. From a very early age Clash has been infatuated with the worlds Jim Henson and Frank Oz managed to create on television and the big screen. His keen interest moves from curiosity to making his own puppets and performing wherever he can. Mind you, Clash is doing this in Baltimore, not the suburbs of southern Cal. Despite ridicule from his peers, Clash continues to pursue his passion. Before long he gets a chance to star in a local TV show using all his own handmade puppets.
 
@@ -30,4 +30,4 @@ The highest notes of Being Elmo are fantastic. The sincerity cannot be missed an
 
 ⭐⭐⭐½
 
-*This post is part of my [Way late reviews](http://joshuahoover.com/2011/11/15/way-late-reviews/ "Way late reviews"). Read more reviews [here](http://joshuahoover.com/category/entertainment/movie-review/).*
+*This post is part of my [Way late reviews](/way-late-reviews/ "Way late reviews"). Read more reviews [here](/categories/movie-reviews/).*

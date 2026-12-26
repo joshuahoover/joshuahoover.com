@@ -16,7 +16,7 @@ wpId: 2049
 wpSlug: "way-late-review-bill-cunningham-new-york"
 wpLink: "https://joshuahoover.com/way-late-review-bill-cunningham-new-york/"
 ---
-[![](http://ws.assoc-amazon.com/widgets/q?_encoding=UTF8&Format=_SL160_&ASIN=B0050I975Q&MarketPlace=US&ID=AsinImage&WS=1&tag=imustbeanacro-20&ServiceVersion=20070822 "Purchase on Amazon.com")](http://www.amazon.com/gp/product/B0050I975Q/ref=as_li_ss_il?ie=UTF8&tag=imustbeanacro-20&linkCode=as2&camp=1789&creative=390957&creativeASIN=B0050I975Q)![](http://www.assoc-amazon.com/e/ir?t=imustbeanacro-20&l=as2&o=1&a=B0050I975Q)Fashion and the industry that revolves around it are not my forte. Therefore it might come as a surprise that I enjoyed [Bill Cunningham New York](http://www.imdb.com/title/tt1621444/ "IMDB page"), a documentary that centers on an 80-year-old photographer who captures what people are wearing in New York City. While fashion is Bill's obsession, the director (Richard Press) obsesses over digging a bit deeper and seeing what makes this man, far past the typical age of retirement, so aggressively pursue his trade.
+Fashion and the industry that revolves around it are not my forte. Therefore it might come as a surprise that I enjoyed [Bill Cunningham New York](http://www.imdb.com/title/tt1621444/ "IMDB page"), a documentary that centers on an 80-year-old photographer who captures what people are wearing in New York City. While fashion is Bill's obsession, the director (Richard Press) obsesses over digging a bit deeper and seeing what makes this man, far past the typical age of retirement, so aggressively pursue his trade.
 
 Much of the doc is spent with Cunningham doing his thing. He pedals his bike around town until he finds a spot he wants to shoot. Then he takes out his trusty 35mm camera and begins to take shots of those on the street wearing things he finds interesting. The end result ends up in The New York Times. In addition to shooting on the street, Bill also attends some of the swankiest parties in town. While paparazzi would likely kill to have his access, Bill is oblivious to the celebrities. His sole focus is on what people are wearing. If it's interesting, he shoots. If it's not, he doesn't bother to pretend he cares one bit. He doesn't waste the film.
 
@@ -34,4 +34,4 @@ Bill Cunningham New York offers a glimpse into the world of a man who does what 
 
 ⭐⭐⭐½
 
-*This post is part of my [Way late reviews](http://joshuahoover.com/2011/11/15/way-late-reviews/ "Way late reviews"). Read more reviews [here](http://joshuahoover.com/category/entertainment/movie-review/).*
+*This post is part of my [Way late reviews](/way-late-reviews/ "Way late reviews"). Read more reviews [here](/categories/movie-reviews/).*

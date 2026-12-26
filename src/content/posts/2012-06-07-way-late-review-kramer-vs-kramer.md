@@ -16,7 +16,7 @@ wpId: 2669
 wpSlug: "way-late-review-kramer-vs-kramer"
 wpLink: "https://joshuahoover.com/way-late-review-kramer-vs-kramer/"
 ---
-[![](/images/wp/2012/06/kramer_vs_kramer.jpg "Purchase on Amazon.com")](http://www.amazon.com/gp/product/B001MVYUQ6/ref=as_li_ss_il?ie=UTF8&tag=imustbeanacro-20&linkCode=as2&camp=1789&creative=390957&creativeASIN=B001MVYUQ6)![](http://www.assoc-amazon.com/e/ir?t=imustbeanacro-20&l=as2&o=1&a=B001MVYUQ6)Dustin Hoffman is short. He's really short. In [Kramer vs. Kramer](http://www.imdb.com/title/tt0079417/ "IMDB page") he has a six year old son and it looks as though his son will be hovering over dad within a year max. Too bad height doesn't determine one's acting chops. Otherwise I'd be a decent actor. Hoffman puts on one of his finest performances in the 1979 Oscar winner. He wins a little gold trophy as does his counterpart, Meryl Streep. Not bad, and all in a film where melodrama could easily trump the natural drama in which a barely there father becomes an only parent overnight thanks to his wife walking out on him and his son.
+[![](/images/wp/2012/06/kramer_vs_kramer.jpg "Purchase on Amazon.com")](http://www.amazon.com/gp/product/B001MVYUQ6/ref=as_li_ss_il?ie=UTF8&tag=imustbeanacro-20&linkCode=as2&camp=1789&creative=390957&creativeASIN=B001MVYUQ6)Dustin Hoffman is short. He's really short. In [Kramer vs. Kramer](http://www.imdb.com/title/tt0079417/ "IMDB page") he has a six year old son and it looks as though his son will be hovering over dad within a year max. Too bad height doesn't determine one's acting chops. Otherwise I'd be a decent actor. Hoffman puts on one of his finest performances in the 1979 Oscar winner. He wins a little gold trophy as does his counterpart, Meryl Streep. Not bad, and all in a film where melodrama could easily trump the natural drama in which a barely there father becomes an only parent overnight thanks to his wife walking out on him and his son.
 
 Ted (Dustin Hoffman) is making his way up the corporate ladder at an advertising firm. He's landing and managing ever larger accounts. Meanwhile his wife, Joanna (Meryl Streep), and son, Billy (Justin Henry), hardly make it on the ad man's radar. Joanna decides she's had enough and abruptly walks out on her husband and child. Ted is convinced this is an irrational act committed in anger, she'll be back in a matter of hours. She never shows and Ted begins to realize what life is like as a single parent.
 
@@ -30,4 +30,4 @@ If you're feeling down about your own parenting, want to watch two of the finest
 
 ⭐⭐⭐⭐⭐
 
-*This post is part of my [Way late reviews](http://joshuahoover.com/2011/11/15/way-late-reviews/ "Way late reviews"). Read more reviews [here](http://joshuahoover.com/category/entertainment/movie-review/).*
+*This post is part of my [Way late reviews](/way-late-reviews/ "Way late reviews"). Read more reviews [here](/categories/movie-reviews/).*

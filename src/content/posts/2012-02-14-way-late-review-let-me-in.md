@@ -15,7 +15,7 @@ wpId: 2119
 wpSlug: "way-late-review-let-me-in"
 wpLink: "https://joshuahoover.com/way-late-review-let-me-in/"
 ---
-[![](http://ws.assoc-amazon.com/widgets/q?_encoding=UTF8&Format=_SL160_&ASIN=B003EYVXUU&MarketPlace=US&ID=AsinImage&WS=1&tag=imustbeanacro-20&ServiceVersion=20070822 "Purchase on Amazon.com")](http://www.amazon.com/gp/product/B003EYVXUU/ref=as_li_ss_il?ie=UTF8&tag=imustbeanacro-20&linkCode=as2&camp=1789&creative=390957&creativeASIN=B003EYVXUU)![](http://www.assoc-amazon.com/e/ir?t=imustbeanacro-20&l=as2&o=1&a=B003EYVXUU)For those looking for an exciting horror film, [Let Me In](http://www.imdb.com/title/tt1228987/ "IMDB page") is almost sure to disappoint. It's not that there aren't moments of suspense or gore, but it is a much quieter film. Almost meditative in its telling of the story of a lonely boy who finds solace in a young female vampire.
+For those looking for an exciting horror film, [Let Me In](http://www.imdb.com/title/tt1228987/ "IMDB page") is almost sure to disappoint. It's not that there aren't moments of suspense or gore, but it is a much quieter film. Almost meditative in its telling of the story of a lonely boy who finds solace in a young female vampire.
 
 Some have questioned the need for Let Me In when the Swedish original, [Let the Right One In](<http://www.imdb.com/title/tt1139797/ > "IMDB page"), was a fine film released only two years earlier. I enjoyed the original quite a bit. Both films tell the same story well but I found this US version a more well crafted film overall.
 
@@ -33,4 +33,4 @@ Matt Reeves, the director, leaves a distinct fingerprint on his films. He direct
 
 ⭐⭐⭐⭐½
 
-*This post is part of my [Way late reviews](http://joshuahoover.com/2011/11/15/way-late-reviews/ "Way late reviews"). Read more reviews [here](http://joshuahoover.com/category/entertainment/movie-review/).*
+*This post is part of my [Way late reviews](/way-late-reviews/ "Way late reviews"). Read more reviews [here](/categories/movie-reviews/).*

@@ -16,7 +16,7 @@ wpId: 2548
 wpSlug: "way-late-review-like-crazy"
 wpLink: "https://joshuahoover.com/way-late-review-like-crazy/"
 ---
-[![](http://ws.assoc-amazon.com/widgets/q?_encoding=UTF8&Format=_SL160_&ASIN=B004Z29XF2&MarketPlace=US&ID=AsinImage&WS=1&tag=imustbeanacro-20&ServiceVersion=20070822 "Purchase on Amazon.com")](http://www.amazon.com/gp/product/B004Z29XF2/ref=as_li_ss_il?ie=UTF8&tag=imustbeanacro-20&linkCode=as2&camp=1789&creative=390957&creativeASIN=B004Z29XF2)![](http://www.assoc-amazon.com/e/ir?t=imustbeanacro-20&l=as2&o=1&a=B004Z29XF2)Capturing the raw emotion of two people who believe they've found love at first sight is no small challenge for any film. [Like Crazy](http://www.imdb.com/title/tt1758692/ "IMDB page") attempted to do it on a relatively [slim budget](http://blogs.indiewire.com/theplaylist/lff_11_drake_doremus_says_he_shot_like_crazy_for_250000_on_a_1500_stills_ca). And let there be no doubt, capturing the feelings of a couple who fall in love and then struggle to cement that relationship over a long distance between them is Like Crazy's overarching goal.
+Capturing the raw emotion of two people who believe they've found love at first sight is no small challenge for any film. [Like Crazy](http://www.imdb.com/title/tt1758692/ "IMDB page") attempted to do it on a relatively [slim budget](http://blogs.indiewire.com/theplaylist/lff_11_drake_doremus_says_he_shot_like_crazy_for_250000_on_a_1500_stills_ca). And let there be no doubt, capturing the feelings of a couple who fall in love and then struggle to cement that relationship over a long distance between them is Like Crazy's overarching goal.
 
 Jacob (Anton Yelchin) and Anna (Felicity Jones) fall in love at college in LA. Anna is from London and has to return. She delays the inevitable and violates her visa in the process. On her attempt to make it back to Jacob she is denied access due to the violation. Apparently no one told Anna just how hard it is to travel in and out of the USA these days, no matter if you look as though your puppy dog eyes and quivering lips could melt even the coldest of border control's hearts. The couple is left with a long distance relationship. Or are they? Why doesn't Jacob, a recent college grad, chase after the girl who's stolen his heart? Because he started a chair building business and that would be too hard to do in London. Right, I don't get it either.
 
@@ -28,4 +28,4 @@ Like Crazy is appropriately titled. The obstacles our young love birds must over
 
 ⭐⭐⭐
 
-*This post is part of my [Way late reviews](http://joshuahoover.com/2011/11/15/way-late-reviews/ "Way late reviews"). Read more reviews [here](http://joshuahoover.com/category/entertainment/movie-review/).*
+*This post is part of my [Way late reviews](/way-late-reviews/ "Way late reviews"). Read more reviews [here](/categories/movie-reviews/).*

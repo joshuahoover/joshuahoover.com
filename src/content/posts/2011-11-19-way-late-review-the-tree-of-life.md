@@ -16,7 +16,7 @@ wpId: 1152
 wpSlug: "way-late-review-the-tree-of-life"
 wpLink: "https://joshuahoover.com/way-late-review-the-tree-of-life/"
 ---
-[![](http://ws.assoc-amazon.com/widgets/q?_encoding=UTF8&Format=_SL160_&ASIN=B005HV6Y5W&MarketPlace=US&ID=AsinImage&WS=1&tag=imustbeanacro-20&ServiceVersion=20070822 "Purchase on Amazon.com")](http://www.amazon.com/gp/product/B005HV6Y5W/ref=as_li_ss_il?ie=UTF8&tag=imustbeanacro-20&linkCode=as2&camp=217145&creative=399373&creativeASIN=B005HV6Y5W)Amusement can be had by reading reviews of Terrence Malick's [The Tree of Life](http://www.imdb.com/title/tt0478304/ "IMDB page"). Some will tell you it's a masterpiece while others will argue it's pretentious garbage. Films that evoke such a reaction always peak my curiosity.
+Amusement can be had by reading reviews of Terrence Malick's [The Tree of Life](http://www.imdb.com/title/tt0478304/ "IMDB page"). Some will tell you it's a masterpiece while others will argue it's pretentious garbage. Films that evoke such a reaction always peak my curiosity.
 
 I've only seen one other Terrence Malick film before this, The Thin Red Line. I thought that movie had its moments and gave it 3 out of 5 stars. I also know that providing that rating just made my friend [James Lorenzen](http://jlorenzen.blogspot.com/ "Jame's blog") punch a wall. Another Malick film, another line drawn between those who love and hate it.
 
@@ -34,4 +34,4 @@ I can relate to both those who love and hate The Tree of Life, as I both loved a
 
 ⭐⭐⭐½
 
-*This post is part of my [Way late reviews](http://joshuahoover.com/2011/11/15/way-late-reviews/ "Way late reviews"). Read more reviews [here](http://joshuahoover.com/category/entertainment/movie-review/).*
+*This post is part of my [Way late reviews](/way-late-reviews/ "Way late reviews"). Read more reviews [here](/categories/movie-reviews/).*

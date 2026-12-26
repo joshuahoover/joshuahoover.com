@@ -15,7 +15,7 @@ wpId: 2077
 wpSlug: "way-late-review-quigley-down-under"
 wpLink: "https://joshuahoover.com/way-late-review-quigley-down-under/"
 ---
-[![](http://ws.assoc-amazon.com/widgets/q?_encoding=UTF8&Format=_SL160_&ASIN=B005HT3ZZQ&MarketPlace=US&ID=AsinImage&WS=1&tag=imustbeanacro-20&ServiceVersion=20070822 "Purchase on Amazon.com")](http://www.amazon.com/gp/product/B005HT3ZZQ/ref=as_li_ss_il?ie=UTF8&tag=imustbeanacro-20&linkCode=as2&camp=1789&creative=390957&creativeASIN=B005HT3ZZQ)![](http://www.assoc-amazon.com/e/ir?t=imustbeanacro-20&l=as2&o=1&a=B005HT3ZZQ)Some actors are easy for me to believe in a historical setting while others are not. Tom Selleck falls in the hard to believe category. It's no fault of his own. He's not a bad actor but put him in a period piece where he's a sharp shooting American cowboy, Matt Quigley, and I find it hard to believe him in that role. There is something about him that feels too modern for that time. Thus [Quigley Down Under](http://www.imdb.com/title/tt0102744/ "IMDB page") is a bit handicapped for me with Selleck in the lead role.
+Some actors are easy for me to believe in a historical setting while others are not. Tom Selleck falls in the hard to believe category. It's no fault of his own. He's not a bad actor but put him in a period piece where he's a sharp shooting American cowboy, Matt Quigley, and I find it hard to believe him in that role. There is something about him that feels too modern for that time. Thus [Quigley Down Under](http://www.imdb.com/title/tt0102744/ "IMDB page") is a bit handicapped for me with Selleck in the lead role.
 
 Matt Quigley answers Elliot Marston's ad for a sharpshooter. Professor Snape...errr...Marston (Alan Rickman) is a rich Australian who says he needs someone who can pick off dingoes from great distances. Quigley eventually shows Martson in person just how good of a shooter he is. He hits a bucket three-fourths of a mile away several times until the bucket disappears in a dust cloud.
 
@@ -27,4 +27,4 @@ There may be some eye rolling moments and certainly some miscast characters, but
 
 ⭐⭐⭐
 
-*This post is part of my [Way late reviews](http://joshuahoover.com/2011/11/15/way-late-reviews/ "Way late reviews"). Read more reviews [here](http://joshuahoover.com/category/entertainment/movie-review/).*
+*This post is part of my [Way late reviews](/way-late-reviews/ "Way late reviews"). Read more reviews [here](/categories/movie-reviews/).*

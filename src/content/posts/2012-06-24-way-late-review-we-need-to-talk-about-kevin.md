@@ -15,7 +15,7 @@ wpId: 2945
 wpSlug: "way-late-review-we-need-to-talk-about-kevin"
 wpLink: "https://joshuahoover.com/way-late-review-we-need-to-talk-about-kevin/"
 ---
-[![](/images/wp/2012/06/we_need_to_talk_about_kevin.jpg "Purchase on Amazon.com")](http://www.amazon.com/gp/product/B007C3TVEY/ref=as_li_ss_il?ie=UTF8&tag=imustbeanacro-20&linkCode=as2&camp=1789&creative=390957&creativeASIN=B007C3TVEY)![](http://www.assoc-amazon.com/e/ir?t=imustbeanacro-20&l=as2&o=1&a=B007C3TVEY)If the primary goal of [We Need to Talk About Kevin](http://www.imdb.com/title/tt1242460/ "IMDB page") was to incite the audience to want to cheer when a child is thrown across the room by his mom, then mission accomplished. Never before have I seen such an unlikable character on the screen as that of the title character Kevin. Whether it be the young toddler or the teenage version, both are intolerable. I suppose that's the point but it wasn't one that made a great impression on me.
+[![](/images/wp/2012/06/we_need_to_talk_about_kevin.jpg "Purchase on Amazon.com")](http://www.amazon.com/gp/product/B007C3TVEY/ref=as_li_ss_il?ie=UTF8&tag=imustbeanacro-20&linkCode=as2&camp=1789&creative=390957&creativeASIN=B007C3TVEY)If the primary goal of [We Need to Talk About Kevin](http://www.imdb.com/title/tt1242460/ "IMDB page") was to incite the audience to want to cheer when a child is thrown across the room by his mom, then mission accomplished. Never before have I seen such an unlikable character on the screen as that of the title character Kevin. Whether it be the young toddler or the teenage version, both are intolerable. I suppose that's the point but it wasn't one that made a great impression on me.
 
 Eva (Tilda Swinton) and Franklin (John C. Reilly) fall in love, get married, and have a child. I think it's a child, though one could make a strong argument that it's a demon in a skin suit. Eva is unsure of motherhood. As a result of her trepidation she fears she may have forever ruined her relationship with her son, Kevin. Turns out some kids are plain evil, at least that's the lesson I walked away with after watching We Need to Talk About Kevin. Great lesson, huh?
 
@@ -27,4 +27,4 @@ The shocking ending is not much of a shock considering the sheer evil Kevin disp
 
 ⭐⭐
 
-*This post is part of my [Way late reviews](http://joshuahoover.com/2011/11/15/way-late-reviews/ "Way late reviews"). Read more reviews [here](http://joshuahoover.com/category/entertainment/movie-review/).*
+*This post is part of my [Way late reviews](/way-late-reviews/ "Way late reviews"). Read more reviews [here](/categories/movie-reviews/).*

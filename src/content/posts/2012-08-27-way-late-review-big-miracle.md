@@ -17,7 +17,7 @@ wpId: 3096
 wpSlug: "way-late-review-big-miracle"
 wpLink: "https://joshuahoover.com/way-late-review-big-miracle/"
 ---
-[![](/images/wp/2012/08/big_miracle.jpg "Purchase on Amazon.com")](http://www.amazon.com/gp/product/B005LAIGQE/ref=as_li_ss_il?ie=UTF8&camp=1789&creative=390957&creativeASIN=B005LAIGQE&linkCode=as2&tag=imustbeanacro-20)![](http://www.assoc-amazon.com/e/ir?t=imustbeanacro-20&l=as2&o=1&a=B005LAIGQE)Finding films the whole family can watch is a challenge, especially when that family includes a first and sixth grader. In my weakest moments I've blacked out and woken up having finished films like True Grit and Rise of the Planet of the Apes with both my kids sitting eyes wide open by my side. Clearly, I'm next in line for father of the year. In my desperate attempt to strike the balance between age appropriate yet interesting films I gave [Big Miracle](http://www.imdb.com/title/tt1430615/ "IMDB page") a spin.
+[![](/images/wp/2012/08/big_miracle.jpg "Purchase on Amazon.com")](http://www.amazon.com/gp/product/B005LAIGQE/ref=as_li_ss_il?ie=UTF8&camp=1789&creative=390957&creativeASIN=B005LAIGQE&linkCode=as2&tag=imustbeanacro-20)Finding films the whole family can watch is a challenge, especially when that family includes a first and sixth grader. In my weakest moments I've blacked out and woken up having finished films like True Grit and Rise of the Planet of the Apes with both my kids sitting eyes wide open by my side. Clearly, I'm next in line for father of the year. In my desperate attempt to strike the balance between age appropriate yet interesting films I gave [Big Miracle](http://www.imdb.com/title/tt1430615/ "IMDB page") a spin.
 
 Based on the true story of the rescue attempt by various groups in the U.S. and the U.S.S.R. government of three whales trapped in the Arctic Circle in northern Alaska, Big Miracle is a big mess. The film initially centers on Adam Carlson (John Krasinski of The Office fame), a TV reporter who wants to make it big but instead finds himself doing special segments on avocados in the tiny town of Point Barrow, Alaska. Everything changes For Adam when he breaks the story of three gray whiles trapped in the freezing waters of the Arctic. The whales make for national coverage. I suppose the media ran out of shark bite stories.
 
@@ -33,4 +33,4 @@ Big Miracle had promise being based on a true and somewhat bizarre story. Filled
 
 ⭐⭐
 
-*This post is part of my [Way late reviews](http://joshuahoover.com/2011/11/15/way-late-reviews/ "Way late reviews"). Read more reviews [here](http://joshuahoover.com/category/entertainment/movie-review/).*
+*This post is part of my [Way late reviews](/way-late-reviews/ "Way late reviews"). Read more reviews [here](/categories/movie-reviews/).*

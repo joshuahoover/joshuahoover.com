@@ -15,7 +15,7 @@ wpId: 2339
 wpSlug: "way-late-review-close-encounters-of-the-third-kind"
 wpLink: "https://joshuahoover.com/way-late-review-close-encounters-of-the-third-kind/"
 ---
-[![](http://ws.assoc-amazon.com/widgets/q?_encoding=UTF8&Format=_SL160_&ASIN=B000VECACG&MarketPlace=US&ID=AsinImage&WS=1&tag=imustbeanacro-20&ServiceVersion=20070822 "Purchase on Amazon.com")](http://www.amazon.com/gp/product/B000VECACG/ref=as_li_ss_il?ie=UTF8&tag=imustbeanacro-20&linkCode=as2&camp=1789&creative=390957&creativeASIN=B000VECACG)![](http://www.assoc-amazon.com/e/ir?t=imustbeanacro-20&l=as2&o=1&a=B000VECACG)When I saw [Close Encounters of the Third Kind](http://www.imdb.com/title/tt0075860/ "IMDB page") a number of years ago for the first time I remember being disappointed. I wanted E.T. and instead I got a bizarre story of a man who sees a UFO and proceeds to lose his mind. Years later I appreciated Spielberg's first alien movie much more having my expectations reset.
+When I saw [Close Encounters of the Third Kind](http://www.imdb.com/title/tt0075860/ "IMDB page") a number of years ago for the first time I remember being disappointed. I wanted E.T. and instead I got a bizarre story of a man who sees a UFO and proceeds to lose his mind. Years later I appreciated Spielberg's first alien movie much more having my expectations reset.
 
 When Roy Neary (Richard Dreyfuss) encounters a UFO, he's left with a sunburned face, a skeptical family and a shaken psyche. In an attempt to make sense of what he saw, Roy starts seeking out others who've had similar "visions". Among those he finds are a woman, Jillian (Melinda Dillon) who has lost her son to the invaders, and a researcher (Francois Truffaut) preparing for Earth's first contact with extraterrestrials.
 
@@ -31,4 +31,4 @@ Finally, it should be mentioned that this Blu-ray transfer is gorgeous, especial
 
 ⭐⭐⭐⭐
 
-*This post is part of my [Way late reviews](http://joshuahoover.com/2011/11/15/way-late-reviews/ "Way late reviews"). Read more reviews [here](http://joshuahoover.com/category/entertainment/movie-review/).*
+*This post is part of my [Way late reviews](/way-late-reviews/ "Way late reviews"). Read more reviews [here](/categories/movie-reviews/).*

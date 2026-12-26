@@ -16,7 +16,7 @@ wpId: 2588
 wpSlug: "way-late-review-nursery-university"
 wpLink: "https://joshuahoover.com/way-late-review-nursery-university/"
 ---
-[![](http://ws.assoc-amazon.com/widgets/q?_encoding=UTF8&Format=_SL160_&ASIN=B001P8M9FU&MarketPlace=US&ID=AsinImage&WS=1&tag=imustbeanacro-20&ServiceVersion=20070822 "Purchase on Amazon.com")](http://www.amazon.com/gp/product/B001P8M9FU/ref=as_li_ss_il?ie=UTF8&tag=imustbeanacro-20&linkCode=as2&camp=1789&creative=390957&creativeASIN=B001P8M9FU)![](http://www.assoc-amazon.com/e/ir?t=imustbeanacro-20&l=as2&o=1&a=B001P8M9FU)I'm glad I'm not a parent living in New York City. As [Nursery University](http://www.imdb.com/title/tt1213832/ "IMDB page") shows us, there are a lot of parents living in NYC who have lost their minds, and it's all over enrolling their child into the perfect nursery school.
+I'm glad I'm not a parent living in New York City. As [Nursery University](http://www.imdb.com/title/tt1213832/ "IMDB page") shows us, there are a lot of parents living in NYC who have lost their minds, and it's all over enrolling their child into the perfect nursery school.
 
 The documentary follows several families in New York City wading through the treacherous waters that are procuring a preschool for your soon to be toddler. Each family comes at it from a slightly different perspective and situation. By the end, it is clear - they're all lost in the mire. The filmmaker (Marc H. Simon) does his best to maintain composure. While it would be easy to make the subject matter feel like a Christopher Guest mockumentary (think [Best in Show](http://www.imdb.com/title/tt0218839/ "IMDB page")), Simon refrains and lets the characters represent themselves on screen - warts and all.
 
@@ -28,4 +28,4 @@ Tackling a topic that seems surreal to everyone outside of it should be an easy 
 
 ⭐⭐⭐
 
-*This post is part of my [Way late reviews](http://joshuahoover.com/2011/11/15/way-late-reviews/ "Way late reviews"). Read more reviews [here](http://joshuahoover.com/category/entertainment/movie-review/).*
+*This post is part of my [Way late reviews](/way-late-reviews/ "Way late reviews"). Read more reviews [here](/categories/movie-reviews/).*

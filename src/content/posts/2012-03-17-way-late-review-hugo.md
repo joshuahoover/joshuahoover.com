@@ -16,7 +16,7 @@ wpId: 2427
 wpSlug: "way-late-review-hugo"
 wpLink: "https://joshuahoover.com/way-late-review-hugo/"
 ---
-[![](http://ws.assoc-amazon.com/widgets/q?_encoding=UTF8&Format=_SL160_&ASIN=B003Y5H5HE&MarketPlace=US&ID=AsinImage&WS=1&tag=imustbeanacro-20&ServiceVersion=20070822 "Purchase on Amazon.com")](http://www.amazon.com/gp/product/B003Y5H5HE/ref=as_li_ss_il?ie=UTF8&tag=imustbeanacro-20&linkCode=as2&camp=1789&creative=390957&creativeASIN=B003Y5H5HE)![](http://www.assoc-amazon.com/e/ir?t=imustbeanacro-20&l=as2&o=1&a=B003Y5H5HE)Martin Scorsese's love letter to cinema, [Hugo](http://www.imdb.com/title/tt0970179/ "IMDB page"), is like most love letters - full of passion, often beautiful, yet lacking in anything resembling a cohesive narrative.
+Martin Scorsese's love letter to cinema, [Hugo](http://www.imdb.com/title/tt0970179/ "IMDB page"), is like most love letters - full of passion, often beautiful, yet lacking in anything resembling a cohesive narrative.
 
 Hugo Cabret (Asa Butterfield) is an orphan who keeps the clocks ticking behind a train station in Paris. Why he and almost everyone around him have British accents is a mystery. I suppose every story set in days of old (yet not too old) demand British accents. Regardless, Hugo does what he needs to do in order to survive, which entails stealing food and other small items he needs to complete his project his father left him, an automaton, a mechanical man who writes with a pen and has a head just small enough to give everyone an uneasy feeling. The station inspector (Sacha Baron Cohen) doesn't make Hugo's life easy. He is determined to catch Hugo and put him in an orphanage. Inserted for comedic value, the station inspector seems like a distraction more than an integral part of the story, which is fine except for the fact that a decent portion of the film is spent on that character and his pursuit of Hugo. It's as if someone told Scorsese he had to add some slapstick fun in his film or no child would tolerate it.
 
@@ -30,4 +30,4 @@ It's hard to imagine a more beautifully shot film than Hugo. Every scene is mast
 
 ⭐⭐⭐
 
-*This post is part of my [Way late reviews](http://joshuahoover.com/2011/11/15/way-late-reviews/ "Way late reviews"). Read more reviews [here](http://joshuahoover.com/category/entertainment/movie-review/).*
+*This post is part of my [Way late reviews](/way-late-reviews/ "Way late reviews"). Read more reviews [here](/categories/movie-reviews/).*

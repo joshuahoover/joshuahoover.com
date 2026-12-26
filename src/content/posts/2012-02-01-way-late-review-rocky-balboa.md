@@ -16,7 +16,7 @@ wpId: 1920
 wpSlug: "way-late-review-rocky-balboa"
 wpLink: "https://joshuahoover.com/way-late-review-rocky-balboa/"
 ---
-[![](http://ws.assoc-amazon.com/widgets/q?_encoding=UTF8&Format=_SL160_&ASIN=B000N3AXQU&MarketPlace=US&ID=AsinImage&WS=1&tag=imustbeanacro-20&ServiceVersion=20070822 "Purchase on Amazon.com")](http://www.amazon.com/gp/product/B000N3AXQU/ref=as_li_ss_il?ie=UTF8&tag=imustbeanacro-20&linkCode=as2&camp=1789&creative=390957&creativeASIN=B000N3AXQU)![](http://www.assoc-amazon.com/e/ir?t=imustbeanacro-20&l=as2&o=1&a=B000N3AXQU)It only took about 16 years for Hollywood execs to burn Rocky V from their memories in order to allow Sylvester Stallone one last Rocky film - [Rocky Balboa](http://www.imdb.com/title/tt0479143/ "IMDB page"). Unfortunately for Stallone this meant he was just about 60 years old. As if making one last Rocky film wasn't hard enough.
+It only took about 16 years for Hollywood execs to burn Rocky V from their memories in order to allow Sylvester Stallone one last Rocky film - [Rocky Balboa](http://www.imdb.com/title/tt0479143/ "IMDB page"). Unfortunately for Stallone this meant he was just about 60 years old. As if making one last Rocky film wasn't hard enough.
 
 The boxing world has changed since our favorite underdog champion left the ring. Mason Dixon (Antonio Tarver) is destroying the competition. In fact, he's destroying it with too much efficiency. Boxing fans and critics alike don't think highly of Dixon. His attitude is beyond arrogant. There are claims that the young champ only enters fights he knows he can win. Everyone questions Dixon's heart. No one seems to question his physical abilities.
 
@@ -36,4 +36,4 @@ Somehow Stallone managed to pull off the biggest Rocky upset of all by making Ro
 
 ⭐⭐⭐⭐½
 
-*This post is part of my [Way late reviews](http://joshuahoover.com/2011/11/15/way-late-reviews/ "Way late reviews"). See more reviews [here](http://joshuahoover.com/category/entertainment/movie-review/).*
+*This post is part of my [Way late reviews](/way-late-reviews/ "Way late reviews"). See more reviews [here](/categories/movie-reviews/).*

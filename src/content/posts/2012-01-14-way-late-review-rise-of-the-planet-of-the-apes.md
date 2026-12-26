@@ -15,7 +15,7 @@ wpId: 1769
 wpSlug: "way-late-review-rise-of-the-planet-of-the-apes"
 wpLink: "https://joshuahoover.com/way-late-review-rise-of-the-planet-of-the-apes/"
 ---
-[![](http://ws.assoc-amazon.com/widgets/q?_encoding=UTF8&Format=_SL160_&ASIN=B004LWZW4W&MarketPlace=US&ID=AsinImage&WS=1&tag=imustbeanacro-20&ServiceVersion=20070822 "Purchase on Amazon.com")](http://www.amazon.com/gp/product/B004LWZW4W/ref=as_li_ss_il?ie=UTF8&tag=imustbeanacro-20&linkCode=as2&camp=1789&creative=390957&creativeASIN=B004LWZW4W)![](http://www.assoc-amazon.com/e/ir?t=imustbeanacro-20&l=as2&o=1&a=B004LWZW4W)Wait, I thought Tim Burton killed the Ape franchise with his 2001 [rendition](http://www.rottentomatoes.com/m/1108704-planet_of_the_apes/ "Rotten Tomatoes page for Tim Burton's ahem, classic") of the classic. He didn't succeed. I'm thankful he didn't because [Rise of the Planet of the Apes](http://www.imdb.com/title/tt1318514/ "IMDB page") is close to a perfect sci-fi action flick.
+Wait, I thought Tim Burton killed the Ape franchise with his 2001 [rendition](http://www.rottentomatoes.com/m/1108704-planet_of_the_apes/ "Rotten Tomatoes page for Tim Burton's ahem, classic") of the classic. He didn't succeed. I'm thankful he didn't because [Rise of the Planet of the Apes](http://www.imdb.com/title/tt1318514/ "IMDB page") is close to a perfect sci-fi action flick.
 
 Rather than focus on the human protaganist, Rise takes a fresh approach by making the genetically enhanced, lab born ape, Caesar (Andy Serkis) the center of attention. Will Rodman (James Franco) is a genetic scientist desperately searching for a cure to Alzheimer's disease. His search is personal, as Will's dad, Charles (John Lithgow), suffers from the disease. Right away we learn that Will is on to something, as an ape known as "Green Eyes" shows greatly improved intelligence as a result of the proposed cure, ALZ-112. Things turn sour as Green Eyes goes crazy, wrecks havoc on the lab and is shot. The other apes are put down as the company fears ALZ-112 is deeply flawed. Unbeknownst to Will and his co-workers, Green Eyes flipped out trying to protect her newborn. Rather than put the chimp down, Will sneaks him home.
 
@@ -37,4 +37,4 @@ Rise of the Planet of the Apes may not get a lot of love on people's top films o
 
 ⭐⭐⭐⭐½
 
-*This post is part of my [Way late reviews](http://joshuahoover.com/2011/11/15/way-late-reviews/ "Way late reviews"). Read more reviews [here](http://joshuahoover.com/category/entertainment/movie-review/).*
+*This post is part of my [Way late reviews](/way-late-reviews/ "Way late reviews"). Read more reviews [here](/categories/movie-reviews/).*

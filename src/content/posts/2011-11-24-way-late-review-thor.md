@@ -16,7 +16,7 @@ wpId: 1113
 wpSlug: "way-late-review-thor"
 wpLink: "https://joshuahoover.com/way-late-review-thor/"
 ---
-[![](http://ws.assoc-amazon.com/widgets/q?_encoding=UTF8&Format=_SL160_&ASIN=B0034G4P8A&MarketPlace=US&ID=AsinImage&WS=1&tag=imustbeanacro-20&ServiceVersion=20070822 "Purchase on Amazon.com")](http://www.amazon.com/gp/product/B0034G4P8A/ref=as_li_ss_il?ie=UTF8&tag=imustbeanacro-20&linkCode=as2&camp=217145&creative=399373&creativeASIN=B0034G4P8A) If you had told me at the beginning of 2011 that, of the latest batch of superhero movies coming out in the summer, [Thor](http://www.imdb.com/title/tt0800369/ "IMDB page") would be the one I enjoyed the most I would have laughed. There is nothing about Thor as a character that interests me. He's absurd to me, even by superhero standards. And the trailers for the movie seemed even more absurd. It seemed like it was taking itself so seriously. Thankfully I was wrong - for the most part.
+ If you had told me at the beginning of 2011 that, of the latest batch of superhero movies coming out in the summer, [Thor](http://www.imdb.com/title/tt0800369/ "IMDB page") would be the one I enjoyed the most I would have laughed. There is nothing about Thor as a character that interests me. He's absurd to me, even by superhero standards. And the trailers for the movie seemed even more absurd. It seemed like it was taking itself so seriously. Thankfully I was wrong - for the most part.
 
 The details behind the story of Thor are not all that important. There's quite a twist of characters and subplots in the world of Asgard. None of them matter that much. The key was that the early scenes in Asgard were OK. Yes, they tended to go a bit overboard with the manufactured drama but none of it was overdrawn. The overall plot moved forward fast enough where we eventually we see Thor thrown down to earth as a mere man.
 
@@ -26,4 +26,4 @@ I'd normally complain about the lack of a good villain, which Thor is guilty of,
 
 ⭐⭐⭐½
 
-*This post is part of my [Way late reviews](http://joshuahoover.com/2011/11/15/way-late-reviews/ "Way late reviews"). Read more reviews [here](http://joshuahoover.com/category/entertainment/movie-review/).*
+*This post is part of my [Way late reviews](/way-late-reviews/ "Way late reviews"). Read more reviews [here](/categories/movie-reviews/).*

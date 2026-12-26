@@ -16,7 +16,7 @@ wpId: 2641
 wpSlug: "way-late-review-resurrect-dead-the-mystery-of-the-toynbee-tiles"
 wpLink: "https://joshuahoover.com/way-late-review-resurrect-dead-the-mystery-of-the-toynbee-tiles/"
 ---
-[![](/images/wp/2012/06/resurrect_dead.jpg "Purchase on Amazon.com")](http://www.amazon.com/gp/product/B005OTGS4Y/ref=as_li_ss_il?ie=UTF8&tag=imustbeanacro-20&linkCode=as2&camp=1789&creative=390957&creativeASIN=B005OTGS4Y)![](http://www.assoc-amazon.com/e/ir?t=imustbeanacro-20&l=as2&o=1&a=B005OTGS4Y)Chasing down a mystery as the centerpiece of a documentary is tricky. On the one hand, the thrill of the chase should make for a compelling story. On the other hand, solving the mystery may turn out to be a let down if the end result is far less mysterious than it originally seemed. [Resurrect Dead](http://www.imdb.com/title/tt1787791/ "IMDB page") finds itself in this quandary.
+[![](/images/wp/2012/06/resurrect_dead.jpg "Purchase on Amazon.com")](http://www.amazon.com/gp/product/B005OTGS4Y/ref=as_li_ss_il?ie=UTF8&tag=imustbeanacro-20&linkCode=as2&camp=1789&creative=390957&creativeASIN=B005OTGS4Y)Chasing down a mystery as the centerpiece of a documentary is tricky. On the one hand, the thrill of the chase should make for a compelling story. On the other hand, solving the mystery may turn out to be a let down if the end result is far less mysterious than it originally seemed. [Resurrect Dead](http://www.imdb.com/title/tt1787791/ "IMDB page") finds itself in this quandary.
 
 Kicking off with an intriguing question - who was responsible for all the strange plaques made of tiles with the even stranger message "TOYNBEE IDEA IN Kubrick's 2001 RESURRECT DEAD ON PLANET JUPITER" pasted on streets all across the east coast and parts of South America and what does it mean? - Ressurect Dead races off with a relatively stylish approach to a bizarre puzzle. Director Jon Foy follows a small cast of characters obsessed with solving the Toynbee tiles mystery. Unfortunately for Foy, his cast of characters is filled with only one who holds much interest outside of the task at hand. Not a death knell, but when the film leads in numerous dead ends on its way to answering the question of the who and why behind the seemingly other worldly tiles, the story needs a strong character or two to hold the wandering narrative together. Its no small task and Foy does about as good of a job as one could, given how long he chased this story and the conclusion that was reached.
 
@@ -26,4 +26,4 @@ By the time the mystery is solved, or at least as solved as it's likely to ever 
 
 ⭐⭐⭐½
 
-*This post is part of my [Way late reviews](http://joshuahoover.com/2011/11/15/way-late-reviews/ "Way late reviews"). Read more reviews [here](http://joshuahoover.com/category/entertainment/movie-review/).*
+*This post is part of my [Way late reviews](/way-late-reviews/ "Way late reviews"). Read more reviews [here](/categories/movie-reviews/).*

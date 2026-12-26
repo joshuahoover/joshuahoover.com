@@ -16,7 +16,7 @@ wpId: 1084
 wpSlug: "way-late-review-the-kings-speech"
 wpLink: "https://joshuahoover.com/way-late-review-the-kings-speech/"
 ---
-[![](http://ws.assoc-amazon.com/widgets/q?_encoding=UTF8&Format=_SL160_&ASIN=B003UESJHE&MarketPlace=US&ID=AsinImage&WS=1&tag=imustbeanacro-20&ServiceVersion=20070822 "Purchase on Amazon.com")](http://www.amazon.com/gp/product/B003UESJHE/ref=as_li_ss_il?ie=UTF8&tag=imustbeanacro-20&linkCode=as2&camp=217145&creative=399373&creativeASIN=B003UESJHE)Period pieces that come out just in time for the Oscars don't get me too excited. [The King's Speech](http://www.imdb.com/title/tt1504320/ "IMDB page") was no exception. Even once I received the disc from Netflix, I had it for almost a month before I finally caved in and watched it. I'm happy I did.
+Period pieces that come out just in time for the Oscars don't get me too excited. [The King's Speech](http://www.imdb.com/title/tt1504320/ "IMDB page") was no exception. Even once I received the disc from Netflix, I had it for almost a month before I finally caved in and watched it. I'm happy I did.
 
 Colin Firth plays King George VI, a man who struggled with a terrible stammer since a young age. In fact, before Firth becomes king in the film, we watch as he struggles to give public speeches. The camera work makes us feel the full emotion of the struggle as it gets catastrophically close. There is nowhere to hide, not for Firth, not for us. Meanwhile, King George V is getting older and losing his health. He has two sons, one (Guy Pearce) a loose canon with little interest in royalty beyond the exploits it affords him, and the other (Firth) who seems destined for the throne except for that one nagging problem - he can't speak a complete sentence without stammering through it.
 
@@ -26,4 +26,4 @@ True, The King's Speech has some trite scenes but they never left me rolling my 
 
 ⭐⭐⭐⭐
 
-*This post is part of my [Way late reviews](http://joshuahoover.com/2011/11/15/way-late-reviews/ "Way late reviews"). Read more reviews [here](http://joshuahoover.com/category/entertainment/movie-review/).*
+*This post is part of my [Way late reviews](/way-late-reviews/ "Way late reviews"). Read more reviews [here](/categories/movie-reviews/).*

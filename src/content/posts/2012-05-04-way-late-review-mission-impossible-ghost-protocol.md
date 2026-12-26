@@ -16,7 +16,7 @@ wpId: 2565
 wpSlug: "way-late-review-mission-impossible-ghost-protocol"
 wpLink: "https://joshuahoover.com/way-late-review-mission-impossible-ghost-protocol/"
 ---
-[![](http://ws.assoc-amazon.com/widgets/q?_encoding=UTF8&Format=_SL160_&ASIN=B004EPYZV2&MarketPlace=US&ID=AsinImage&WS=1&tag=imustbeanacro-20&ServiceVersion=20070822 "Purchase on Amazon.com")](http://www.amazon.com/gp/product/B004EPYZV2/ref=as_li_ss_il?ie=UTF8&tag=imustbeanacro-20&linkCode=as2&camp=1789&creative=390957&creativeASIN=B004EPYZV2)![](http://www.assoc-amazon.com/e/ir?t=imustbeanacro-20&l=as2&o=1&a=B004EPYZV2)What was Brad Bird (director of cartoon magic like The Iron Giant, The Incredibles, and Ratatouille) thinking when he grabbed the reins of [Mission: Impossible - Ghost Protocol](http://www.imdb.com/title/tt1229238/ "IMDB page")? For all its star power and name recognition, Mission Impossible is often just what its title says. I am stunned that Bird did what others could not and that is making a fun, action packed film that never gets bogged down in convoluted plots or contrived devices driven from its TV heritage.
+What was Brad Bird (director of cartoon magic like The Iron Giant, The Incredibles, and Ratatouille) thinking when he grabbed the reins of [Mission: Impossible - Ghost Protocol](http://www.imdb.com/title/tt1229238/ "IMDB page")? For all its star power and name recognition, Mission Impossible is often just what its title says. I am stunned that Bird did what others could not and that is making a fun, action packed film that never gets bogged down in convoluted plots or contrived devices driven from its TV heritage.
 
 Tom Cruise returns as the IMF super-agent, Ethan Hunt. The opening sequences of the movie set the tone immediately with an action packed Russian prison break. The lighthearted approach is made clear when Hunt's IMF techno whiz Benji Dunn (Simon Pegg) tries to guide Hunt through the prison's labyrinth by opening all the right doors. Problem is Hunt wants to break someone else out of prison and stubbornly waits at a security camera Dunn has control over until Dunn relents and opens the door so Hunt can go through a massive group of bad guys who are ready to pounce on anyone for no particular reason than they are bad guys.
 
@@ -26,4 +26,4 @@ Ghost Protocol never pretends to be what it isn't. Those looking for thought pro
 
 ⭐⭐⭐⭐
 
-*This post is part of my [Way late reviews](http://joshuahoover.com/2011/11/15/way-late-reviews/ "Way late reviews"). Read more reviews [here](http://joshuahoover.com/category/entertainment/movie-review/).*
+*This post is part of my [Way late reviews](/way-late-reviews/ "Way late reviews"). Read more reviews [here](/categories/movie-reviews/).*

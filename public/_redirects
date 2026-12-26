@@ -5,3 +5,9 @@
 /comments/feed/ /rss.xml 301
 /archives/ /archive/ 301
 /archives /archive/ 301
+/category/entertainment/movie-review/ /categories/movie-reviews/ 301
+/category/entertainment/movie-review /categories/movie-reviews/ 301
+/category/ec-quotes/ /categories/ec-quotes/ 301
+/category/ec-quotes /categories/ec-quotes/ 301
+/2011/11/15/way-late-reviews/ /way-late-reviews/ 301
+/2011/11/15/way-late-reviews /way-late-reviews/ 301

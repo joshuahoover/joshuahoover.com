@@ -15,7 +15,7 @@ wpId: 1561
 wpSlug: "way-late-review-edward-scissorhands"
 wpLink: "https://joshuahoover.com/way-late-review-edward-scissorhands/"
 ---
-[![](http://ws.assoc-amazon.com/widgets/q?_encoding=UTF8&Format=_SL160_&ASIN=B000VDDWDI&MarketPlace=US&ID=AsinImage&WS=1&tag=imustbeanacro-20&ServiceVersion=20070822 "Purchase on Amazon.com")](http://www.amazon.com/gp/product/B000VDDWDI/ref=as_li_ss_il?ie=UTF8&tag=imustbeanacro-20&linkCode=as2&camp=217145&creative=399373&creativeASIN=B000VDDWDI)[Edward Scissorhands](http://www.imdb.com/title/tt0099487/ "IMDB page"). The beginning of a long list of films directed by Tim Burton and starring Johnny Depp. What is now becoming a bit tiring was not always so. It's not hard to see why Burton's knack for the odd and Depp's desire to break free of the prison he perceived 21 Jump Street was becoming were a match made in heaven.
+[Edward Scissorhands](http://www.imdb.com/title/tt0099487/ "IMDB page"). The beginning of a long list of films directed by Tim Burton and starring Johnny Depp. What is now becoming a bit tiring was not always so. It's not hard to see why Burton's knack for the odd and Depp's desire to break free of the prison he perceived 21 Jump Street was becoming were a match made in heaven.
 
 Scissorhands opens by painting a dark, isolated world that Edward (Johnny Depp), a boy left with scissors for hands due to his inventor dying before completing the job, lives in and the bright, uniform world where everyone else lives. It's not long before a persistent, if not outright oblivious, mother and Avon sales lady (Dianne Wiest), Peg Boggs, comes to Edwards gothic castle of a home. Without much fear Peg decides to take Edward home with her and from there the fish out of water story begins.
 
@@ -29,4 +29,4 @@ Fortunately the last act is surprisingly good. When the world is a fairy tale wi
 
 ⭐⭐⭐⭐
 
-*This post is part of my [Way late reviews](http://joshuahoover.com/2011/11/15/way-late-reviews/ "Way late reviews"). Read more reviews [here](http://joshuahoover.com/category/entertainment/movie-review/).*
+*This post is part of my [Way late reviews](/way-late-reviews/ "Way late reviews"). Read more reviews [here](/categories/movie-reviews/).*

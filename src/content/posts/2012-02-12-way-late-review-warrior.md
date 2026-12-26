@@ -16,7 +16,7 @@ wpId: 2093
 wpSlug: "way-late-review-warrior"
 wpLink: "https://joshuahoover.com/way-late-review-warrior/"
 ---
-[![](http://ws.assoc-amazon.com/widgets/q?_encoding=UTF8&Format=_SL160_&ASIN=B0034G4P9E&MarketPlace=US&ID=AsinImage&WS=1&tag=imustbeanacro-20&ServiceVersion=20070822 "Purchase on Amazon.com")](http://www.amazon.com/gp/product/B0034G4P9E/ref=as_li_ss_il?ie=UTF8&tag=imustbeanacro-20&linkCode=as2&camp=1789&creative=390957&creativeASIN=B0034G4P9E)![](http://www.assoc-amazon.com/e/ir?t=imustbeanacro-20&l=as2&o=1&a=B0034G4P9E)I didn't really intend on watching [Warrior](http://www.imdb.com/title/tt1291584/ "IMDB page") so soon after watching [the entire Rocky saga](http://joshuahoover.com/series/rocky-the-undisputed-collection/ "My reviews of the six Rocky films"). Netflix has this way of sometimes sending discs in not quite the order you expect. I wasn't sure that I was ready to watch a movie that was likely so close to the Rocky flicks.
+I didn't really intend on watching [Warrior](http://www.imdb.com/title/tt1291584/ "IMDB page") so soon after watching [the entire Rocky saga](/way-late-review-rocky/ "My reviews of the six Rocky films"). Netflix has this way of sometimes sending discs in not quite the order you expect. I wasn't sure that I was ready to watch a movie that was likely so close to the Rocky flicks.
 
 Tom (Tom Hardy) and Brendan (Joel Edgerton) are brothers. We discover early on that their dad (Nick Nolte) was a mean alcoholic and caused much hurt for both brothers. That hurt is nested in some deep rooted anger for the younger brother Tom, who shows up on his dad's front porch one evening. We learn that Tom has been away for a while and dad has changed a lot. Gone are dad's days of drinking and abusing those he loves. This revelation only inflames Tom's anger towards his father. To the youngest sibling, it's not right that his father gets his act together after the kids are out of the house. Making matters worse is that Tom had to care for and eventually watch his ill mother die as his dad went about his own life as he pleased. Tom won't hear of any apologies let alone consider offering the forgiveness his dad desires. There is too much pain.
 
@@ -36,4 +36,4 @@ There are no easy resolutions in Warrior. The anger, the hurt, the desperation f
 
 ⭐⭐⭐⭐
 
-*This post is part of my [Way late reviews](http://joshuahoover.com/2011/11/15/way-late-reviews/ "Way late reviews"). Read more reviews [here](http://joshuahoover.com/category/entertainment/movie-review/).*
+*This post is part of my [Way late reviews](/way-late-reviews/ "Way late reviews"). Read more reviews [here](/categories/movie-reviews/).*

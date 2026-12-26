@@ -27,7 +27,7 @@ sudo cp /etc/apache2/sites-enabled/000-default /etc/apache2/sites-enabled/shindi
 sudo pico /etc/apache2/sites-enabled/shindig
 ```
 
-Stop laughing, I use the Pico text editor. I'm, as [my son](/category/ec-quotes/) would say, "weak sauce". I know. Anyway, here's what I have in that virtual host file:
+Stop laughing, I use the Pico text editor. I'm, as [my son](/categories/ec-quotes/) would say, "weak sauce". I know. Anyway, here's what I have in that virtual host file:
 
 ```
 NameVirtualHost *

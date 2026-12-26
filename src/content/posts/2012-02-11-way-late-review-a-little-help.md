@@ -15,7 +15,7 @@ wpId: 2083
 wpSlug: "way-late-review-a-little-help"
 wpLink: "https://joshuahoover.com/way-late-review-a-little-help/"
 ---
-[![](http://ws.assoc-amazon.com/widgets/q?_encoding=UTF8&Format=_SL160_&ASIN=B005EIHMUE&MarketPlace=US&ID=AsinImage&WS=1&tag=imustbeanacro-20&ServiceVersion=20070822 "Purchase on Amazon.com")](http://www.amazon.com/gp/product/B005EIHMUE/ref=as_li_ss_il?ie=UTF8&tag=imustbeanacro-20&linkCode=as2&camp=1789&creative=390957&creativeASIN=B005EIHMUE)![](http://www.assoc-amazon.com/e/ir?t=imustbeanacro-20&l=as2&o=1&a=B005EIHMUE)The independent dramedy. So full of cliches and quirkiness. And yet, I tend to have a soft spot for them. Enter [A Little Help](http://www.imdb.com/title/tt1319722/ "IMDB page"). A small film with some laughs and some tender moments.
+The independent dramedy. So full of cliches and quirkiness. And yet, I tend to have a soft spot for them. Enter [A Little Help](http://www.imdb.com/title/tt1319722/ "IMDB page"). A small film with some laughs and some tender moments.
 
 Laura (Jenna Fischer) is not having her "best life now" as a famous (ahem) [preacher](http://en.wikipedia.org/wiki/Joel_Osteen) in the states would probably put it. Far from it. She seems immature and desperately looking for something to numb the pain in her life. She drinks beer, lots of beer, when she's not at work serving as a dental hygienist. Her son Dennis (Daniel Yelsky) and her do not have a close relationship. In their first scene together, Laura picks up Dennis from summer camp. Her conversation screams desperation as she cops the attitude of "I want to be your best buddy" rather than being a mom. Dennis is having none of it. He wants his dad (Chris O'Donnell). The problem is that dad (Bob) has been working late a lot recently and is rarely around for his son or wife.
 
@@ -33,4 +33,4 @@ I enjoyed A Little Help for what it is and respect it for not trying hard to be 
 
 ⭐⭐⭐½
 
-*This post is part of my [Way late reviews](http://joshuahoover.com/2011/11/15/way-late-reviews/ "Way late reviews"). Read more reviews [here](http://joshuahoover.com/category/entertainment/movie-review/).*
+*This post is part of my [Way late reviews](/way-late-reviews/ "Way late reviews"). Read more reviews [here](/categories/movie-reviews/).*

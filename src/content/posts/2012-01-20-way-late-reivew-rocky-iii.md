@@ -16,7 +16,7 @@ wpId: 1766
 wpSlug: "way-late-reivew-rocky-iii"
 wpLink: "https://joshuahoover.com/way-late-reivew-rocky-iii/"
 ---
-[![](http://ws.assoc-amazon.com/widgets/q?_encoding=UTF8&Format=_SL160_&ASIN=B003YF9PZO&MarketPlace=US&ID=AsinImage&WS=1&tag=imustbeanacro-20&ServiceVersion=20070822 "Purchase on Amazon.com")](http://www.amazon.com/gp/product/B003YF9PZO/ref=as_li_ss_il?ie=UTF8&tag=imustbeanacro-20&linkCode=as2&camp=1789&creative=390957&creativeASIN=B003YF9PZO)![](http://www.assoc-amazon.com/e/ir?t=imustbeanacro-20&l=as2&o=1&a=B003YF9PZO)Rocky is the champ. He's defending his belt since beating Apollo Creed. He lives in a giant house, owns numerous sports cars, looks better than ever. Top of the world for Balboa in [Rocky III](http://www.imdb.com/title/tt0084602/ "IMDB page"). Yet lingering in the background is an angry fellow with long feather earrings. Mr T? No (well, kind of). B. A. Baracus? No. Clubber Lang? Ding, ding.
+Rocky is the champ. He's defending his belt since beating Apollo Creed. He lives in a giant house, owns numerous sports cars, looks better than ever. Top of the world for Balboa in [Rocky III](http://www.imdb.com/title/tt0084602/ "IMDB page"). Yet lingering in the background is an angry fellow with long feather earrings. Mr T? No (well, kind of). B. A. Baracus? No. Clubber Lang? Ding, ding.
 
 Rocky III is all about taking things to another level. Mr. T...errr...Clubber Lang is one rung on that ladder. Another rung is the death of Mick, the most memorable voice of all time. And, not to be out done, Apollo Creed (Carl Weathers) makes a return, but this time as friend not foe. Best of all is the introduction of a great new catch phrase and song, [Eye of the Tiger](http://www.youtube.com/watch?v=QEjgPh4SEmU "Eye of the tiger with lyrics on Youtube - Enjoy!").
 
@@ -30,4 +30,4 @@ In between all that plot is a sense of humor, a sense of camaraderie between Bal
 
 ⭐⭐⭐½
 
-*This post is part of my [Way late reviews](http://joshuahoover.com/2011/11/15/way-late-reviews/ "Way late reviews"). Read more reviews [here](http://joshuahoover.com/category/entertainment/movie-review/).*
+*This post is part of my [Way late reviews](/way-late-reviews/ "Way late reviews"). Read more reviews [here](/categories/movie-reviews/).*

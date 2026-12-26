@@ -15,7 +15,7 @@ wpId: 1639
 wpSlug: "way-late-review-i-am-legend"
 wpLink: "https://joshuahoover.com/way-late-review-i-am-legend/"
 ---
-[![](http://ws.assoc-amazon.com/widgets/q?_encoding=UTF8&Format=_SL160_&ASIN=B0013FBS20&MarketPlace=US&ID=AsinImage&WS=1&tag=imustbeanacro-20&ServiceVersion=20070822 "Purchase on Amazon.com")](http://www.amazon.com/gp/product/B0013FBS20/ref=as_li_ss_il?ie=UTF8&tag=imustbeanacro-20&linkCode=as2&camp=1789&creative=390957&creativeASIN=B0013FBS20)The most common complaint I recall reading or hearing about when [I Am Legend](http://www.imdb.com/title/tt0480249/ "IMDB page") came to theaters was that it did not stick to its source material, Richard Matheson's 1954 novel of the same name. It's a good thing I don't read much. ;)
+The most common complaint I recall reading or hearing about when [I Am Legend](http://www.imdb.com/title/tt0480249/ "IMDB page") came to theaters was that it did not stick to its source material, Richard Matheson's 1954 novel of the same name. It's a good thing I don't read much. ;)
 
 Will Smith is Robert Neville, a scientist in the armed forces, who is the lone survivor in New York City as a virus has spread that turns humans in to blood thirsty vampire/zombie creatures (Darkseekers). The virus came about as a result of an astonishing cure for cancer. Neville seems immune to the virus and is frantically at work in his lab to find a cure.
 
@@ -27,4 +27,4 @@ I don't want to go into spoilers, but I will say that one surprising complaint I
 
 ⭐⭐⭐½
 
-*This post is part of my [Way late reviews](http://joshuahoover.com/2011/11/15/way-late-reviews/ "Way late reviews"). Read more reviews [here](http://joshuahoover.com/category/entertainment/movie-review/).*
+*This post is part of my [Way late reviews](/way-late-reviews/ "Way late reviews"). Read more reviews [here](/categories/movie-reviews/).*

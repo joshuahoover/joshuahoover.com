@@ -12,7 +12,7 @@ wpId: 18
 wpSlug: "made-to-stick-unexpectedness"
 wpLink: "https://joshuahoover.com/made-to-stick-unexpectedness/"
 ---
-Following up on [my initial post](http://joshuahoover.com/2007/08/22/made-to-stick-a-must-read/ "My initial thoughts on Made to Stick") on the book, [*Made to Stick*](http://www.amazon.com/gp/product/1400064287?ie=UTF8&tag=imustbeanacro-20&linkCode=as2&camp=1789&creative=9325&creativeASIN=1400064287 "Purchase from Amazon.com"), I wanted to touch on the second of the six major factors that contribute to making an idea sticky - unexpectedness.![Surprised Baby](/images/wp/2007/08/surprised_baby.jpg "Surprised Baby") Before I do that, I'll list all six factors here:
+Following up on [my initial post](/made-to-stick-a-must-read/ "My initial thoughts on Made to Stick") on the book, [*Made to Stick*](http://www.amazon.com/gp/product/1400064287?ie=UTF8&tag=imustbeanacro-20&linkCode=as2&camp=1789&creative=9325&creativeASIN=1400064287 "Purchase from Amazon.com"), I wanted to touch on the second of the six major factors that contribute to making an idea sticky - unexpectedness.![Surprised Baby](/images/wp/2007/08/surprised_baby.jpg "Surprised Baby") Before I do that, I'll list all six factors here:
 
 -   Simplicity
 -   Unexpectedness

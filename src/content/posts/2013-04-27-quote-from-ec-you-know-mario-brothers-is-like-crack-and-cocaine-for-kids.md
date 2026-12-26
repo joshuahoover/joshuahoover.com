@@ -1,6 +1,6 @@
 ---
 title: "Quote from EC: \"You know, Mario Brothers is like crack and cocaine for kids\""
-description: "[](/images/wp/2013/04/supermariobros.jpg)My twelve year old son was playing Super Mario Brothers on the Wii with his friend tonight. My son has played the game so much over the…"
+description: "My twelve year old son was playing Super Mario Brothers on the Wii with his friend tonight. My son has played the game so much over the…"
 pubDate: 2013-04-27T01:55:21.000Z
 updatedDate: 2013-04-27T01:55:21.000Z
 categories:

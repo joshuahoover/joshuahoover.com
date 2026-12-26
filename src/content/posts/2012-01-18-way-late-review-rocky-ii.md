@@ -16,7 +16,7 @@ wpId: 1763
 wpSlug: "way-late-review-rocky-ii"
 wpLink: "https://joshuahoover.com/way-late-review-rocky-ii/"
 ---
-[![](http://ws.assoc-amazon.com/widgets/q?_encoding=UTF8&Format=_SL160_&ASIN=B003YF9Q1M&MarketPlace=US&ID=AsinImage&WS=1&tag=imustbeanacro-20&ServiceVersion=20070822 "Purchase on Amazon.com")](http://www.amazon.com/gp/product/B003YF9Q1M/ref=as_li_ss_il?ie=UTF8&tag=imustbeanacro-20&linkCode=as2&camp=1789&creative=390957&creativeASIN=B003YF9Q1M)After the surprising success of Rocky, there had to be a second - if only for business reasons. Beyond the financials, one could argue that there was a decent reason for [Rocky II](http://www.imdb.com/title/tt0079817/ "IMDB page") to be made. Rocky and Apollo Creed left their first match in much doubt. It would be easy to believe that Creed would want a rematch and that Rocky would welcome the challenge.
+After the surprising success of Rocky, there had to be a second - if only for business reasons. Beyond the financials, one could argue that there was a decent reason for [Rocky II](http://www.imdb.com/title/tt0079817/ "IMDB page") to be made. Rocky and Apollo Creed left their first match in much doubt. It would be easy to believe that Creed would want a rematch and that Rocky would welcome the challenge.
 
 Rocky II finds Rocky Balboa in different circumstances than the original. He came close to beating the champ. That alone has earned him some money. The prospects of cashing in on that success in terms of commercials, endorsements, etc. look promising. Rocky goes from a down and out boxer to skies the limit after one bout. This makes for an an interesting look at the development of our favorite underdog boxer. He's not rich but it seems he might soon be. He's not a champ but the odds seem to be swinging in his favor. He has the woman he loves and marries her. He has no shortage of people offering him a chance to invest or be invested in. Yet Rocky struggles to make sense of it all.
 
@@ -36,4 +36,4 @@ The big battle in the ring is not unlike the first. Rocky may be the worst fight
 
 ⭐⭐⭐⭐
 
-*This post is part of my [Way late reviews](http://joshuahoover.com/2011/11/15/way-late-reviews/ "Way late reviews"). Read more reviews [here](http://joshuahoover.com/category/entertainment/movie-review/).*
+*This post is part of my [Way late reviews](/way-late-reviews/ "Way late reviews"). Read more reviews [here](/categories/movie-reviews/).*

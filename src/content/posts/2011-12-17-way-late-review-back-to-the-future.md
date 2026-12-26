@@ -15,7 +15,7 @@ wpId: 1515
 wpSlug: "way-late-review-back-to-the-future"
 wpLink: "https://joshuahoover.com/way-late-review-back-to-the-future/"
 ---
-[![](http://ws.assoc-amazon.com/widgets/q?_encoding=UTF8&Format=_SL160_&ASIN=B00198X0UO&MarketPlace=US&ID=AsinImage&WS=1&tag=imustbeanacro-20&ServiceVersion=20070822 "Purchase on Amazon.com")](http://www.amazon.com/gp/product/B00198X0UO/ref=as_li_ss_il?ie=UTF8&tag=imustbeanacro-20&linkCode=as2&camp=217145&creative=399369&creativeASIN=B00198X0UO)Nostalgia heavily tints a movie like [Back to the Future](http://www.imdb.com/title/tt0088763/ "IMDB page") for someone my age. It's not just another movie. It's a phenomenon. Michael J. Fox. Huey Lewis and the News. 1985. As my son likes to say, "good times, good times."
+Nostalgia heavily tints a movie like [Back to the Future](http://www.imdb.com/title/tt0088763/ "IMDB page") for someone my age. It's not just another movie. It's a phenomenon. Michael J. Fox. Huey Lewis and the News. 1985. As my son likes to say, "good times, good times."
 
 Watching the movie always feels familiar and comforting. This time around I watched it in a wonderfully remastered Blu-ray. Wow! What a difference that makes. If you like the movies, then I highly suggest picking up the triology on Blu-ray. The picture is so much better than what I saw last on DVD.
 
@@ -27,4 +27,4 @@ Nostalgia is strange, especially when it comes to movies. When I think of Back t
 
 ⭐⭐⭐⭐
 
-*This post is part of my [Way late reviews](http://joshuahoover.com/2011/11/15/way-late-reviews/ "Way late reviews"). Read more reviews [here](http://joshuahoover.com/category/entertainment/movie-review/).*
+*This post is part of my [Way late reviews](/way-late-reviews/ "Way late reviews"). Read more reviews [here](/categories/movie-reviews/).*

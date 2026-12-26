@@ -15,7 +15,7 @@ wpId: 1866
 wpSlug: "way-late-review-midnight-in-paris"
 wpLink: "https://joshuahoover.com/way-late-review-midnight-in-paris/"
 ---
-[![](http://ws.assoc-amazon.com/widgets/q?_encoding=UTF8&Format=_SL160_&ASIN=B005MYEPXC&MarketPlace=US&ID=AsinImage&WS=1&tag=imustbeanacro-20&ServiceVersion=20070822 "Purchase on Amazon.com")](http://www.amazon.com/gp/product/B005MYEPXC/ref=as_li_ss_il?ie=UTF8&tag=imustbeanacro-20&linkCode=as2&camp=1789&creative=390957&creativeASIN=B005MYEPXC)![](http://www.assoc-amazon.com/e/ir?t=imustbeanacro-20&l=as2&o=1&a=B005MYEPXC)When we look back on the year in movies of 2011 we might see it as a pinnacle year for nostalgia. There were numerous super hero movies that have a long history in comic books. Super 8 was nothing if not a call back to the "good old days" of the 1980's. We even saw a new muppet movie that valiantly tried to revive our felt covered friends. Enter Woody Allen's [Midnight in Paris](http://www.imdb.com/title/tt1605783/ "IMDB page"), a film that is all about nostalgia.
+When we look back on the year in movies of 2011 we might see it as a pinnacle year for nostalgia. There were numerous super hero movies that have a long history in comic books. Super 8 was nothing if not a call back to the "good old days" of the 1980's. We even saw a new muppet movie that valiantly tried to revive our felt covered friends. Enter Woody Allen's [Midnight in Paris](http://www.imdb.com/title/tt1605783/ "IMDB page"), a film that is all about nostalgia.
 
 Gil (Owen Wilson) and Inez (Rachel McAdams) are an engaged couple tagging along with Inez's mom (Mimi Kennedy) and dad (Kurt Fuller) in Paris. Gil is an author who makes his money writing screenplays for Hollywood films. Gil's real passion is to become a great writer. He stopped writing Hollywood scripts he wasn't proud of and started writing a novel centered on a nostalgia store owner. Inez and her parents think this is ridiculous. Gil should go for the money. From early on it's made clear that Inez and her parents are all about the money. In fact, they're so much about the money and themselves that it's hard to believe that Gil would tolerate the trio let alone be engaged to the daughter.
 
@@ -31,4 +31,4 @@ Overall Midnight in Paris was an enjoyable film. It's neither a full blown comed
 
 ⭐⭐⭐½
 
-*This post is part of my [Way late reviews](http://joshuahoover.com/2011/11/15/way-late-reviews/ "Way late reviews"). Read more reviews [here](http://joshuahoover.com/category/entertainment/movie-review/).*
+*This post is part of my [Way late reviews](/way-late-reviews/ "Way late reviews"). Read more reviews [here](/categories/movie-reviews/).*

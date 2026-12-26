@@ -15,7 +15,7 @@ wpId: 2902
 wpSlug: "way-late-review-haywire"
 wpLink: "https://joshuahoover.com/way-late-review-haywire/"
 ---
-[![](http://ws.assoc-amazon.com/widgets/q?_encoding=UTF8&Format=_SL160_&ASIN=B007C4ZJ3K&MarketPlace=US&ID=AsinImage&WS=1&tag=imustbeanacro-20&ServiceVersion=20070822 "Purchase on Amazon.com")](http://www.amazon.com/gp/product/B007C4ZJ3K/ref=as_li_ss_il?ie=UTF8&tag=imustbeanacro-20&linkCode=as2&camp=1789&creative=390957&creativeASIN=B007C4ZJ3K)![](http://www.assoc-amazon.com/e/ir?t=imustbeanacro-20&l=as2&o=1&a=B007C4ZJ3K)Steven Soderbergh could have made the female Bourne movie. I'm afraid Joe Wright beat him to that with 2011's [Hanna](http://www.imdb.com/title/tt0993842/ "IMDB page"). Granted, Hanna was an adolescent girl set in a bizarre modern day fairy tale. [Haywire](http://www.imdb.com/title/tt1506999/ "IMDB page") replaces the girl with a woman MMA fighter and trades the fairy tale for mostly mundane exposition.
+Steven Soderbergh could have made the female Bourne movie. I'm afraid Joe Wright beat him to that with 2011's [Hanna](http://www.imdb.com/title/tt0993842/ "IMDB page"). Granted, Hanna was an adolescent girl set in a bizarre modern day fairy tale. [Haywire](http://www.imdb.com/title/tt1506999/ "IMDB page") replaces the girl with a woman MMA fighter and trades the fairy tale for mostly mundane exposition.
 
 Mallory Kane (Gina Carano) is on the run. It's not clear what for exactly in the opening moments of the film but we learn quickly that someone is not happy with her being out and about. There is something different about Mallory. Within minutes she is bashing in the head of Channing Tatum as she makes a run for it out of the rural diner. She forces a young man to get in his car and give her the keys. And away they go.
 
@@ -27,4 +27,4 @@ When there is action, it's quite good. The fighting is not cut up with quick edi
 
 ⭐⭐½
 
-*This post is part of my [Way late reviews](http://joshuahoover.com/2011/11/15/way-late-reviews/ "Way late reviews"). Read more reviews [here](http://joshuahoover.com/category/entertainment/movie-review/).*
+*This post is part of my [Way late reviews](/way-late-reviews/ "Way late reviews"). Read more reviews [here](/categories/movie-reviews/).*

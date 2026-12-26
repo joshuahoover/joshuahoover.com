@@ -16,7 +16,7 @@ wpId: 2623
 wpSlug: "way-late-review-young-adult"
 wpLink: "https://joshuahoover.com/way-late-review-young-adult/"
 ---
-[![](http://ws.assoc-amazon.com/widgets/q?_encoding=UTF8&Format=_SL160_&ASIN=B005FITILO&MarketPlace=US&ID=AsinImage&WS=1&tag=imustbeanacro-20&ServiceVersion=20070822 "Purchase on Amazon.com")](http://www.amazon.com/gp/product/B005FITILO/ref=as_li_ss_il?ie=UTF8&tag=imustbeanacro-20&linkCode=as2&camp=1789&creative=390957&creativeASIN=B005FITILO)![](http://www.assoc-amazon.com/e/ir?t=imustbeanacro-20&l=as2&o=1&a=B005FITILO)At least one definition of narcissism is stated as "Extreme selfishness, with a grandiose view of one's own talents and a craving for admiration." Or see the main character in [Young Adult](http://www.imdb.com/title/tt1625346/ "IMDB page"), Mavis Gary (Charlize Theron). She is the walking definition.
+At least one definition of narcissism is stated as "Extreme selfishness, with a grandiose view of one's own talents and a craving for admiration." Or see the main character in [Young Adult](http://www.imdb.com/title/tt1625346/ "IMDB page"), Mavis Gary (Charlize Theron). She is the walking definition.
 
 Mavis writes young adult fiction. Throughout the film she struggles to write one last book in a series she is the ghost writer for. It becomes clear that Mavis is not so much writing about a teenage character set in a different world. She writes what she knows and what she knows, or at least thinks she knows, is herself. There is an interesting play of meta narrative going on whenever the author sits with her laptop and types some new prose.
 
@@ -30,4 +30,4 @@ The journey to destroy a marriage and fulfill the selfish desires of a despicabl
 
 ⭐⭐⭐⭐
 
-*This post is part of my [Way late reviews](http://joshuahoover.com/2011/11/15/way-late-reviews/ "Way late reviews"). Read more reviews [here](http://joshuahoover.com/category/entertainment/movie-review/).*
+*This post is part of my [Way late reviews](/way-late-reviews/ "Way late reviews"). Read more reviews [here](/categories/movie-reviews/).*

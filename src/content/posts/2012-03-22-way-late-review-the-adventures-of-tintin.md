@@ -16,10 +16,10 @@ wpId: 2451
 wpSlug: "way-late-review-the-adventures-of-tintin"
 wpLink: "https://joshuahoover.com/way-late-review-the-adventures-of-tintin/"
 ---
-[![](http://ws.assoc-amazon.com/widgets/q?_encoding=UTF8&Format=_SL160_&ASIN=B0034G4P4Y&MarketPlace=US&ID=AsinImage&WS=1&tag=imustbeanacro-20&ServiceVersion=20070822 "Purchase on Amazon.com")](http://www.amazon.com/gp/product/B0034G4P4Y/ref=as_li_ss_il?ie=UTF8&tag=imustbeanacro-20&linkCode=as2&camp=1789&creative=390957&creativeASIN=B0034G4P4Y)![](http://www.assoc-amazon.com/e/ir?t=imustbeanacro-20&l=as2&o=1&a=B0034G4P4Y)2011's scariest movie of the year, [The Adventures of Tintin](http://www.imdb.com/title/tt0983193/ "IMDB page")? Maybe not, but the animation style first made popular by the just as terrifying Polar Express is not comforting. Even more disconcerting is Tintin's orange on a toothpick head. His boyish looks mashed up with his Bourne like skills don't make sense. Every other character in the movie seems to have oversize cucumbers for noses. It's as if Gonzo mated with a human. Bizarre.
+2011's scariest movie of the year, [The Adventures of Tintin](http://www.imdb.com/title/tt0983193/ "IMDB page")? Maybe not, but the animation style first made popular by the just as terrifying Polar Express is not comforting. Even more disconcerting is Tintin's orange on a toothpick head. His boyish looks mashed up with his Bourne like skills don't make sense. Every other character in the movie seems to have oversize cucumbers for noses. It's as if Gonzo mated with a human. Bizarre.
 
 Beyond the off putting looks of the characters in Tintin, there is a somewhat fun adventure movie buried underneath. Not a great screenplay by any stretch, as Tintin annoyingly rushes through endless iterations of journalistic "by golly, I've found another clue!" moments, the film sprints into action set pieces as if those will make up for the cold characters. Whatever magic Spielberg or Peter Jackson could lend the movie goes wasted on animation that fails to deliver and a mundane screenplay.
 
 ⭐⭐
 
-*This post is part of my [Way late reviews](http://joshuahoover.com/2011/11/15/way-late-reviews/ "Way late reviews"). Read more reviews [here](http://joshuahoover.com/category/entertainment/movie-review/).*
+*This post is part of my [Way late reviews](/way-late-reviews/ "Way late reviews"). Read more reviews [here](/categories/movie-reviews/).*

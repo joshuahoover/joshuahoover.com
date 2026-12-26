@@ -15,7 +15,7 @@ wpId: 2143
 wpSlug: "way-late-review-contagion"
 wpLink: "https://joshuahoover.com/way-late-review-contagion/"
 ---
-[![](http://ws.assoc-amazon.com/widgets/q?_encoding=UTF8&Format=_SL160_&ASIN=B005WFWVL4&MarketPlace=US&ID=AsinImage&WS=1&tag=imustbeanacro-20&ServiceVersion=20070822 "Purchase on Amazon.com")](http://www.amazon.com/gp/product/B005WFWVL4/ref=as_li_ss_il?ie=UTF8&tag=imustbeanacro-20&linkCode=as2&camp=1789&creative=390957&creativeASIN=B005WFWVL4)![](http://www.assoc-amazon.com/e/ir?t=imustbeanacro-20&l=as2&o=1&a=B005WFWVL4)Sterile. That is the first word that comes to mind when describing Steven Soderbergh's [Contagion](http://www.imdb.com/title/tt1598778/ "IMDB page"), which is strange considering the film centers on a killer disease that threatens to finish off all of mankind. Maybe the paradox of a cold and calculated film about a disgusting and deadly disease is intentional. [Outbreak](http://www.imdb.com/title/tt0114069/ "IMDB page") it is not.
+Sterile. That is the first word that comes to mind when describing Steven Soderbergh's [Contagion](http://www.imdb.com/title/tt1598778/ "IMDB page"), which is strange considering the film centers on a killer disease that threatens to finish off all of mankind. Maybe the paradox of a cold and calculated film about a disgusting and deadly disease is intentional. [Outbreak](http://www.imdb.com/title/tt0114069/ "IMDB page") it is not.
 
 There is no time to waste. The first victims of the disease are shown traveling as they begin to show signs of not feeling well. Every item touched by one of these characters in these scenes is front and center. In case we weren't already aware, it doesn't take much effort to transfer many forms of sickness to one another, Soderbergh hammers home that point.
 
@@ -25,4 +25,4 @@ Never completely satisfying as a drama or thriller, Contagion finds its sweet sp
 
 ⭐⭐⭐⭐
 
-*This post is part of my [Way late reviews](http://joshuahoover.com/2011/11/15/way-late-reviews/ "Way late reviews"). Read more reviews [here](http://joshuahoover.com/category/entertainment/movie-review/).*
+*This post is part of my [Way late reviews](/way-late-reviews/ "Way late reviews"). Read more reviews [here](/categories/movie-reviews/).*

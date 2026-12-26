@@ -18,7 +18,7 @@ wpId: 3198
 wpSlug: "way-late-review-the-notebook"
 wpLink: "https://joshuahoover.com/way-late-review-the-notebook/"
 ---
-[![](/images/wp/2012/09/the_notebook.jpg "Purchase on Amazon.com")](http://www.amazon.com/gp/product/B003B1X80Y/ref=as_li_ss_il?ie=UTF8&camp=1789&creative=390957&creativeASIN=B003B1X80Y&linkCode=as2&tag=imustbeanacro-20)![](http://www.assoc-amazon.com/e/ir?t=imustbeanacro-20&l=as2&o=1&a=B003B1X80Y)Romantic tales of years ago are not ones that I actively seek out. I don't have to, my wife fills that void. I have seen [The Notebook](http://www.imdb.com/title/tt0332280/ "IMDB page") twice now. I think I should have stopped at the first viewing. I recalled it being a harmless and mildly enjoyable romantic drama with a somewhat interesting twist. This time around I was nearly in tears...from boredom.
+[![](/images/wp/2012/09/the_notebook.jpg "Purchase on Amazon.com")](http://www.amazon.com/gp/product/B003B1X80Y/ref=as_li_ss_il?ie=UTF8&camp=1789&creative=390957&creativeASIN=B003B1X80Y&linkCode=as2&tag=imustbeanacro-20)Romantic tales of years ago are not ones that I actively seek out. I don't have to, my wife fills that void. I have seen [The Notebook](http://www.imdb.com/title/tt0332280/ "IMDB page") twice now. I think I should have stopped at the first viewing. I recalled it being a harmless and mildly enjoyable romantic drama with a somewhat interesting twist. This time around I was nearly in tears...from boredom.
 
 Duke (James Garner), an elderly man reads a romance novel in the form of a notebook to an elderly woman (Gena Rowlands) in a nursing home. The story is about a country boy with a free spirit, Noah (Ryan Gosling) and the rich southern belle, Allie. Boy pursues girl out of his social rank. Girl rejects his advances. Boy doesn't give up. Girl gives in. They fall madly in love. The girl's parents disapprove and do their best to ensure the two don't become anything more than a summer fling. Girl and boy eventually beat the odds and get back together - or do they? My description may seem to short change the emotion, the romance, the setting, the acting, the loving embraces and longing looks, but I only describe it in a way the director Nick Cassavetes portrays it on screen. It's as if scenes are only there to lead to the rip your heart out and slam it back in final act.
 
@@ -30,4 +30,4 @@ Competently made but dull overall, The Notebook desires to be more than just ano
 
 ⭐⭐
 
-*This post is part of my [Way late reviews](http://joshuahoover.com/2011/11/15/way-late-reviews/ "Way late reviews"). Read more reviews [here](http://joshuahoover.com/category/entertainment/movie-review/).*
+*This post is part of my [Way late reviews](/way-late-reviews/ "Way late reviews"). Read more reviews [here](/categories/movie-reviews/).*

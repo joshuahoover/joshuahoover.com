@@ -16,7 +16,7 @@ wpId: 2984
 wpSlug: "way-late-review-redbelt"
 wpLink: "https://joshuahoover.com/way-late-review-redbelt/"
 ---
-[![](/images/wp/2012/07/redbelt.jpeg "Purchase on Amazon.com")](http://www.amazon.com/gp/product/B001C5LLL4/ref=as_li_ss_il?ie=UTF8&tag=imustbeanacro-20&linkCode=as2&camp=1789&creative=390957&creativeASIN=B001C5LLL4)![](http://www.assoc-amazon.com/e/ir?t=imustbeanacro-20&l=as2&o=1&a=B001C5LLL4)Life can be strange, both the real and the fantasy portrayed on the screen. Fact is often stranger than fiction yet how is it that fiction can seem so unlikely? [Redbelt](http://www.imdb.com/title/tt1012804/ "IMDB page") is one of those films that pushes believability to its limits as conniving individuals weave together a scheme which relies on intricate details playing out just so. Thankfully the film is in the steady hands of writer and director David Mamet and a solid cast.
+[![](/images/wp/2012/07/redbelt.jpeg "Purchase on Amazon.com")](http://www.amazon.com/gp/product/B001C5LLL4/ref=as_li_ss_il?ie=UTF8&tag=imustbeanacro-20&linkCode=as2&camp=1789&creative=390957&creativeASIN=B001C5LLL4)Life can be strange, both the real and the fantasy portrayed on the screen. Fact is often stranger than fiction yet how is it that fiction can seem so unlikely? [Redbelt](http://www.imdb.com/title/tt1012804/ "IMDB page") is one of those films that pushes believability to its limits as conniving individuals weave together a scheme which relies on intricate details playing out just so. Thankfully the film is in the steady hands of writer and director David Mamet and a solid cast.
 
 Michael Terry (Chiwetel Ejiofor) is a Jiu Jitsu black belt. He is a man of principle and runs his school strictly on those principles which means he barely makes any money. No matter, Terry is more concerned with maintaining his integrity. His wife, however, is not. She worries about how they're going to live while Terry's business can barely make rent and her own business (clothes) struggles to keep them out of the red.
 
@@ -32,4 +32,4 @@ Chiwetel Ejiofor commands every moment on the screen. Mamet's dialog is as crisp
 
 ⭐⭐⭐⭐
 
-*This post is part of my [Way late reviews](http://joshuahoover.com/2011/11/15/way-late-reviews/ "Way late reviews"). Read more reviews [here](http://joshuahoover.com/category/entertainment/movie-review/).*
+*This post is part of my [Way late reviews](/way-late-reviews/ "Way late reviews"). Read more reviews [here](/categories/movie-reviews/).*

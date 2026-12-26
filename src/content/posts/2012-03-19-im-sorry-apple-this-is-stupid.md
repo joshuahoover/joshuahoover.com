@@ -20,4 +20,3 @@ Anyway, my son's iPod Touch looks like it's getting new music from Banshee 2.3.6
 
 P.S. Yes, I know my son can stream music from [Ubuntu One on his iPod](https://one.ubuntu.com/services/music/ "Ubuntu One Music Streaming"), but he wants the tracks on the device and playable through Apple's music app. Yet another hardening of the lock on the trunk.
 
-![](http://www.assoc-amazon.com/e/ir?t=imustbeanacro-20&l=as2&o=1&a=B002MAPT7U)

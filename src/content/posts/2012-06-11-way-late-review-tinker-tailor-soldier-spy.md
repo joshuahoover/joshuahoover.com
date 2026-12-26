@@ -16,7 +16,7 @@ wpId: 2655
 wpSlug: "way-late-review-tinker-tailor-soldier-spy"
 wpLink: "https://joshuahoover.com/way-late-review-tinker-tailor-soldier-spy/"
 ---
-[![](/images/wp/2012/06/tinker.jpg "Purchase on Amazon.com")](http://www.amazon.com/gp/product/B007G5K066/ref=as_li_ss_il?ie=UTF8&tag=imustbeanacro-20&linkCode=as2&camp=1789&creative=390957&creativeASIN=B007G5K066)![](http://www.assoc-amazon.com/e/ir?t=imustbeanacro-20&l=as2&o=1&a=B007G5K066)If ever there was a film where I felt like I should have had a hard time staying awake, [Tinker Tailor Soldier Spy](http://www.imdb.com/title/tt1340800/ "IMDB page") would be it. A "slow burn" if ever there was one. Scratch that. It's a slow burn hitching a ride on a tortoise.
+[![](/images/wp/2012/06/tinker.jpg "Purchase on Amazon.com")](http://www.amazon.com/gp/product/B007G5K066/ref=as_li_ss_il?ie=UTF8&tag=imustbeanacro-20&linkCode=as2&camp=1789&creative=390957&creativeASIN=B007G5K066)If ever there was a film where I felt like I should have had a hard time staying awake, [Tinker Tailor Soldier Spy](http://www.imdb.com/title/tt1340800/ "IMDB page") would be it. A "slow burn" if ever there was one. Scratch that. It's a slow burn hitching a ride on a tortoise.
 
 The Cold War is on and there is a spy within the ranks of MI-6. Former agent George Smiley (Gary Oldman) is brought back, years after being fired, to head up the investigation. His detective work leads him through all the potential suspects. He digs into every aspect of their whereabouts during a botched Hungarian operation. Smiley is looked upon with much suspicion since his sudden return leads many to doubt his allegiances.
 
@@ -28,4 +28,4 @@ Staying awake during a film is not a ringing endorsement. Yet Tinker Tailor Sold
 
 ⭐⭐⭐½
 
-*This post is part of my [Way late reviews](http://joshuahoover.com/2011/11/15/way-late-reviews/ "Way late reviews"). Read more reviews [here](http://joshuahoover.com/category/entertainment/movie-review/).*
+*This post is part of my [Way late reviews](/way-late-reviews/ "Way late reviews"). Read more reviews [here](/categories/movie-reviews/).*

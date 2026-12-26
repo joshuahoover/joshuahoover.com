@@ -16,7 +16,7 @@ wpId: 1643
 wpSlug: "way-late-review-rocky"
 wpLink: "https://joshuahoover.com/way-late-review-rocky/"
 ---
-[![](http://ws.assoc-amazon.com/widgets/q?_encoding=UTF8&Format=_SL160_&ASIN=B000JSI7DK&MarketPlace=US&ID=AsinImage&WS=1&tag=imustbeanacro-20&ServiceVersion=20070822 "Purchase on Amazon.com")](http://www.amazon.com/gp/product/B000JSI7DK/ref=as_li_ss_il?ie=UTF8&tag=imustbeanacro-20&linkCode=as2&camp=1789&creative=390957&creativeASIN=B000JSI7DK)I've seen [Rocky](http://www.imdb.com/title/tt0075148/ "IMDB page") so many times now it's hard to separate the memories of watching it from the film itself. It's gotten so bad that I often think scenes from the next two movies were in the original.
+I've seen [Rocky](http://www.imdb.com/title/tt0075148/ "IMDB page") so many times now it's hard to separate the memories of watching it from the film itself. It's gotten so bad that I often think scenes from the next two movies were in the original.
 
 The best sports movies are often less about the sport and more about the men and women involved. Rocky is no exception. No doubt, the final match between the underdog Rocky Balboa (Sylvester Stallone) and the cocky heavy weight champ, Apollo Creed (Carl Weathers), is emotionally charged like no other. That bout is also a giant step forward for filming boxing, as it was the first to use what became the steadicam. But to focus on that big showdown is to miss that Rocky is really a character study.
 
@@ -28,4 +28,4 @@ The transformation of Rocky from the smoking, drinking, seldom motivated individ
 
 ⭐⭐⭐⭐⭐
 
-*This post is part of my [Way late reviews](http://joshuahoover.com/2011/11/15/way-late-reviews/ "Way late reviews"). Read more reviews [here](http://joshuahoover.com/category/entertainment/movie-review/).*
+*This post is part of my [Way late reviews](/way-late-reviews/ "Way late reviews"). Read more reviews [here](/categories/movie-reviews/).*

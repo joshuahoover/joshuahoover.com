@@ -16,4 +16,4 @@ wpLink: "https://joshuahoover.com/quote-from-ec-do-you-think-say-uncle-is-a-vers
 
 You'd swear I was making this one up, but my wife was there to hear it along with me today. We were getting out of the car this afternoon to go to the store and our seven year old, EC, asks this question out of the blue to his mom and me. Ummm...
 
-One day I'll write more about EC to give a little background on him. As you might have guessed, based on [all of his quotes](/category/ec-quotes/ "EC's quotes") I've posted here (and that's just the tip of the iceberg), he's a pretty interesting little guy. For now, let's just enjoy the quote machine that is my son. :)
+One day I'll write more about EC to give a little background on him. As you might have guessed, based on [all of his quotes](/categories/ec-quotes/ "EC's quotes") I've posted here (and that's just the tip of the iceberg), he's a pretty interesting little guy. For now, let's just enjoy the quote machine that is my son. :)

@@ -15,7 +15,7 @@ wpId: 2635
 wpSlug: "way-late-review-martha-marcy-may-marlene"
 wpLink: "https://joshuahoover.com/way-late-review-martha-marcy-may-marlene/"
 ---
-[![](http://ws.assoc-amazon.com/widgets/q?_encoding=UTF8&Format=_SL160_&ASIN=B006OV7S1I&MarketPlace=US&ID=AsinImage&WS=1&tag=imustbeanacro-20&ServiceVersion=20070822 "Purchase on Amazon.com")](http://www.amazon.com/gp/product/B006OV7S1I/ref=as_li_ss_il?ie=UTF8&tag=imustbeanacro-20&linkCode=as2&camp=1789&creative=390957&creativeASIN=B006OV7S1I)![](http://www.assoc-amazon.com/e/ir?t=imustbeanacro-20&l=as2&o=1&a=B006OV7S1I)Quiet yet creepy. Not exactly a drama, yet definitely not a horror film, [Martha Marcy May Marlene](http://www.imdb.com/title/tt1441326/ "IMDB page") paints a haunting picture of the effects of a Manson Family like cult on a young woman who fled the terrifying backwoods group and attempts a return to normalcy.
+Quiet yet creepy. Not exactly a drama, yet definitely not a horror film, [Martha Marcy May Marlene](http://www.imdb.com/title/tt1441326/ "IMDB page") paints a haunting picture of the effects of a Manson Family like cult on a young woman who fled the terrifying backwoods group and attempts a return to normalcy.
 
 Martha (Elizabeth Olsen) reconnects with her sister, Lucy (Sarah Paulson), after running away from the rural New York cult she called home for some time. Lucy hasn't seen her or heard from Martha in at least a couple years. She is filled with joy to bring her home, yet perplexed by where her little sister has been all this time without contact with family or friends. Martha says very little. She is a ball of nerves yet outwardly appearing subdued. Lucy's husband, Ted (Hugh Dancy), does his best to welcome Martha into his home. He too isn't sure how to take Martha's odd behavior. The first bizarre act being when Martha goes for a swim in the lake behind the house - sans clothes. Lucy yells at her sister to get out of the water and to put her clothes on. Marcy abides and looks honestly confused by the anger directed at her. Doesn't everyone go skinny dipping in a public lake in the morning?
 
@@ -27,4 +27,4 @@ The ending is consistent with the rest of the film. Some may feel cheated, but n
 
 ⭐⭐⭐⭐
 
-*This post is part of my [Way late reviews](http://joshuahoover.com/2011/11/15/way-late-reviews/ "Way late reviews"). Read more reviews [here](http://joshuahoover.com/category/entertainment/movie-review/).*
+*This post is part of my [Way late reviews](/way-late-reviews/ "Way late reviews"). Read more reviews [here](/categories/movie-reviews/).*

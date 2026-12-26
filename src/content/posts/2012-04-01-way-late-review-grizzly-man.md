@@ -16,7 +16,7 @@ wpId: 2460
 wpSlug: "way-late-review-grizzly-man"
 wpLink: "https://joshuahoover.com/way-late-review-grizzly-man/"
 ---
-[![](http://ws.assoc-amazon.com/widgets/q?_encoding=UTF8&Format=_SL160_&ASIN=B002IKBEWS&MarketPlace=US&ID=AsinImage&WS=1&tag=imustbeanacro-20&ServiceVersion=20070822 "Purchase on Amazon.com")](http://www.amazon.com/gp/product/B002IKBEWS/ref=as_li_ss_il?ie=UTF8&tag=imustbeanacro-20&linkCode=as2&camp=1789&creative=390957&creativeASIN=B002IKBEWS)![](http://www.assoc-amazon.com/e/ir?t=imustbeanacro-20&l=as2&o=1&a=B002IKBEWS)Timothy Treadwell and Werner Herzog were made for each other. Unfortunately their meeting meant the death of Treadwell, as Herzog's [Grizzly Man](http://www.imdb.com/title/tt0427312/ "IMDB page") documents Treadwell's life and death at the paws of the grizzly bears Treadwell felt were his surrogate family.
+Timothy Treadwell and Werner Herzog were made for each other. Unfortunately their meeting meant the death of Treadwell, as Herzog's [Grizzly Man](http://www.imdb.com/title/tt0427312/ "IMDB page") documents Treadwell's life and death at the paws of the grizzly bears Treadwell felt were his surrogate family.
 
 Knowing how things end makes Grizzly Man an uncomfortable watch, not because we get to see a bear rip a man and his girlfriend to shreds (we don't), but because a majority of the film is filled with laughs. For example the movie opens with Treadwell talking about being a warrior, a samurai of sorts as bears roam behind him. Seriously? Herzog finds a plethora of odd footage Treadwell shot of himself, the bears, and the rest of nature around him. Perhaps even stranger are some of the role players, such as the coroner whose every movement and word have creepy connotations. Herzog can't help himself, as even the seemingly mundane pilot who flew the grizzly man in and out of the Alaska wilderness is introduced with a subtitle of pilot and former rodeo performer. And, like most Herzog documentaries, the narrative is done by the director, not only for exposition but to opine. The deadpan delivery makes it hard to know if Herzog is part of the comedy or sincerely trying to make a point.
 
@@ -28,4 +28,4 @@ A fascinating character study filled with uncomfortable laughs, Grizzly Man succ
 
 ⭐⭐⭐⭐⭐
 
-*This post is part of my [Way late reviews](http://joshuahoover.com/2011/11/15/way-late-reviews/ "Way late reviews"). Read more reviews [here](http://joshuahoover.com/category/entertainment/movie-review/).*
+*This post is part of my [Way late reviews](/way-late-reviews/ "Way late reviews"). Read more reviews [here](/categories/movie-reviews/).*

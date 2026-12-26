@@ -16,7 +16,7 @@ wpId: 2159
 wpSlug: "way-late-review-higher-ground"
 wpLink: "https://joshuahoover.com/way-late-review-higher-ground/"
 ---
-[![](http://ws.assoc-amazon.com/widgets/q?_encoding=UTF8&Format=_SL160_&ASIN=B005TK2252&MarketPlace=US&ID=AsinImage&WS=1&tag=imustbeanacro-20&ServiceVersion=20070822 "Purchase on Amazon.com")](http://www.amazon.com/gp/product/B005TK2252/ref=as_li_ss_il?ie=UTF8&tag=imustbeanacro-20&linkCode=as2&camp=1789&creative=390957&creativeASIN=B005TK2252)![](http://www.assoc-amazon.com/e/ir?t=imustbeanacro-20&l=as2&o=1&a=B005TK2252)Daring to tackle a subject that seems to be ever harder for even a small Hollywood film to cover as each day passes, [Higher Ground](http://www.imdb.com/title/tt1562568/ "IMDB page") paints a heartfelt and honest picture of one woman's journey in and through and eventually out of the Christian faith.
+Daring to tackle a subject that seems to be ever harder for even a small Hollywood film to cover as each day passes, [Higher Ground](http://www.imdb.com/title/tt1562568/ "IMDB page") paints a heartfelt and honest picture of one woman's journey in and through and eventually out of the Christian faith.
 
 Corinne (Vera Farmiga) is a young girl at what appears to be some sort of Bible vacation school. The pastor presses the young children in front of him for a decision to invite Jesus into their hearts. It's a tactic that would likely make [Charles Finney](http://en.wikipedia.org/wiki/Charles_Grandison_Finney "Wikipedia page") beam in pride and [John Calvin](http://en.wikipedia.org/wiki/John_calvin "Wikipedia page") weep. After surveying the kids around her, Corinne raises her hand in response to the pastor's plea. Thus begins Corinne's journey of faith.
 
@@ -36,4 +36,4 @@ Vera Farmiga succeeds in not only carrying the load of this film based on real l
 
 ⭐⭐⭐⭐
 
-*This post is part of my [Way late reviews](http://joshuahoover.com/2011/11/15/way-late-reviews/ "Way late reviews"). Read more reviews [here](http://joshuahoover.com/category/entertainment/movie-review/).*
+*This post is part of my [Way late reviews](/way-late-reviews/ "Way late reviews"). Read more reviews [here](/categories/movie-reviews/).*

@@ -16,7 +16,7 @@ wpId: 2003
 wpSlug: "way-late-review-buck"
 wpLink: "https://joshuahoover.com/way-late-review-buck/"
 ---
-[![](http://ws.assoc-amazon.com/widgets/q?_encoding=UTF8&Format=_SL160_&ASIN=B0064NLQMI&MarketPlace=US&ID=AsinImage&WS=1&tag=imustbeanacro-20&ServiceVersion=20070822 "Purchase on Amazon.com")](http://www.amazon.com/gp/product/B0064NLQMI/ref=as_li_ss_il?ie=UTF8&tag=imustbeanacro-20&linkCode=as2&camp=1789&creative=390957&creativeASIN=B0064NLQMI)![](http://www.assoc-amazon.com/e/ir?t=imustbeanacro-20&l=as2&o=1&a=B0064NLQMI)The way we treat animals can often speak volumes about us. The types of pets we have (or don't have) can also say a lot about us. The behavior of the pet can often reflect a lot on its owner. If Buck Brannaman's horses reflect on him then the man is one of the greatest people to walk this planet today.
+The way we treat animals can often speak volumes about us. The types of pets we have (or don't have) can also say a lot about us. The behavior of the pet can often reflect a lot on its owner. If Buck Brannaman's horses reflect on him then the man is one of the greatest people to walk this planet today.
 
 [Buck](http://www.imdb.com/title/tt1753549/ "IMDB page") is a documentary focused on Brannaman, the inspiration for The Horse Whisperer. Buck travels across the country, about forty weeks out of the year, putting on horse training clinics. His demeanour is that of a quiet cowboy who appears to possess magical powers when it comes to training horses. People attend his clinics in hopes that Buck can help them train their horse, even when the owners have all but given up hope on their four legged friend. And train them he does, often both the horse and the owner. Buck doesn't do this in a belligerent manner. He never chastises anyone. We never see him lose his cool. He calmly but firmly trains the horse and provides words of wisdom to the owners in that same way.
 
@@ -28,4 +28,4 @@ A nicely shot documentary, which is a refreshing change of pace from the run and
 
 ⭐⭐⭐⭐
 
-*This post is part of my [Way late reviews](http://joshuahoover.com/2011/11/15/way-late-reviews/ "Way late reviews"). Read more reviews [here](http://joshuahoover.com/category/entertainment/movie-review/).*
+*This post is part of my [Way late reviews](/way-late-reviews/ "Way late reviews"). Read more reviews [here](/categories/movie-reviews/).*

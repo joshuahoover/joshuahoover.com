@@ -14,7 +14,7 @@ wpId: 2035
 wpSlug: "way-late-review-dolphin-tale"
 wpLink: "https://joshuahoover.com/way-late-review-dolphin-tale/"
 ---
-[![](http://ws.assoc-amazon.com/widgets/q?_encoding=UTF8&Format=_SL160_&ASIN=B004EPZ01Q&MarketPlace=US&ID=AsinImage&WS=1&tag=imustbeanacro-20&ServiceVersion=20070822 "Purchase on Amazon.com")](http://www.amazon.com/gp/product/B004EPZ01Q/ref=as_li_ss_il?ie=UTF8&tag=imustbeanacro-20&linkCode=as2&camp=1789&creative=390957&creativeASIN=B004EPZ01Q)![](http://www.assoc-amazon.com/e/ir?t=imustbeanacro-20&l=as2&o=1&a=B004EPZ01Q)No one tell the FBI that schools all around the country are likely violating copyright law by showing flicks to the public for the price of a suggested donation. These thieves are harming Hollywood and must be stopped! I can neither confirm or deny that I saw [Dolphin Tale](http://www.imdb.com/title/tt1564349/ "IMDB page") at such an event.
+No one tell the FBI that schools all around the country are likely violating copyright law by showing flicks to the public for the price of a suggested donation. These thieves are harming Hollywood and must be stopped! I can neither confirm or deny that I saw [Dolphin Tale](http://www.imdb.com/title/tt1564349/ "IMDB page") at such an event.
 
 Some might argue that my neutral feelings towards Dolphin Tale came about because I feared the punishment that was surely to come. Or they might argue that the dimly lit picture and faint audio in an auditorium tainted not only my viewing experience but the film as a whole. Even taking all that into consideration, I can confidently say that the (based on a true story) movie about a dolphin that loses its tail and not only lives but gets an artificial replacement tail is not great, nor is it terrible. It's OK at best. Much to my disappointment, as the first thirty minutes of the movie had me believing it might have some real promise.
 
@@ -28,4 +28,4 @@ Dolphin Tale could have been a really good film. That is what makes it so frustr
 
 ⭐⭐½
 
-*This post is part of my [Way late reviews](http://joshuahoover.com/2011/11/15/way-late-reviews/ "Way late reviews"). Read more reviews [here](http://joshuahoover.com/category/entertainment/movie-review/).*
+*This post is part of my [Way late reviews](/way-late-reviews/ "Way late reviews"). Read more reviews [here](/categories/movie-reviews/).*

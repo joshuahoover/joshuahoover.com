@@ -17,7 +17,7 @@ wpId: 3415
 wpSlug: "way-late-review-dial-m-for-murder"
 wpLink: "https://joshuahoover.com/way-late-review-dial-m-for-murder/"
 ---
-[![](/images/wp/2012/10/dial_m_for_murder.jpg "Purchase on Amazon.com")](http://www.amazon.com/gp/product/B008ERNLTS/ref=as_li_ss_il?ie=UTF8&camp=1789&creative=390957&creativeASIN=B008ERNLTS&linkCode=as2&tag=imustbeanacro-20)![](http://www.assoc-amazon.com/e/ir?t=imustbeanacro-20&l=as2&o=1&a=B008ERNLTS)  
+[![](/images/wp/2012/10/dial_m_for_murder.jpg "Purchase on Amazon.com")](http://www.amazon.com/gp/product/B008ERNLTS/ref=as_li_ss_il?ie=UTF8&camp=1789&creative=390957&creativeASIN=B008ERNLTS&linkCode=as2&tag=imustbeanacro-20)  
 Having been scarred by seeing the most terrifying scenes of [The Birds](http://www.imdb.com/title/tt0056869/ "IMDB page") at a young age, I've mostly avoided Alfred Hitchcock's films. Nothing personal, it's just the thought of those feathered killers that kept me away. After many years I think I've finally recovered and am able to take in the renowned filmmaker's archive. Since it was on Netflix streaming, I decided to watch [Dial M for Murder](http://www.imdb.com/title/tt0046912/ "IMDB page").
 
 Tony (Ray Milland) is a former tennis star whose wealthy wife, Margot (Grace Kelly) is cheating on him with an American crime writer Mark (Robert Cummings). Tony finds this out and decides he's going to kill his unfaithful wife. The deceit within deceit proceeds with no shortage of twists for which even I, a Hitchcock newbie, am aware are a hallmark of the prolific director.
@@ -30,4 +30,4 @@ Dial M for Murder feels more like a play than a film due to its single setting. 
 
 ⭐⭐⭐½
 
-*This post is part of my [Way late reviews](http://joshuahoover.com/2011/11/15/way-late-reviews/ "Way late reviews"). Read more reviews [here](http://joshuahoover.com/category/entertainment/movie-review/).*
+*This post is part of my [Way late reviews](/way-late-reviews/ "Way late reviews"). Read more reviews [here](/categories/movie-reviews/).*

@@ -17,7 +17,7 @@ wpId: 3361
 wpSlug: "way-late-review-the-grey"
 wpLink: "https://joshuahoover.com/way-late-review-the-grey/"
 ---
-[![](/images/wp/2012/10/the_grey.jpg "Purchase on Amazon.com")](http://www.amazon.com/gp/product/B005LAIIS0/ref=as_li_ss_il?ie=UTF8&camp=1789&creative=390957&creativeASIN=B005LAIIS0&linkCode=as2&tag=imustbeanacro-20)![](http://www.assoc-amazon.com/e/ir?t=imustbeanacro-20&l=as2&o=1&a=B005LAIIS0)  
+[![](/images/wp/2012/10/the_grey.jpg "Purchase on Amazon.com")](http://www.amazon.com/gp/product/B005LAIIS0/ref=as_li_ss_il?ie=UTF8&camp=1789&creative=390957&creativeASIN=B005LAIIS0&linkCode=as2&tag=imustbeanacro-20)  
 Based on how some (many?) would describe [The Grey](http://www.imdb.com/title/tt1601913/ "IMDB page"), it was all about Liam Neeson punching some wolves in the face. When did Liam Neeson become 80's circa Sylvester Stallone? I remember him most for his roles in [Schindler's List](http://www.imdb.com/title/tt0108052/ "IMDB page"), [Michael Collins](http://www.imdb.com/title/tt0117039/ "IMDB page"), and [Rob Roy](http://www.imdb.com/title/tt0114287/ "IMDB page"). Certainly it's the 2000's where Neeson's name becomes associated with big action with little brains. The Grey is a little more intelligent and nuanced than his action films of late. In other words, there is more to it than awesome action set pieces and our favorite Irish tough guy bashing in the brains of monster wolves.
 
 Some rough and tumble guys make a living drilling for oil in Alaska. John Ottway (Liam Neeson) has the honor of protecting them from wolves. He uses a rifle to pick off the predators before the canines pick off the men. The team sets off for a new job on a flight. The ride goes from rough to tragic and crashes into the Alaskan wilderness. Seven men survive only to find themselves in a new battle for their lives. They're being hunted by a pack of wolves whose territory they've intruded on. To call these animals "wolves" is like calling a T-Rex "Barney". These wolves are on the Barry Bonds training program. In fact, Barry Bonds would likely advise these wolves to lay off the [PEDs](http://en.wikipedia.org/wiki/Performance-enhancing_drugs "Performance enhancing drugs - wiki page").
@@ -30,4 +30,4 @@ More than a wilderness survival thriller, The Grey takes the sub-genre and conte
 
 ⭐⭐⭐⭐
 
-*This post is part of my [Way late reviews](http://joshuahoover.com/2011/11/15/way-late-reviews/ "Way late reviews"). Read more reviews [here](http://joshuahoover.com/category/entertainment/movie-review/).*
+*This post is part of my [Way late reviews](/way-late-reviews/ "Way late reviews"). Read more reviews [here](/categories/movie-reviews/).*

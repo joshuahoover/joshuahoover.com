@@ -16,7 +16,7 @@ wpId: 3034
 wpSlug: "way-late-review-another-earth"
 wpLink: "https://joshuahoover.com/way-late-review-another-earth/"
 ---
-[![](/images/wp/2012/07/another_earth.jpg "Purchase on Amazon.com")](http://www.amazon.com/gp/product/B005LZW8FO/ref=as_li_ss_il?ie=UTF8&camp=1789&creative=390957&creativeASIN=B005LZW8FO&linkCode=as2&tag=imustbeanacro-20)![](http://www.assoc-amazon.com/e/ir?t=imustbeanacro-20&l=as2&o=1&a=B005LZW8FO)The odds of finding two dramas with female leads dealing with depression set to a sci-fi backdrop released in the same year seems unlikely. I thought [Melancholia](http://joshuahoover.com/2012/06/08/way-late-review-melancholia/ "Way late review: Melancholia") would fill that niche but that was until I watched [Another Earth](http://www.imdb.com/title/tt1549572/ "IMDB page").
+[![](/images/wp/2012/07/another_earth.jpg "Purchase on Amazon.com")](http://www.amazon.com/gp/product/B005LZW8FO/ref=as_li_ss_il?ie=UTF8&camp=1789&creative=390957&creativeASIN=B005LZW8FO&linkCode=as2&tag=imustbeanacro-20)The odds of finding two dramas with female leads dealing with depression set to a sci-fi backdrop released in the same year seems unlikely. I thought [Melancholia](/way-late-review-melancholia/ "Way late review: Melancholia") would fill that niche but that was until I watched [Another Earth](http://www.imdb.com/title/tt1549572/ "IMDB page").
 
 Rhoda (Brit Marling) is smart. She's going to attend MIT and study astrophysics. That was the plan until one night she drives home after a party and slams into another car with a family of three. Mom and son die, leaving the husband John (William Mapother) in a coma he eventually comes out of. John never learns the name of the teenager responsible for killing his wife and son. Rhoda serves four years in prison. The once promising braniac is rendered a shell of herself. She is so ridden with guilt she can only muster up the courage to take a job as a janitor. Even though she doesn't say it, Rhoda doesn't believe she deserves a better life after having taken the lives of others.
 
@@ -30,4 +30,4 @@ The end is satisfactory if not a bit hokie due to the idea of a mirrored Earth c
 
 ⭐⭐⭐½
 
-*This post is part of my [Way late reviews](http://joshuahoover.com/2011/11/15/way-late-reviews/ "Way late reviews"). Read more reviews [here](http://joshuahoover.com/category/entertainment/movie-review/).*
+*This post is part of my [Way late reviews](/way-late-reviews/ "Way late reviews"). Read more reviews [here](/categories/movie-reviews/).*

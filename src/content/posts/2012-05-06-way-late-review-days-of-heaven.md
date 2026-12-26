@@ -16,7 +16,7 @@ wpId: 2569
 wpSlug: "way-late-review-days-of-heaven"
 wpLink: "https://joshuahoover.com/way-late-review-days-of-heaven/"
 ---
-[![](http://ws.assoc-amazon.com/widgets/q?_encoding=UTF8&Format=_SL160_&ASIN=B003152YXC&MarketPlace=US&ID=AsinImage&WS=1&tag=imustbeanacro-20&ServiceVersion=20070822 "Purchase on Amazon.com")](http://www.amazon.com/gp/product/B003152YXC/ref=as_li_ss_il?ie=UTF8&tag=imustbeanacro-20&linkCode=as2&camp=1789&creative=390957&creativeASIN=B003152YXC)![](http://www.assoc-amazon.com/e/ir?t=imustbeanacro-20&l=as2&o=1&a=B003152YXC)Terrence Malick's [Days of Heaven](http://www.imdb.com/title/tt0077405/ "IMDB page") shows what remained of the director's interest in more traditional forms of storytelling. Like his more recent films, beautiful cinematography and stream of conscience voice over narration are dominate. Missing are the elements that some would label as self-indulgent. I won't go quite that far, but let's just say that Malick has a way of testing an audience's patience at times.
+Terrence Malick's [Days of Heaven](http://www.imdb.com/title/tt0077405/ "IMDB page") shows what remained of the director's interest in more traditional forms of storytelling. Like his more recent films, beautiful cinematography and stream of conscience voice over narration are dominate. Missing are the elements that some would label as self-indulgent. I won't go quite that far, but let's just say that Malick has a way of testing an audience's patience at times.
 
 Whether intentional or not, Days of Heaven borrows its main narrative straight from the [Bible](http://www.esvbible.org/Genesis+12.10-20/ "Genesis 12:10-20"). Possibly a mix of stories between Moses and Abraham. Set in the early 1900's, Bill is a steel-mill worker in Chicago who leaves abruptly after accidentally killing his supervisor. Bill heads south for Texas with his girlfriend Abby (Brooke Adams) and Abby's younger sister. It's the younger sister whose voice we hear narrating much of the movie with her distinctive Chicago accent. It's a voice that contrasts with the beauty of the scenery on display - like a rusty spoon dragging across a chalkboard.
 
@@ -26,4 +26,4 @@ Everything starts to fall apart when the farmer doesn't die. A bit of conflict a
 
 ⭐⭐⭐
 
-*This post is part of my [Way late reviews](http://joshuahoover.com/2011/11/15/way-late-reviews/ "Way late reviews"). Read more reviews [here](http://joshuahoover.com/category/entertainment/movie-review/).*
+*This post is part of my [Way late reviews](/way-late-reviews/ "Way late reviews"). Read more reviews [here](/categories/movie-reviews/).*

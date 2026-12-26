@@ -16,7 +16,7 @@ wpId: 1618
 wpSlug: "way-late-review-friday-night-lights"
 wpLink: "https://joshuahoover.com/way-late-review-friday-night-lights/"
 ---
-[![](http://ws.assoc-amazon.com/widgets/q?_encoding=UTF8&Format=_SL160_&ASIN=B001KZOUQE&MarketPlace=US&ID=AsinImage&WS=1&tag=imustbeanacro-20&ServiceVersion=20070822 "Purchase on Amazon.com")](http://www.amazon.com/gp/product/B001KZOUQE/ref=as_li_ss_il?ie=UTF8&tag=imustbeanacro-20&linkCode=as2&camp=1789&creative=390957&creativeASIN=B001KZOUQE)In Texas, there is only one sport that seems to matter, football. And if you're an athletically gifted male in a Texas high school, I imagine you will play football, whether you enjoy the game or not. At least that is the impression [Friday Night Lights](http://www.imdb.com/title/tt0390022/ "IMDB page") leaves.
+In Texas, there is only one sport that seems to matter, football. And if you're an athletically gifted male in a Texas high school, I imagine you will play football, whether you enjoy the game or not. At least that is the impression [Friday Night Lights](http://www.imdb.com/title/tt0390022/ "IMDB page") leaves.
 
 Right from the start, the film makes it clear that high school football in the small town of Odessa, Texas is bigger than life. Heroic images of young men making their way to the field for the first day of practice fill the screen. The sounds are of talk show callers rattling on about all things Panthers football. Some might think it's a bit over the top except this is a film based on H.G. Bissinger's non-fiction book about the 1988 Permian High School football team.
 
@@ -28,4 +28,4 @@ Friday Night Lights fails at telling a complete story with characters we can con
 
 ⭐⭐⭐½
 
-*This post is part of my [Way late reviews](http://joshuahoover.com/2011/11/15/way-late-reviews/ "Way late reviews"). Read more reviews [here](http://joshuahoover.com/category/entertainment/movie-review/).*
+*This post is part of my [Way late reviews](/way-late-reviews/ "Way late reviews"). Read more reviews [here](/categories/movie-reviews/).*

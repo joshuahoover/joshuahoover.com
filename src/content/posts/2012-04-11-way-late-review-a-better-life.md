@@ -16,7 +16,7 @@ wpId: 2484
 wpSlug: "way-late-review-a-better-life"
 wpLink: "https://joshuahoover.com/way-late-review-a-better-life/"
 ---
-[![](http://ws.assoc-amazon.com/widgets/q?_encoding=UTF8&Format=_SL160_&ASIN=B005HFI7HQ&MarketPlace=US&ID=AsinImage&WS=1&tag=imustbeanacro-20&ServiceVersion=20070822 "Purchase on Amazon.com")](http://www.amazon.com/gp/product/B005HFI7HQ/ref=as_li_ss_il?ie=UTF8&tag=imustbeanacro-20&linkCode=as2&camp=1789&creative=390957&creativeASIN=B005HFI7HQ)![](http://www.assoc-amazon.com/e/ir?t=imustbeanacro-20&l=as2&o=1&a=B005HFI7HQ)Proving that making a point doesn't have to happen as a result of preaching, [A Better Life](http://www.imdb.com/title/tt1554091/ "IMDB page") successfully tells the simple story of an illegal immigrant Carlos (Demián Bichir) who struggles to make ends meet while keeping his teenage son, Luis (José Julián), away from the gangs of East L.A.
+Proving that making a point doesn't have to happen as a result of preaching, [A Better Life](http://www.imdb.com/title/tt1554091/ "IMDB page") successfully tells the simple story of an illegal immigrant Carlos (Demián Bichir) who struggles to make ends meet while keeping his teenage son, Luis (José Julián), away from the gangs of East L.A.
 
 There is no doubt, A Better Life is just as much about the plight of the illegal Mexican immigrant in the United States as it is about Carlos and Luis. But, one can watch the film and never feel as though the larger theme of the film overwhelms the narrative or the characters. That is a credit to the director, Chris Weitz.
 
@@ -32,4 +32,4 @@ A Better Life walks a tightrope of authenticity and after school special televis
 
 ⭐⭐⭐⭐
 
-*This post is part of my [Way late reviews](http://joshuahoover.com/2011/11/15/way-late-reviews/ "Way late reviews"). Read more reviews [here](http://joshuahoover.com/category/entertainment/movie-review/).*
+*This post is part of my [Way late reviews](/way-late-reviews/ "Way late reviews"). Read more reviews [here](/categories/movie-reviews/).*

@@ -15,7 +15,7 @@ wpId: 1094
 wpSlug: "way-late-review-x-men-first-class"
 wpLink: "https://joshuahoover.com/way-late-review-x-men-first-class/"
 ---
-[![](http://ws.assoc-amazon.com/widgets/q?_encoding=UTF8&Format=_SL160_&ASIN=B004LWZW4C&MarketPlace=US&ID=AsinImage&WS=1&tag=imustbeanacro-20&ServiceVersion=20070822 "Purchase on Amazon.com")](http://www.amazon.com/gp/product/B004LWZW4C/ref=as_li_ss_il?ie=UTF8&tag=imustbeanacro-20&linkCode=as2&camp=217145&creative=399373&creativeASIN=B004LWZW4C)OK, I get it. Reboots are hip. Retelling superhero origin stories is popular Hollywood sport. I think I'm burnt out already and this is before we get a Spiderman reboot next year. Wait, weren't there Spiderman and X-Men series out in the past ten years? Sigh. I digress. [X-Men: First Class](http://www.imdb.com/title/tt1270798/ "IMDB page") is a reboot. We have the retelling of the origin story. The biggest difference this time around is it's set in the 60's and starts with younger versions of the X-Men.
+OK, I get it. Reboots are hip. Retelling superhero origin stories is popular Hollywood sport. I think I'm burnt out already and this is before we get a Spiderman reboot next year. Wait, weren't there Spiderman and X-Men series out in the past ten years? Sigh. I digress. [X-Men: First Class](http://www.imdb.com/title/tt1270798/ "IMDB page") is a reboot. We have the retelling of the origin story. The biggest difference this time around is it's set in the 60's and starts with younger versions of the X-Men.
 
 ![Beast](/images/wp/2011/11/beast.jpg "Beast")
 
@@ -29,4 +29,4 @@ Another ho-hum 2011 superhero movie. Sigh.
 
 ⭐⭐½
 
-*This post is part of my [Way late reviews](http://joshuahoover.com/2011/11/15/way-late-reviews/ "Way late reviews"). Read more reviews [here](http://joshuahoover.com/category/entertainment/movie-review/).*
+*This post is part of my [Way late reviews](/way-late-reviews/ "Way late reviews"). Read more reviews [here](/categories/movie-reviews/).*

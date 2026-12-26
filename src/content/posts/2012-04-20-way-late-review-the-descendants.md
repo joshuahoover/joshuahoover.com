@@ -16,7 +16,7 @@ wpId: 2491
 wpSlug: "way-late-review-the-descendants"
 wpLink: "https://joshuahoover.com/way-late-review-the-descendants/"
 ---
-[![](http://ws.assoc-amazon.com/widgets/q?_encoding=UTF8&Format=_SL160_&ASIN=B004UXUX7S&MarketPlace=US&ID=AsinImage&WS=1&tag=imustbeanacro-20&ServiceVersion=20070822 "Purchase on Amazon.com")](http://www.amazon.com/gp/product/B004UXUX7S/ref=as_li_ss_il?ie=UTF8&tag=imustbeanacro-20&linkCode=as2&camp=1789&creative=390957&creativeASIN=B004UXUX7S)![](http://www.assoc-amazon.com/e/ir?t=imustbeanacro-20&l=as2&o=1&a=B004UXUX7S)Watching dramas about characters thrown into tragedy along with their dysfunctional families can often be funny and not necessarily because laughs come at their expense but because they confront us about some (often painful) truth about ourselves and those around us. [The Descendants](http://www.imdb.com/title/tt1033575/ "IMDB page") is such a film.
+Watching dramas about characters thrown into tragedy along with their dysfunctional families can often be funny and not necessarily because laughs come at their expense but because they confront us about some (often painful) truth about ourselves and those around us. [The Descendants](http://www.imdb.com/title/tt1033575/ "IMDB page") is such a film.
 
 Matt King (George Clooney) is a lawyer who lives in Hawaii and is the trustee of a family trust that controls a large portion of highly sought after land on one of the Hawaiian islands. The King family has decided to sell the land but not without discontent from at least some. In the middle of this family fun surrounding hundreds of millions of dollars, Matt's wife, Elizabeth (Patricia Hastie), is in a boating accident which leaves her in a coma. Matt is left to care for his ten year old daughter, Scottie (Amara Miller) and parent his seventeen year old daughter, Alex (Shailene Woodley), from an island away at a boarding school.
 
@@ -28,4 +28,4 @@ The laughs come in small spurts, as Matt confronts the onslaught of obstacles, s
 
 ⭐⭐⭐⭐
 
-*This post is part of my [Way late reviews](http://joshuahoover.com/2011/11/15/way-late-reviews/ "Way late reviews"). Read more reviews [here](http://joshuahoover.com/category/entertainment/movie-review/).*
+*This post is part of my [Way late reviews](/way-late-reviews/ "Way late reviews"). Read more reviews [here](/categories/movie-reviews/).*

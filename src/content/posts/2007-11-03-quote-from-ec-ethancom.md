@@ -1,6 +1,6 @@
 ---
 title: "Quote from EC: \"Ethan.com\""
-description: "[](/images/wp/2007/11/ethanmath.jpg \"Ethan Math - The Full Experience\")This morning EC had me scan in his new online game called \"Ethan Math\". He said, \"Put it on Ethan.com.…"
+description: "This morning EC had me scan in his new online game called \"Ethan Math\". He said, \"Put it on Ethan.com.…"
 pubDate: 2007-11-03T14:22:40.000Z
 updatedDate: 2007-11-03T14:23:16.000Z
 categories:

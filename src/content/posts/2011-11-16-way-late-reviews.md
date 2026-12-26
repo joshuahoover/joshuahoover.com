@@ -16,4 +16,4 @@ wpLink: "https://joshuahoover.com/way-late-reviews/"
 
 And for those sticklers out there (you know who you are), I'm including several useful bits for every movie: An image of the disc (Blu-ray when available) with a link to Amazon, the first link for the movie title will be to the IMDB page, a Netflix add button and, whenever possible, a trailer for the movie. Enjoy.
 
-Ready? Read the reviews [here](http://joshuahoover.com/category/entertainment/movie-review/).
+Ready? Read the reviews [here](/categories/movie-reviews/).

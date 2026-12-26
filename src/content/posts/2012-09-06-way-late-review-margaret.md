@@ -16,7 +16,7 @@ wpId: 3128
 wpSlug: "way-late-review-margaret"
 wpLink: "https://joshuahoover.com/way-late-review-margaret/"
 ---
-[![](/images/wp/2012/09/margaret.jpg "Purchase on Amazon.com")](http://www.amazon.com/gp/product/B005LAIGF0/ref=as_li_ss_il?ie=UTF8&camp=1789&creative=390957&creativeASIN=B005LAIGF0&linkCode=as2&tag=imustbeanacro-20)![](http://www.assoc-amazon.com/e/ir?t=imustbeanacro-20&l=as2&o=1&a=B005LAIGF0)I used to wonder what happened to Kenneth Lonergan, director of a film I adore, [You Can Count on Me](http://www.imdb.com/title/tt0203230/ "IMDB page"). It's been roughly a dozen years since that near masterpiece of a film was released. Apparently Longergan was [in a bit of a mess](http://www.nytimes.com/2012/06/24/magazine/kenneth-lonergans-thwarted-masterpiece.html?_r=1&pagewanted=1&hp "NY Times article on the history of Margaret") with Fox Searchlight over his next film which was shot in 2005. That film, [Margaret](http://www.imdb.com/title/tt0466893/ "IMDB page") finally found its way out in a very limited theater release in 2011. And in 2012 I finally got to see it.
+[![](/images/wp/2012/09/margaret.jpg "Purchase on Amazon.com")](http://www.amazon.com/gp/product/B005LAIGF0/ref=as_li_ss_il?ie=UTF8&camp=1789&creative=390957&creativeASIN=B005LAIGF0&linkCode=as2&tag=imustbeanacro-20)I used to wonder what happened to Kenneth Lonergan, director of a film I adore, [You Can Count on Me](http://www.imdb.com/title/tt0203230/ "IMDB page"). It's been roughly a dozen years since that near masterpiece of a film was released. Apparently Longergan was [in a bit of a mess](http://www.nytimes.com/2012/06/24/magazine/kenneth-lonergans-thwarted-masterpiece.html?_r=1&pagewanted=1&hp "NY Times article on the history of Margaret") with Fox Searchlight over his next film which was shot in 2005. That film, [Margaret](http://www.imdb.com/title/tt0466893/ "IMDB page") finally found its way out in a very limited theater release in 2011. And in 2012 I finally got to see it.
 
 The plot driving Margaret is rather simple. A high school girl, Lisa Cohen (Anna Paquin), witnesses a bus accident she feels she was at least partially at fault for. Lisa then struggles to deal with the aftermath. Rather straightforward yet the layers are many. The people weaving in and out of Lisa's life, some right through the core and others on the periphery, are numerous. Scenes from one story line cut abruptly into another.
 
@@ -30,4 +30,4 @@ A two and a half hour sprawling drama centered on a generally unlikeable charact
 
 ⭐⭐⭐½
 
-*This post is part of my [Way late reviews](http://joshuahoover.com/2011/11/15/way-late-reviews/ "Way late reviews"). Read more reviews [here](http://joshuahoover.com/category/entertainment/movie-review/).*
+*This post is part of my [Way late reviews](/way-late-reviews/ "Way late reviews"). Read more reviews [here](/categories/movie-reviews/).*

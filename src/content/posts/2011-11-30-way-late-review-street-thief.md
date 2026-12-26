@@ -15,7 +15,7 @@ wpId: 1274
 wpSlug: "way-late-review-street-thief"
 wpLink: "https://joshuahoover.com/way-late-review-street-thief/"
 ---
-[![](http://ws.assoc-amazon.com/widgets/q?_encoding=UTF8&Format=_SL160_&ASIN=B000TV4PVA&MarketPlace=US&ID=AsinImage&WS=1&tag=imustbeanacro-20&ServiceVersion=20070822 "Purchase on Amazon.com")](http://www.amazon.com/gp/product/B000TV4PVA/ref=as_li_ss_il?ie=UTF8&tag=imustbeanacro-20&linkCode=as2&camp=217145&creative=399369&creativeASIN=B000TV4PVA)As one who enjoys documentaries, mockumentaries, and movies/shows that fall somewhere in between, I must confess that I'm growing weary of the trend of the fictional movie shot as a documentary. What was once new and exciting is now commonplace. It happens. However, the problem with this trend is that it breeds sloppy film making. The built-in excuse is that the lo-fi picture and sound, the slacker acting, lacking screenplays, etc. are all part of keeping it real. After all, this isn't another movie, this is a documentary - wink, wink.
+As one who enjoys documentaries, mockumentaries, and movies/shows that fall somewhere in between, I must confess that I'm growing weary of the trend of the fictional movie shot as a documentary. What was once new and exciting is now commonplace. It happens. However, the problem with this trend is that it breeds sloppy film making. The built-in excuse is that the lo-fi picture and sound, the slacker acting, lacking screenplays, etc. are all part of keeping it real. After all, this isn't another movie, this is a documentary - wink, wink.
 
 I had the disadvantage of seeing [Street Thief](http://www.imdb.com/title/tt0872224/ "IMDB page") five years after it was originally released. In between 2006 and now, I've seen more than a few documentary, found footage style fictional films. The newness of that approach to fiction films has worn off. Had I seen Street Thief closer to when it was released rather than discovering it on Netflix streaming five years later, I probably would have enjoyed it more.
 
@@ -29,4 +29,4 @@ Street Thief succeeds more than it fails. Malik Bader as Kaspar Carr carries the
 
 ⭐⭐⭐
 
-*This post is part of my [Way late reviews](http://joshuahoover.com/2011/11/15/way-late-reviews/ "Way late reviews"). Read more reviews [here](http://joshuahoover.com/category/entertainment/movie-review/).*
+*This post is part of my [Way late reviews](/way-late-reviews/ "Way late reviews"). Read more reviews [here](/categories/movie-reviews/).*

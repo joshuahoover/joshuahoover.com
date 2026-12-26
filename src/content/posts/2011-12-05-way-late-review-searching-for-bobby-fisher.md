@@ -16,7 +16,7 @@ wpId: 1291
 wpSlug: "way-late-review-searching-for-bobby-fisher"
 wpLink: "https://joshuahoover.com/way-late-review-searching-for-bobby-fisher/"
 ---
-[![](http://ws.assoc-amazon.com/widgets/q?_encoding=UTF8&Format=_SL160_&ASIN=B0018RFLQ2&MarketPlace=US&ID=AsinImage&WS=1&tag=imustbeanacro-20&ServiceVersion=20070822 "Purchase on Amazon.com")](http://www.amazon.com/gp/product/B0018RFLQ2/ref=as_li_ss_il?ie=UTF8&tag=imustbeanacro-20&linkCode=as2&camp=217145&creative=399373&creativeASIN=B0018RFLQ2)I recall seeing [Searching for Bobby Fischer](http://www.imdb.com/title/tt0108065/ "IMDB page") in the theater when it came out in 1993. I also recall enjoying it, but if you asked me for any details about the film I would have been hard pressed to give you more than: chess, a kid savant, and Bobby Fischer wasn't the focus of the story. When I saw that Netflix was streaming the movie I decided to refresh my memory and see if it was as good as I vaguely remembered. The story, straight from the synopsis:
+I recall seeing [Searching for Bobby Fischer](http://www.imdb.com/title/tt0108065/ "IMDB page") in the theater when it came out in 1993. I also recall enjoying it, but if you asked me for any details about the film I would have been hard pressed to give you more than: chess, a kid savant, and Bobby Fischer wasn't the focus of the story. When I saw that Netflix was streaming the movie I decided to refresh my memory and see if it was as good as I vaguely remembered. The story, straight from the synopsis:
 
 > After watching speed chess in Washington Square Park, 7-year-old Josh Waitzken (Max Pomeranc) gets hooked on the game. Josh's father (solidly played by Joe Mantegna) learns that his son is a chess whiz and decides to hire an implacable chess master (Ben Kingsley) to coach the boy. When Josh is entered into high-stress competitions, what was once a pleasant hobby turns into a source of anxiety and indignation, forcing dad to reassess his decision.
 
@@ -43,4 +43,4 @@ Random thoughts as I watched the story progress:
 -   Why doesn't Netflix allow me to use half stars in my ratings?
 -   I like Rudy. I like sappy (sometimes). I still like this movie overall.
 
-⭐⭐⭐½ *This post is part of my [Way late reviews](http://joshuahoover.com/2011/11/15/way-late-reviews/ "Way late reviews"). See more reviews [here](http://joshuahoover.com/category/entertainment/movie-review/).*
+⭐⭐⭐½ *This post is part of my [Way late reviews](/way-late-reviews/ "Way late reviews"). See more reviews [here](/categories/movie-reviews/).*

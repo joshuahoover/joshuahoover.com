@@ -16,7 +16,7 @@ wpId: 3078
 wpSlug: "way-late-review-the-interrupters"
 wpLink: "https://joshuahoover.com/way-late-review-the-interrupters/"
 ---
-[![](/images/wp/2012/08/the_interrupters.jpg)](http://www.amazon.com/gp/product/B006JN8716/ref=as_li_ss_il?ie=UTF8&camp=1789&creative=390957&creativeASIN=B006JN8716&linkCode=as2&tag=imustbeanacro-20)![](http://www.assoc-amazon.com/e/ir?t=imustbeanacro-20&l=as2&o=1&a=B006JN8716)Access is everything. At least it is for many documentaries, where the level of access they get to their subjects plays a large role in the success or failure of the film. Director Steve James gets unbelievable access to those he covers on the streets of Chicago in his film [The Interrupters](http://www.imdb.com/title/tt1319744/ "IMDB page").
+[![](/images/wp/2012/08/the_interrupters.jpg)](http://www.amazon.com/gp/product/B006JN8716/ref=as_li_ss_il?ie=UTF8&camp=1789&creative=390957&creativeASIN=B006JN8716&linkCode=as2&tag=imustbeanacro-20)Access is everything. At least it is for many documentaries, where the level of access they get to their subjects plays a large role in the success or failure of the film. Director Steve James gets unbelievable access to those he covers on the streets of Chicago in his film [The Interrupters](http://www.imdb.com/title/tt1319744/ "IMDB page").
 
 [CaseFire](http://ceasefirechicago.org/ "CeaseFire web site") is a Chicago based group determined to stop the violence that ruins their neighborhoods. Many of the staff are former gang members who have served time in prison and some earned notoriety for their antics on the streets. The goal of these interrupters is to intercede before violence erupts. They do not aim to solve all the world's problems. Their goal is simple yet tragically complex. Stop the violence. The film closely follows a few members of CeaseFire as they go about their work and along the way a picture of who they are and who they help is developed in a sometimes painful manner. There is little rest for those who find themselves locked in a seemingly endless cycle of violence.
 
@@ -30,4 +30,4 @@ While reality TV has trained most of us to build a cynical force field to what w
 
 ⭐⭐⭐⭐⭐
 
-*This post is part of my [Way late reviews](http://joshuahoover.com/2011/11/15/way-late-reviews/ "Way late reviews"). Read more reviews [here](http://joshuahoover.com/category/entertainment/movie-review/).*
+*This post is part of my [Way late reviews](/way-late-reviews/ "Way late reviews"). Read more reviews [here](/categories/movie-reviews/).*

@@ -15,7 +15,7 @@ wpId: 2929
 wpSlug: "way-late-review-jeff-who-lives-at-home"
 wpLink: "https://joshuahoover.com/way-late-review-jeff-who-lives-at-home/"
 ---
-[![](http://ws.assoc-amazon.com/widgets/q?_encoding=UTF8&Format=_SL160_&ASIN=B007L6VPQO&MarketPlace=US&ID=AsinImage&WS=1&tag=imustbeanacro-20&ServiceVersion=20070822 "Purchase on Amazon.com")](http://www.amazon.com/gp/product/B007L6VPQO/ref=as_li_ss_il?ie=UTF8&tag=imustbeanacro-20&linkCode=as2&camp=1789&creative=390957&creativeASIN=B007L6VPQO)![](http://www.assoc-amazon.com/e/ir?t=imustbeanacro-20&l=as2&o=1&a=B007L6VPQO)I'm not sure I've ever met anyone like Jeff (Jason Segel). A thirty years old, smoking pot, living in his mom's basement, waiting for his destiny to come to him and magically control his life. I also didn't expect to like [Jeff, Who Lives at Home](http://www.imdb.com/title/tt1588334/ "IMDB page") as much as I did.
+I'm not sure I've ever met anyone like Jeff (Jason Segel). A thirty years old, smoking pot, living in his mom's basement, waiting for his destiny to come to him and magically control his life. I also didn't expect to like [Jeff, Who Lives at Home](http://www.imdb.com/title/tt1588334/ "IMDB page") as much as I did.
 
 Jeff finds great significance in the movie Signs. The M. Night Shyamalan film has deep meaning for the man who seems to have little purpose in life other than to mooch off mom and get high. He's fascinated that the little girl in the film has a hard time drinking water and leaves full glasses all over the house. He marvels at how those very same glasses of water play a major role in saving the girl and her family's lives. Jeff desperately wants to find his glasses of water in life.
 
@@ -31,4 +31,4 @@ I was at first convinced Jeff, Who Lives at Home was going to be another vulgar 
 
 ⭐⭐⭐⭐½
 
-*This post is part of my [Way late reviews](http://joshuahoover.com/2011/11/15/way-late-reviews/ "Way late reviews"). Read more reviews [here](http://joshuahoover.com/category/entertainment/movie-review/).*
+*This post is part of my [Way late reviews](/way-late-reviews/ "Way late reviews"). Read more reviews [here](/categories/movie-reviews/).*

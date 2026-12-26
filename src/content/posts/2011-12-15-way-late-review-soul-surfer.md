@@ -16,7 +16,7 @@ wpId: 1490
 wpSlug: "way-late-review-soul-surfer"
 wpLink: "https://joshuahoover.com/way-late-review-soul-surfer/"
 ---
-[![](http://ws.assoc-amazon.com/widgets/q?_encoding=UTF8&Format=_SL160_&ASIN=B004EPYZZI&MarketPlace=US&ID=AsinImage&WS=1&tag=imustbeanacro-20&ServiceVersion=20070822 "Purchase on Amazon.com")](http://www.amazon.com/gp/product/B004EPYZZI/ref=as_li_ss_il?ie=UTF8&tag=imustbeanacro-20&linkCode=as2&camp=217145&creative=399373&creativeASIN=B004EPYZZI)If my six year old daughter was reviewing [Soul Surfer](http://www.imdb.com/title/tt1596346/ "IMDB page") I think she'd give it two big thumbs up. She's watching the movie again for the second night in a row. Some might think that's quite sweet until they discover this is a movie based on the true story of Bethany Hamilton, a teenage surfing sensation who lost her arm in a shark attack.
+If my six year old daughter was reviewing [Soul Surfer](http://www.imdb.com/title/tt1596346/ "IMDB page") I think she'd give it two big thumbs up. She's watching the movie again for the second night in a row. Some might think that's quite sweet until they discover this is a movie based on the true story of Bethany Hamilton, a teenage surfing sensation who lost her arm in a shark attack.
 
 While my daughter was fascinated by the early scenes of surf life, I was aghast at the contrived dialogue. I wasn't expecting Aaron Sorkin or David Mamet rapid fire prose, only competence. Setting that aside, it's hard not to get beautiful shots of Hawaii and Soul Surfer doesn't disappoint. The ocean is beautiful, the surfing shots are gorgeous, and the music just right. The director, Sean McNamara, doesn't waste opportunities to get under water shots of surfers wading, looking like shark bait. Once the attack scene comes it happens so quick it's almost easy to miss. Regardless, the panic of the situation is made clear by the menacing tribal soundtrack and reaction of the parents.
 
@@ -30,4 +30,4 @@ Soul Surfer is enjoyable when you go along for the ride. As long as expectations
 
 ⭐⭐⭐
 
-*This post is part of my [Way late reviews](http://joshuahoover.com/2011/11/15/way-late-reviews/ "Way late reviews"). Read more reviews [here](http://joshuahoover.com/category/entertainment/movie-review/).*
+*This post is part of my [Way late reviews](/way-late-reviews/ "Way late reviews"). Read more reviews [here](/categories/movie-reviews/).*

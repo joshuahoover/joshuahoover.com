@@ -1,6 +1,6 @@
 ---
 title: "All I want for Christmas is my four front teeth"
-description: "[](/images/wp/2015/12/wp-1450880820056.jpg)"
+description: ""
 pubDate: 2015-12-23T14:28:03.000Z
 updatedDate: 2015-12-23T14:28:03.000Z
 categories:

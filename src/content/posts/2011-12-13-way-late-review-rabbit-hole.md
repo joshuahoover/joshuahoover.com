@@ -16,7 +16,7 @@ wpId: 1106
 wpSlug: "way-late-review-rabbit-hole"
 wpLink: "https://joshuahoover.com/way-late-review-rabbit-hole/"
 ---
-[![](http://ws.assoc-amazon.com/widgets/q?_encoding=UTF8&Format=_SL160_&ASIN=B004AE3QY4&MarketPlace=US&ID=AsinImage&WS=1&tag=imustbeanacro-20&ServiceVersion=20070822 "Purchase on Amazon.com")](http://www.amazon.com/gp/product/B004AE3QY4/ref=as_li_ss_il?ie=UTF8&tag=imustbeanacro-20&linkCode=as2&camp=217145&creative=399373&creativeASIN=B004AE3QY4)I hope I never have to experience what the couple of [Rabbit Hole](http://www.imdb.com/title/tt0935075/ "IMDB page") experience, the loss of a child. Becca (Nicole Kidman) and Howie (Aaron Eckhart) struggle with the death of their four year old son. The film is set about eight months after the accident that takes their son's life. Not a happy time.
+I hope I never have to experience what the couple of [Rabbit Hole](http://www.imdb.com/title/tt0935075/ "IMDB page") experience, the loss of a child. Becca (Nicole Kidman) and Howie (Aaron Eckhart) struggle with the death of their four year old son. The film is set about eight months after the accident that takes their son's life. Not a happy time.
 
 Rabbit Hole is all about watching a couple deal with the loss of their young child and the different ways they go about coping with life. It would appear that Howie is doing better than Becca. Early on we see them go to a grief support group and watch Becca explode in anger as she hears another couple tearfully express comfort in knowing their child is with God. In that scene we get a clear picture that Becca is not receptive to spiritual consoling and Howie is at a loss for what to do. He's in a different place than Becca, trying hard to move forward while never forgetting the love for his child. Throughout the film we see this tension between Becca and Howie played out in some emotionally tense scenes. The acting is superb, which is critical when your story hinges on character development with only a loose plot to carry things forward.
 
@@ -24,4 +24,4 @@ When dealing with such an emotional subject it's hard to fault any character for
 
 ⭐⭐⭐
 
-*This post is part of my [Way late reviews](http://joshuahoover.com/2011/11/15/way-late-reviews/ "Way late reviews"). Read more reviews [here](http://joshuahoover.com/category/entertainment/movie-review/).*
+*This post is part of my [Way late reviews](/way-late-reviews/ "Way late reviews"). Read more reviews [here](/categories/movie-reviews/).*

@@ -15,7 +15,7 @@ wpId: 1581
 wpSlug: "way-late-review-super-8"
 wpLink: "https://joshuahoover.com/way-late-review-super-8/"
 ---
-[![](http://ws.assoc-amazon.com/widgets/q?_encoding=UTF8&Format=_SL160_&ASIN=B004EPYZQ2&MarketPlace=US&ID=AsinImage&WS=1&tag=imustbeanacro-20&ServiceVersion=20070822 "Purchase on Amazon.com")](http://www.amazon.com/gp/product/B004EPYZQ2/ref=as_li_ss_il?ie=UTF8&tag=imustbeanacro-20&linkCode=as2&camp=217145&creative=399373&creativeASIN=B004EPYZQ2)It's hard to watch [Super 8](http://www.imdb.com/title/tt1650062/ "IMDB page") and not get nostalgic. It's also hard at times to stomach just how hard J.J. Abrams tries to mimic his producer's (Steven Spielberg) previous work without a full appreciation for what made those films special. The line between inspiration and cheap imitation can be a fine one.
+It's hard to watch [Super 8](http://www.imdb.com/title/tt1650062/ "IMDB page") and not get nostalgic. It's also hard at times to stomach just how hard J.J. Abrams tries to mimic his producer's (Steven Spielberg) previous work without a full appreciation for what made those films special. The line between inspiration and cheap imitation can be a fine one.
 
 Super 8 is a throw back to the '80s where a rag tag bunch of kids set out to shoot their own movie. While sneaking out one night to shoot a scene by the railroad tracks a horrific train wreck takes place that leads to mysterious activities throughout the town. The town's sheriff disappears, leaving Jackson Lamb (Kyle Chandler) in charge.
 
@@ -29,4 +29,4 @@ There are moments in Super 8 that are enjoyable. Moments that capture some of th
 
 ⭐⭐⭐
 
-*This post is part of my [Way late reviews](http://joshuahoover.com/2011/11/15/way-late-reviews/ "Way late reviews"). Read more reviews [here](http://joshuahoover.com/category/entertainment/movie-review/).*
+*This post is part of my [Way late reviews](/way-late-reviews/ "Way late reviews"). Read more reviews [here](/categories/movie-reviews/).*

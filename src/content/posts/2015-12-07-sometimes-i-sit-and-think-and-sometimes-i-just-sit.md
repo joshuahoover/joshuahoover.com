@@ -1,6 +1,6 @@
 ---
 title: "Sometimes I sit and think, and sometimes I just sit"
-description: "[](/images/wp/2015/02/wpid-wp-1423461031105.jpeg) I vaguely recall gingerly walking from the garage to our upstairs family room the day after I was hit by an SUV while riding my…"
+description: "I vaguely recall gingerly walking from the garage to our upstairs family room the day after I was hit by an SUV while riding my…"
 pubDate: 2015-12-07T05:45:30.000Z
 updatedDate: 2021-05-14T21:07:24.000Z
 categories:
@@ -26,7 +26,7 @@ The days drifted into one another. I was waiting. Waiting for my body to heal. W
 
 The first week was a haze. I had no expectation of when I would feel better. I only knew how awful I felt. I think it's important to capture that here as a reminder to myself and for others who might be going through a similar situation. No big lesson other than it hurts and there's not much you can do about it other than to be patient as you lay there hoping the pain goes away. It does - eventually.
 
-*The title of this post comes shamelessly from [Courtney Barnett's pretty fantastic album of the same title](<http://\<a rel="nofollow" href="http://www.amazon.com/gp/product/B00SEI79MC/ref=as_li_tl?ie=UTF8&camp=1789&creative=390957&creativeASIN=B00SEI79MC&linkCode=as2&tag=imustbeanacro-20&linkId=J6CHZHGV63CGBITN"\>Sometimes I Sit and Think, And Sometimes I Just Sit\</a\>\<img src="http://ir-na.amazon-adsystem.com/e/ir?t=imustbeanacro-20&l=as2&o=1&a=B00SEI79MC" width="1" height="1" border="0" alt="" style="border:none !important; margin:0px !important;" /\>>).*
+*The title of this post comes shamelessly from [Courtney Barnett's pretty fantastic album of the same title](https://www.amazon.com/gp/product/B00SEI79MC/).*
 
 * * *
 

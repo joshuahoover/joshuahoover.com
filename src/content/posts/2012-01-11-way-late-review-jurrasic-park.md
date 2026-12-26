@@ -15,7 +15,7 @@ wpId: 1735
 wpSlug: "way-late-review-jurrasic-park"
 wpLink: "https://joshuahoover.com/way-late-review-jurrasic-park/"
 ---
-[![](http://ws.assoc-amazon.com/widgets/q?_encoding=UTF8&Format=_SL160_&ASIN=B0057R5XRG&MarketPlace=US&ID=AsinImage&WS=1&tag=imustbeanacro-20&ServiceVersion=20070822 "Purchase on Amazon.com")](http://www.amazon.com/gp/product/B0057R5XRG/ref=as_li_ss_il?ie=UTF8&tag=imustbeanacro-20&linkCode=as2&camp=1789&creative=390957&creativeASIN=B0057R5XRG)I'm a Spielberg fan, so it should come as little surprise that I enjoy [Jurrasic Park](http://www.imdb.com/title/tt0107290/ "IMDB page"). That's not to say that Spielberg can do no wrong. But, Jurrasic Park does much more right than wrong.
+I'm a Spielberg fan, so it should come as little surprise that I enjoy [Jurrasic Park](http://www.imdb.com/title/tt0107290/ "IMDB page"). That's not to say that Spielberg can do no wrong. But, Jurrasic Park does much more right than wrong.
 
 I'm sure there are endless debates all around the Internet about the science behind Jurrasic Park. Finding dinosaur blood in a mosquito from way back in the day to recreate the DNA and clone dinosaurs sounds like a boring debate waiting to happen. Whether the science is solid or not, the setup to explaining how the park came to be is definitely solid. Rather than drone on with needless exposition we're taken through an amusement park like ride that explains everything in a brief and entertaining manner. From there we launch into what becomes an action packed thriller full of dinosaurs.
 
@@ -29,4 +29,4 @@ NOTE: I watched the Blu-ray version this time around. A good but not great looki
 
 ⭐⭐⭐⭐
 
-*This post is part of my [Way late reviews](http://joshuahoover.com/2011/11/15/way-late-reviews/ "Way late reviews"). Read more reviews [here](http://joshuahoover.com/category/entertainment/movie-review/).*
+*This post is part of my [Way late reviews](/way-late-reviews/ "Way late reviews"). Read more reviews [here](/categories/movie-reviews/).*
