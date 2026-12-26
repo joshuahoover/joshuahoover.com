@@ -101,7 +101,7 @@ function yamlString(value) {
 }
 
 function yamlList(items) {
-	if (!items.length) return '[]';
+	if (!items.length) return ' []';
 	return `\n${items.map((item) => `  - ${yamlString(item)}`).join('\n')}`;
 }
 
@@ -183,7 +183,9 @@ async function localizeMedia(markdown, downloadedMap) {
 	let updated = markdown;
 	for (const match of matches) {
 		const fullUrl = match[0];
-		const relPath = match[1].replace(/^\/+/, '');
+		const rawRel = match[1].replace(/^\/+/, '');
+		const relPath = rawRel.split(/[?#]/)[0];
+		if (!relPath) continue;
 		if (downloadedMap.has(fullUrl)) {
 			updated = updated.replaceAll(fullUrl, downloadedMap.get(fullUrl));
 			continue;

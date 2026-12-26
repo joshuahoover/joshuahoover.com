@@ -1,7 +1,5 @@
-# Common WordPress RSS feed redirects
+# Generated redirects for WordPress migration
 /feed/ /rss.xml 301
 /feed /rss.xml 301
 /rss/ /rss.xml 301
 /comments/feed/ /rss.xml 301
-
-# Additional WordPress legacy redirects will be appended by `npm run import:wp`
