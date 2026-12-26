@@ -3,3 +3,5 @@
 /feed /rss.xml 301
 /rss/ /rss.xml 301
 /comments/feed/ /rss.xml 301
+/archives/ /archive/ 301
+/archives /archive/ 301

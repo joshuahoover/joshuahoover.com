@@ -6,8 +6,8 @@ export const SITE_URL = 'https://joshuahoover.com';
 export const POSTS_PER_HOME = 12;
 
 export const NAV_LINKS = [
-	{ href: '/', label: 'Writing' },
-	{ href: '/archive/', label: 'Archive' },
+	{ href: '/', label: 'Home' },
+	{ href: '/archive/', label: 'The Archives' },
 	{ href: '/categories/', label: 'Topics' },
 	{ href: '/about/', label: 'About' },
 ] as const;

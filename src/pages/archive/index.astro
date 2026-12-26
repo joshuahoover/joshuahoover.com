@@ -7,14 +7,15 @@ const groups = groupPostsByYear(posts);
 ---
 
 <BaseLayout
-	title="Archive"
-	description={`All ${posts.length} posts published on joshuahoover.com, grouped by year.`}
+	title="The Archives"
+	description={`The Archives — ${posts.length} migrated WordPress posts from joshuahoover.com, grouped by year.`}
 >
 	<header class="page-header">
-		<p class="section-label" style="margin-bottom: 0.35rem;">Archive</p>
-		<h1 class="page-title">All writing</h1>
+		<p class="section-label" style="margin-bottom: 0.35rem;">Migrated WordPress Blog</p>
+		<h1 class="page-title">The Archives</h1>
 		<p class="page-subtitle">
-			{posts.length} {posts.length === 1 ? 'post' : 'posts'} grouped by year.
+			{posts.length} {posts.length === 1 ? 'post' : 'posts'} from the original WordPress site,
+			grouped by year.
 		</p>
 	</header>
 

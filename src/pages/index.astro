@@ -1,45 +1,284 @@
 ---
-import BaseLayout from '../layouts/BaseLayout.astro';
-import PostItem from '../components/PostItem.astro';
-import { POSTS_PER_HOME, SITE_AUTHOR, SITE_DESCRIPTION } from '../consts';
-import { getPublishedPosts } from '../lib/posts';
+import { SITE_AUTHOR, SITE_DESCRIPTION, SITE_TITLE } from '../consts';
 
-const allPosts = await getPublishedPosts();
-const recentPosts = allPosts.slice(0, POSTS_PER_HOME);
-const hasMore = allPosts.length > POSTS_PER_HOME;
+const LINKEDIN_URL = 'https://www.linkedin.com/in/joshuahoover';
+const canonical = new URL('/', Astro.site).toString();
 ---
 
-<BaseLayout description={SITE_DESCRIPTION}>
-	<section class="home-intro">
-		<h1>{SITE_AUTHOR}</h1>
-		<p>{SITE_DESCRIPTION}</p>
-	</section>
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<title>{SITE_TITLE}</title>
+		<meta name="description" content={SITE_DESCRIPTION} />
+		<meta name="author" content={SITE_AUTHOR} />
+		<link rel="canonical" href={canonical} />
+		<link
+			rel="alternate"
+			type="application/rss+xml"
+			title={SITE_TITLE}
+			href={new URL('/rss.xml', Astro.site)}
+		/>
+		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
 
-	<section aria-labelledby="recent-heading">
-		<h2 id="recent-heading" class="section-label">Recent writing</h2>
+		<meta property="og:title" content={SITE_AUTHOR} />
+		<meta property="og:description" content={SITE_DESCRIPTION} />
+		<meta property="og:type" content="website" />
+		<meta property="og:url" content={canonical} />
+		<meta property="og:image" content={new URL('/images/hero-portrait.jpg', Astro.site).toString()} />
 
-		{
-			recentPosts.length === 0 ? (
-				<p style="color: var(--muted);">
-					No posts yet. Run <code>npm run import:wp -- path/to/export.xml</code> to import your
-					WordPress archive.
-				</p>
-			) : (
-				<ul class="post-list">
-					{recentPosts.map((post) => (
-						<PostItem post={post} />
-					))}
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link
+			href="https://fonts.googleapis.com/css2?family=Inter:wght@450;500;600&family=Newsreader:opsz,wght@6..72,500;6..72,600&display=swap"
+			rel="stylesheet"
+		/>
+
+		<style>
+			*,
+			*::before,
+			*::after {
+				box-sizing: border-box;
+			}
+
+			html,
+			body {
+				margin: 0;
+				padding: 0;
+				min-height: 100%;
+				background: #0c1919;
+				color: #f3f1eb;
+				font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+				-webkit-font-smoothing: antialiased;
+			}
+
+			.hero {
+				position: relative;
+				min-height: 100svh;
+				width: 100%;
+				display: flex;
+				flex-direction: column;
+				justify-content: flex-end;
+				align-items: center;
+				overflow: hidden;
+				background: #0c1919;
+			}
+
+			/* Soft ambient backdrop fills wide screens using the portrait palette */
+			.hero-backdrop {
+				position: absolute;
+				inset: -24px;
+				background-image: url('/images/hero-portrait.jpg');
+				background-size: cover;
+				background-position: center 20%;
+				filter: blur(28px) saturate(1.1) brightness(0.42);
+				transform: scale(1.06);
+				z-index: 0;
+			}
+
+			/* Primary large pixel-art portrait */
+			.hero-portrait-wrap {
+				position: absolute;
+				inset: 0;
+				display: flex;
+				justify-content: center;
+				align-items: flex-start;
+				z-index: 1;
+				pointer-events: none;
+			}
+
+			.hero-portrait {
+				height: 100%;
+				width: 100%;
+				max-width: 100%;
+				object-fit: cover;
+				object-position: center 16%;
+				image-rendering: pixelated;
+				image-rendering: crisp-edges;
+			}
+
+			/* On wider desktop viewports, keep the entire portrait head/shoulders visible while still large */
+			@media (min-aspect-ratio: 1 / 1) {
+				.hero-portrait {
+					width: auto;
+					height: 100%;
+					max-width: min(100vw, 1100px);
+					object-fit: cover;
+					box-shadow: 0 0 90px rgba(0, 0, 0, 0.55);
+				}
+			}
+
+			/* Gradient scrim for crisp contrast over the lower hoodie area */
+			.hero-scrim {
+				position: absolute;
+				inset: 0;
+				background: linear-gradient(
+					to bottom,
+					rgba(9, 20, 20, 0.08) 0%,
+					rgba(9, 20, 20, 0.14) 48%,
+					rgba(9, 20, 20, 0.68) 76%,
+					rgba(9, 20, 20, 0.92) 100%
+				);
+				z-index: 2;
+				pointer-events: none;
+			}
+
+			.hero-content {
+				position: relative;
+				z-index: 3;
+				width: 100%;
+				max-width: 680px;
+				padding: 2rem 1.5rem clamp(2.25rem, 6vh, 4rem);
+				text-align: center;
+				display: flex;
+				flex-direction: column;
+				align-items: center;
+				gap: 1.5rem;
+			}
+
+			.hero-name {
+				font-family: 'Newsreader', Georgia, serif;
+				font-size: clamp(2.5rem, 7vw, 4.25rem);
+				font-weight: 500;
+				line-height: 1.02;
+				letter-spacing: -0.025em;
+				margin: 0;
+				color: #f7f5f0;
+				text-shadow: 0 4px 24px rgba(0, 0, 0, 0.48);
+			}
+
+			.hero-links {
+				display: flex;
+				flex-wrap: wrap;
+				justify-content: center;
+				gap: 0.9rem;
+				width: 100%;
+				list-style: none;
+				margin: 0;
+				padding: 0;
+			}
+
+			.hero-link {
+				display: inline-flex;
+				align-items: center;
+				justify-content: center;
+				gap: 0.7rem;
+				min-width: 210px;
+				padding: 0.9rem 1.45rem;
+				border-radius: 10px;
+				background: rgba(14, 30, 30, 0.78);
+				backdrop-filter: blur(12px);
+				-webkit-backdrop-filter: blur(12px);
+				border: 1px solid rgba(235, 240, 238, 0.24);
+				color: #f7f5f0;
+				text-decoration: none;
+				font-size: 1rem;
+				font-weight: 500;
+				letter-spacing: -0.01em;
+				box-shadow: 0 10px 28px rgba(0, 0, 0, 0.32);
+				transition:
+					transform 0.18s ease,
+					background-color 0.18s ease,
+					border-color 0.18s ease,
+					box-shadow 0.18s ease;
+			}
+
+			.hero-link:hover {
+				transform: translateY(-2px);
+				background: rgba(18, 52, 52, 0.92);
+				border-color: rgba(124, 206, 206, 0.7);
+				box-shadow: 0 14px 34px rgba(0, 0, 0, 0.42);
+			}
+
+			.hero-link:focus-visible {
+				outline: 2px solid #82d0d0;
+				outline-offset: 3px;
+			}
+
+			.hero-link svg {
+				width: 21px;
+				height: 21px;
+				flex-shrink: 0;
+				color: #8dd4d4;
+				transition: color 0.18s ease;
+			}
+
+			.hero-link:hover svg {
+				color: #bdf0f0;
+			}
+
+			@media (max-width: 520px) {
+				.hero-links {
+					flex-direction: column;
+					align-items: stretch;
+					max-width: 300px;
+				}
+
+				.hero-link {
+					width: 100%;
+				}
+			}
+		</style>
+	</head>
+	<body>
+		<main class="hero">
+			<div class="hero-backdrop" aria-hidden="true"></div>
+
+			<div class="hero-portrait-wrap" aria-hidden="true">
+				<img
+					class="hero-portrait"
+					src="/images/hero-portrait.jpg"
+					alt=""
+					width="808"
+					height="1024"
+					fetchpriority="high"
+					decoding="async"
+				/>
+			</div>
+
+			<div class="hero-scrim" aria-hidden="true"></div>
+
+			<div class="hero-content">
+				<h1 class="hero-name">{SITE_AUTHOR}</h1>
+
+				<ul class="hero-links" aria-label="Primary links">
+					<li>
+						<a id="link-archives" class="hero-link" href="/archive/">
+							<svg
+								viewBox="0 0 24 24"
+								fill="none"
+								stroke="currentColor"
+								stroke-width="2"
+								stroke-linecap="round"
+								stroke-linejoin="round"
+								aria-hidden="true"
+							>
+								<rect width="20" height="5" x="2" y="3" rx="1"></rect>
+								<path d="M4 8v11a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8"></path>
+								<path d="M10 12h4"></path>
+							</svg>
+							<span>The Archives</span>
+						</a>
+					</li>
+					<li>
+						<a
+							id="link-linkedin"
+							class="hero-link"
+							href={LINKEDIN_URL}
+							target="_blank"
+							rel="noopener noreferrer"
+						>
+							<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+								<path
+									d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"
+								></path>
+							</svg>
+							<span>LinkedIn</span>
+						</a>
+					</li>
 				</ul>
-			)
-		}
-
-		<div class="more-link-row">
-			<a class="text-cta" href="/archive/">
-				{hasMore ? `View all ${allPosts.length} posts →` : 'Browse full archive →'}
-			</a>
-			<a class="text-cta" href="/rss.xml" style="color: var(--muted); font-weight: 450;">
-				Subscribe via RSS
-			</a>
-		</div>
-	</section>
-</BaseLayout>
+			</div>
+		</main>
+	</body>
+</html>
