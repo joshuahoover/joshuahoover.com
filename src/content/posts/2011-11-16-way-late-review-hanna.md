@@ -26,9 +26,7 @@ Unlike modern day fairy tales told in cute animated flicks, Hanna never loses it
 
 Hanna was entertaining throughout, avoiding the temptation to add unwieldy plot twists and characters (I'm looking at you Harry Potter). The tone of the film hit me just right. The experimentation within the action genre was a great success. While not a fan of sequels in general, I wouldn't mind seeing Hanna 2.
 
-\[xrr rating=4.5/5 label=""\]
-
-<br />{<br />"title\_id" : "http://api.netflix.com/catalog/movie/70142823",<br />"button\_type" : \["ADD\_BUTTON"\],<br />"show\_logo" : "true",<br />"x" : "350",<br />"y" : "850",<br />"dom\_id" : "myMovieLocation",<br />"application\_id" : "hz6t8ybr268jyct58t8v8uva"<br />}<br />
+⭐⭐⭐⭐½
 
 *This post is part of my [Way late reviews](http://joshuahoover.com/2011/11/15/way-late-reviews/ "Way late reviews"). Read more reviews [here](http://joshuahoover.com/category/entertainment/movie-review/).*
 

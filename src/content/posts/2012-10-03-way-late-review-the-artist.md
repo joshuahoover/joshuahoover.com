@@ -48,9 +48,7 @@ Ladies and gentlemen, the 2012 Academy Awards best picture, [The Artist](http://
 
 ![Wink. Wink. Even the actors know The Artist is built on a gimmick. A modern silent film.](/images/wp/2012/10/07_pic.jpg "Wink. Wink. Even the actors know The Artist is built on a gimmick. A modern silent film.")
 
-\[xrr rating=3/5 label=" "\]
-
-<br />{<br />"title\_id" : "http://api.netflix.com/catalog/movie/70189319",<br />"button\_type" : \["ADD\_BUTTON"\],<br />"show\_logo" : "true",<br />"x" : "350",<br />"y" : "850",<br />"dom\_id" : "myMovieLocation",<br />"application\_id" : "hz6t8ybr268jyct58t8v8uva"<br />}<br />
+⭐⭐⭐
 
 *This post is part of my [Way late reviews](http://joshuahoover.com/2011/11/15/way-late-reviews/ "Way late reviews"). Read more reviews [here](http://joshuahoover.com/category/entertainment/movie-review/).*
 

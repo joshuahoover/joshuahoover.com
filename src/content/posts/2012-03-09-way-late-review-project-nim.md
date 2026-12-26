@@ -32,9 +32,7 @@ Unlike the director's previous documentary, Man on Wire, James Marsh doesn't pus
 
 Final thought: Is that one of the most hideous looking DVD covers of all time?
 
-\[xrr rating=4/5 label=" "\]
-
-<br />{<br />"title\_id" : "http://api.netflix.com/catalog/movie/70170041",<br />"button\_type" : \["ADD\_BUTTON"\],<br />"show\_logo" : "true",<br />"x" : "350",<br />"y" : "850",<br />"dom\_id" : "myMovieLocation",<br />"application\_id" : "hz6t8ybr268jyct58t8v8uva"<br />}<br />
+⭐⭐⭐⭐
 
 *This post is part of my [Way late reviews](http://joshuahoover.com/2011/11/15/way-late-reviews/ "Way late reviews"). Read more reviews [here](http://joshuahoover.com/category/entertainment/movie-review/).*
 

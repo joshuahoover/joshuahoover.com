@@ -24,9 +24,7 @@ Firth's wife (Helena Bonham Carter) pushes for Firth to get help. She seeks out 
 
 True, The King's Speech has some trite scenes but they never left me rolling my eyes or ruining the story as a whole. And the final triumphant scene (sorry if that spoils it for you) is rather subtle, especially when you consider sports themed films that follow a similar narrative which culminate in manipulative melodrama. The King's Speech isn't perfect but it is one of those movies that is very hard not to enjoy.
 
-\[xrr rating=4/5 label=""\]
-
-<br />{<br />"title\_id" : "http://api.netflix.com/catalog/movie/70135893",<br />"button\_type" : \["ADD\_BUTTON"\],<br />"show\_logo" : "true",<br />"x" : "350",<br />"y" : "850",<br />"dom\_id" : "myMovieLocation",<br />"application\_id" : "hz6t8ybr268jyct58t8v8uva"<br />}<br />
+⭐⭐⭐⭐
 
 *This post is part of my [Way late reviews](http://joshuahoover.com/2011/11/15/way-late-reviews/ "Way late reviews"). Read more reviews [here](http://joshuahoover.com/category/entertainment/movie-review/).*
 

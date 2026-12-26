@@ -28,9 +28,7 @@ The drama that unfolds between Rhoda and John as they draw closer and Rhoda gets
 
 The end is satisfactory if not a bit hokie due to the idea of a mirrored Earth coming to the forefront. Be that as it may, credit to Mike Cahill for trying something a bit different in the small indie drama. The success still comes from the basics, with strong chemistry between Rhoda and John and an interesting story that holds its own without the aid of (what mostly amounts to) a science fiction gimmick.
 
-\[xrr rating=3.5/5 label=" "\]
-
-<br />{<br />"title\_id" : "http://api.netflix.com/catalog/movie/70166137",<br />"button\_type" : \["ADD\_BUTTON"\],<br />"show\_logo" : "true",<br />"x" : "350",<br />"y" : "850",<br />"dom\_id" : "myMovieLocation",<br />"application\_id" : "hz6t8ybr268jyct58t8v8uva"<br />}<br />
+⭐⭐⭐½
 
 *This post is part of my [Way late reviews](http://joshuahoover.com/2011/11/15/way-late-reviews/ "Way late reviews"). Read more reviews [here](http://joshuahoover.com/category/entertainment/movie-review/).*
 

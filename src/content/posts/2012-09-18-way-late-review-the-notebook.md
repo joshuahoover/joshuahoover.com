@@ -28,9 +28,7 @@ For a film that seems like it can't wait to get to the end it is dreadfully slow
 
 Competently made but dull overall, The Notebook desires to be more than just another romantic drama by mixing past and present story lines with a bit of a curveball. In its exuberance to surprise in the end, the story moves from scene to scene in an almost obligatory manner, devoid of much character and memorable moments.
 
-\[xrr rating=2/5 label=" "\]
-
-<br />{<br />"title\_id" : "http://api.netflix.com/catalog/movie/60036227",<br />"button\_type" : \["ADD\_BUTTON"\],<br />"show\_logo" : "true",<br />"x" : "350",<br />"y" : "850",<br />"dom\_id" : "myMovieLocation",<br />"application\_id" : "hz6t8ybr268jyct58t8v8uva"<br />}<br />
+⭐⭐
 
 *This post is part of my [Way late reviews](http://joshuahoover.com/2011/11/15/way-late-reviews/ "Way late reviews"). Read more reviews [here](http://joshuahoover.com/category/entertainment/movie-review/).*
 

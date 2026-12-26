@@ -34,9 +34,7 @@ Yes, there is the typical training montage. And then the fight is on. The curren
 
 Somehow Stallone managed to pull off the biggest Rocky upset of all by making Rocky Balboa a very good movie. In fact, I would argue it is second only to the original. An amazing feat.
 
-\[xrr rating=4.5/5 label=" "\]
-
-<br />{<br />"title\_id" : "http://api.netflix.com/catalog/movie/70047100",<br />"button\_type" : \["ADD\_BUTTON"\],<br />"show\_logo" : "true",<br />"x" : "350",<br />"y" : "850",<br />"dom\_id" : "myMovieLocation",<br />"application\_id" : "hz6t8ybr268jyct58t8v8uva"<br />}<br />
+⭐⭐⭐⭐½
 
 *This post is part of my [Way late reviews](http://joshuahoover.com/2011/11/15/way-late-reviews/ "Way late reviews"). See more reviews [here](http://joshuahoover.com/category/entertainment/movie-review/).*
 

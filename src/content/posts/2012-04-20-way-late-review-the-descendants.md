@@ -26,9 +26,7 @@ In the midst of the chaos is a film that stumbles most in regards to pacing. The
 
 The laughs come in small spurts, as Matt confronts the onslaught of obstacles, sorrow and tragedy before him. Rising above the quirky indie comedy, The Descendants succeeds where many fail. The seriousness of the story presented is never fully played for laughs nor is there a need to redeem itself in the end with melodrama. Instead we're left with a film that feels oddly comfortable even in the midst of uncomfortable situations.
 
-\[xrr rating=4/5 label=" "\]
-
-<br />{<br />"title\_id" : "http://api.netflix.com/catalog/movie/70142819",<br />"button\_type" : \["ADD\_BUTTON"\],<br />"show\_logo" : "true",<br />"x" : "350",<br />"y" : "850",<br />"dom\_id" : "myMovieLocation",<br />"application\_id" : "hz6t8ybr268jyct58t8v8uva"<br />}<br />
+⭐⭐⭐⭐
 
 *This post is part of my [Way late reviews](http://joshuahoover.com/2011/11/15/way-late-reviews/ "Way late reviews"). Read more reviews [here](http://joshuahoover.com/category/entertainment/movie-review/).*
 

@@ -28,9 +28,7 @@ The theme of depression and anxiety set to the impending doom of the planet Eart
 
 Not a feel good film, Melancholia does succeed at conveying the entrapment felt by those who suffer from from depression and anxiety. The story never goes beyond a loose narrative, just enough to keep forward progression and allow the actors to lead the way all while a mysterious blue planet careens towards Earth. Subtle it is not.
 
-\[xrr rating=3.5/5 label=" "\]
-
-<br />{<br />"title\_id" : "http://api.netflix.com/catalog/movie/70184165",<br />"button\_type" : \["PLAY\_BUTTON", "ADD\_BUTTON"\],<br />"show\_logo" : "true",<br />"x" : "350",<br />"y" : "850",<br />"dom\_id" : "myMovieLocation",<br />"application\_id" : "hz6t8ybr268jyct58t8v8uva"<br />}<br />
+⭐⭐⭐½
 
 *This post is part of my [Way late reviews](http://joshuahoover.com/2011/11/15/way-late-reviews/ "Way late reviews"). Read more reviews [here](http://joshuahoover.com/category/entertainment/movie-review/).*
 

@@ -27,9 +27,7 @@ While a good half of the movie focuses mostly on the lives of the kids, their in
 
 There are moments in Super 8 that are enjoyable. Moments that capture some of the magic I recall from films of my youth. The scene where the kids scheme to get their friend back and try to save the day in the process was fun and exciting. The small moments where Joe and Alice (Elle Fanning) fall for one another (even as their fathers forbid it) are genuine. The enthusiasm Charles (Riley Griffiths) has for making films is contagious. The ending, which I'm sure left many rolling their eyes, came closest to embracing both the joyous wonder that was missing from so much of the film. There are moments that are special in this film, but they compete with a melancholy and seriousness that overwhelms much of the rest. It's a shame too, because Super 8 could've been great.
 
-\[xrr rating=3/5 label=""\]
-
-<br />{<br />"title\_id" : "http://api.netflix.com/catalog/movie/70171581",<br />"button\_type" : \["ADD\_BUTTON"\],<br />"show\_logo" : "true",<br />"x" : "350",<br />"y" : "850",<br />"dom\_id" : "myMovieLocation",<br />"application\_id" : "hz6t8ybr268jyct58t8v8uva"<br />}<br />
+⭐⭐⭐
 
 *This post is part of my [Way late reviews](http://joshuahoover.com/2011/11/15/way-late-reviews/ "Way late reviews"). Read more reviews [here](http://joshuahoover.com/category/entertainment/movie-review/).*
 

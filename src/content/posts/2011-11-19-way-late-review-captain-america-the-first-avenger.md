@@ -27,9 +27,7 @@ The story goes on from there and ultimately leads to where all modern day Marvel
 
 While this probably makes it seem like I hated Captain America, I didn't. I enjoyed Chris Evans' performance throughout the film. I liked his budding relationship with Stanley Tucci's Dr. Erskine. I even enjoyed seeing how Captain America went from mere propaganda to full blown superhero. The problem became the unnecessary invention of a villain (as if Hitler wasn't evil enough), a silly magical cube that powers unreal weapons and the wasted opportunity of WWII as a setting. The second half of the movie was only somewhat entertaining as a result and felt like it was only there to fast forward us to next summer's big event, The Avengers. I can't say I'm all that excited.
 
-\[xrr rating=2.5/5 label=""\]
-
-<br />{<br />"title\_id" : "http://api.netflix.com/catalog/movie/70153850",<br />"button\_type" : \["ADD\_BUTTON"\],<br />"show\_logo" : "true",<br />"x" : "350",<br />"y" : "850",<br />"dom\_id" : "myMovieLocation",<br />"application\_id" : "hz6t8ybr268jyct58t8v8uva"<br />}<br />
+⭐⭐½
 
 *This post is part of my [Way late reviews](http://joshuahoover.com/2011/11/15/way-late-reviews/ "Way late reviews"). Read more reviews [here](http://joshuahoover.com/category/entertainment/movie-review/).*
 

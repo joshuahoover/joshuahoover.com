@@ -30,7 +30,7 @@ There is a richness to the narrative. We learn about a man who survived cancer a
 
 Beauty Day is refreshingly honest. There is a nervous energy about Ralph Zavadil that is hard to not get wrapped up in. At the same time, Ralph is human and the film never tries to hide that. It would be easy to portray him as a misunderstood genius of self-destructive stunts or a troubled soul we should feel sorry for, but instead we get a look at the good, the bad and the stuff that falls somewhere in-between. And all of this is done with a sense of humor and unique style that adds up to a fine film.
 
-\[xrr rating=5/5 label=" "\]
+⭐⭐⭐⭐⭐
 
 *This post is part of my [Way late reviews](http://joshuahoover.com/2011/11/15/way-late-reviews/ "Way late reviews"). Read more reviews [here](http://joshuahoover.com/category/entertainment/movie-review/).*
 

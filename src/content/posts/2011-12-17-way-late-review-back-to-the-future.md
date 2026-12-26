@@ -25,9 +25,7 @@ Back to the Future is a fun watch. There aren't any big laughs for me but the tw
 
 Nostalgia is strange, especially when it comes to movies. When I think of Back to the Future without having watched it for a while, I think "great movie". When I watch it, I think "very good movie". The opening act is uneven, with the McFly family and other characters like Biff and Mr. Strickland played way over the top. It's intentional but the intended laughs don't come as a result. The scene with Marty blowing away the high school dance with his 80's style guitar shredding is awesome until they have Michael J. Fox lip sync the song. On Blu-ray it was painful to watch. There are some other smaller nitpicks that I won't delve into mainly because they aren't important other than it all adds up to making Back to the Future a less than five star movie for me. Still a fun repeatable watch and a strong start to a solid trilogy. More on the other two films in the future.
 
-\[xrr rating=4/5 label=" "\]
-
-<br />{<br />"title\_id" : "http://api.netflix.com/catalog/movie/60010110",<br />"button\_type" : \["ADD\_BUTTON"\],<br />"show\_logo" : "true",<br />"x" : "350",<br />"y" : "850",<br />"dom\_id" : "myMovieLocation",<br />"application\_id" : "hz6t8ybr268jyct58t8v8uva"<br />}<br />
+⭐⭐⭐⭐
 
 *This post is part of my [Way late reviews](http://joshuahoover.com/2011/11/15/way-late-reviews/ "Way late reviews"). Read more reviews [here](http://joshuahoover.com/category/entertainment/movie-review/).*
 

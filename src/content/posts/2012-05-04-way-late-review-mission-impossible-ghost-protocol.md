@@ -24,9 +24,7 @@ The plot is not all that important in the movie and that is a strength. It is on
 
 Ghost Protocol never pretends to be what it isn't. Those looking for thought provoking cinema or even character development are sure to be let down. This is an action film that has fun being that and nothing more.
 
-\[xrr rating=4/5 label=" "\]
-
-<br />{<br />"title\_id" : "http://api.netflix.com/catalog/movie/70173048",<br />"button\_type" : \["ADD\_BUTTON"\],<br />"show\_logo" : "true",<br />"x" : "350",<br />"y" : "850",<br />"dom\_id" : "myMovieLocation",<br />"application\_id" : "hz6t8ybr268jyct58t8v8uva"<br />}<br />
+⭐⭐⭐⭐
 
 *This post is part of my [Way late reviews](http://joshuahoover.com/2011/11/15/way-late-reviews/ "Way late reviews"). Read more reviews [here](http://joshuahoover.com/category/entertainment/movie-review/).*
 

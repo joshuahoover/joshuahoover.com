@@ -24,9 +24,7 @@ Bill does what any outstanding gentleman of his day would do which is pretend hi
 
 Everything starts to fall apart when the farmer doesn't die. A bit of conflict arises as a result and the whole thing ends rather practicably. In the midst of this simple story is sparse but generally solid acting. Malick will never be accused of letting his actors run rampant with dialogue. The tension that should result from the story and character conflict within never resonates. Instead, the film feels as though it's never sure what is more interesting, the characters and their developing plot or the gorgeous scenery around them. As a result, the end is inevitable more than tragic. A beautiful film that is too distant from its emotional drive.
 
-\[xrr rating=3/5 label=" "\]
-
-<br />{<br />"title\_id" : "http://api.netflix.com/catalog/movie/425166",<br />"button\_type" : \["PLAY\_BUTTON", "ADD\_BUTTON"\],<br />"show\_logo" : "true",<br />"x" : "350",<br />"y" : "850",<br />"dom\_id" : "myMovieLocation",<br />"application\_id" : "hz6t8ybr268jyct58t8v8uva"<br />}<br />
+⭐⭐⭐
 
 *This post is part of my [Way late reviews](http://joshuahoover.com/2011/11/15/way-late-reviews/ "Way late reviews"). Read more reviews [here](http://joshuahoover.com/category/entertainment/movie-review/).*
 

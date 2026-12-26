@@ -27,9 +27,7 @@ The primary dilemma at the center of the story is one relevant to today where le
 
 An uneasy thriller that feels like the initial premise could be based on a true story, The Debt delicately blends fictional entertainment with loosely based non-fiction based characters and events of the most sensitive nature.
 
-\[xrr rating=4/5 label=" "\]
-
-<br />{<br />"title\_id" : "http://api.netflix.com/catalog/movie/70122317",<br />"button\_type" : \["ADD\_BUTTON"\],<br />"show\_logo" : "true",<br />"x" : "350",<br />"y" : "850",<br />"dom\_id" : "myMovieLocation",<br />"application\_id" : "hz6t8ybr268jyct58t8v8uva"<br />}<br />
+⭐⭐⭐⭐
 
 *This post is part of my [Way late reviews](http://joshuahoover.com/2011/11/15/way-late-reviews/ "Way late reviews"). Read more reviews [here](http://joshuahoover.com/category/entertainment/movie-review/).*
 

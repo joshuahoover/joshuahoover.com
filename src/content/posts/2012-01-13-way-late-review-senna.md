@@ -24,9 +24,7 @@ What makes this documentary different from most is that it is completely made up
 
 I admire director Asif Kapadia's focus. Most of the movie is spent on or around the race track. That is clearly where the most interesting story takes place and characters reside. Whether it be the rivalry that quickly develops between team mates, Senna and, former world champ, Alain Prost, or the trouble Senna sometimes gets himself into by driving overly aggressive, that is where the heart of the story lies. Even when delving into the type of man Senna is, it stays close to the race. For example, Senna is always proud to represent Brazil. Rather than spend a lot of time delving into this topic, Kapadia stays focused and shows Senna raising the flag on the track, being greeted by mobs of people in his homeland as he arrives after winning yet another world championship. There is mention that other Brazilian athletes and celebrities will distant themselves from Brazil once they achieve fame, but not Senna. Rather than dive into that more, Kapadia maintains the narrative of Senna as one of the greatest Formula One drivers of all time. Some may find this razor sharp focus results in a shallow study of Ayrton Senna. My gut tells me that we're seeing the most interesting aspect of Senna's life - racing. And all of it is shown with existing footage. It's a refreshing approach. An impressive movie overall.
 
-\[xrr rating=4/5 label=" "\]
-
-<br />{<br />"title\_id" : "http://api.netflix.com/catalog/movie/70170051",<br />"button\_type" : \["PLAY\_BUTTON", "ADD\_BUTTON"\],<br />"show\_logo" : "true",<br />"x" : "350",<br />"y" : "850",<br />"dom\_id" : "myMovieLocation",<br />"application\_id" : "hz6t8ybr268jyct58t8v8uva"<br />}<br />
+⭐⭐⭐⭐
 
 *This post is part of my [Way late reviews](http://joshuahoover.com/2011/11/15/way-late-reviews/ "Way late reviews"). Read more reviews [here](http://joshuahoover.com/category/entertainment/movie-review/).*
 

@@ -31,9 +31,7 @@ Modern day vampire tales seem infatuated with romanticizing the idea of those wh
 
 Matt Reeves, the director, leaves a distinct fingerprint on his films. He directed Cloverfield, a movie I enjoyed quite a bit. The camera work there was that of found footage, shaky to the point of nausea inducing, here it is drastically different. Every shot is meticulous. There is heavy use of shooting through or around objects. Looking through a door's peep hole. Owen spying on his neighbors with the camera taking Owen's point of view through the telescope. The intense car scenes are made even more so by the shot selection. If Spielberg made a horror film I imagine it would look and feel a lot like Let Me In.
 
-\[xrr rating=4.5/5 label=" "\]
-
-<br />{<br />"title\_id" : "http://api.netflix.com/catalog/movie/70135744",<br />"button\_type" : \["PLAY\_BUTTON", "ADD\_BUTTON"\],<br />"show\_logo" : "true",<br />"x" : "350",<br />"y" : "850",<br />"dom\_id" : "myMovieLocation",<br />"application\_id" : "hz6t8ybr268jyct58t8v8uva"<br />}<br />
+⭐⭐⭐⭐½
 
 *This post is part of my [Way late reviews](http://joshuahoover.com/2011/11/15/way-late-reviews/ "Way late reviews"). Read more reviews [here](http://joshuahoover.com/category/entertainment/movie-review/).*
 

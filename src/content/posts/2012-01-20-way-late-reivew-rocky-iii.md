@@ -28,9 +28,7 @@ Apollo Creed enters the scene. He wants to help Rocky get revenge in the ring wi
 
 In between all that plot is a sense of humor, a sense of camaraderie between Balboa and Creed, and a continued blossoming of Adrian (Talia Shire) as she breaks further out of her shell. All in all, it's a good movie. The film doesn't completely capitalize on the setup its predecessor left it with, but it also doesn't lose its heart.
 
-\[xrr rating=3.5/5 label=" "\]
-
-<br />{<br />"title\_id" : "http://api.netflix.com/catalog/movie/60010836",<br />"button\_type" : \["ADD\_BUTTON"\],<br />"show\_logo" : "true",<br />"x" : "350",<br />"y" : "850",<br />"dom\_id" : "myMovieLocation",<br />"application\_id" : "hz6t8ybr268jyct58t8v8uva"<br />}<br />
+⭐⭐⭐½
 
 *This post is part of my [Way late reviews](http://joshuahoover.com/2011/11/15/way-late-reviews/ "Way late reviews"). Read more reviews [here](http://joshuahoover.com/category/entertainment/movie-review/).*
 

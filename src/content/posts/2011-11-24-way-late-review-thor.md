@@ -24,9 +24,7 @@ I enjoyed the fun natured take of Thor (Chris Hemsworth) on earth. I liked Hemsw
 
 I'd normally complain about the lack of a good villain, which Thor is guilty of, but there was too much fun to be had throughout. And that's not even to mention Marvel's obsession with making all these movies feed into The Avengers. With that said, I enjoyed the movie for what it was - a fun ride that never confuses itself for more than that.
 
-\[xrr rating=3.5/5 label=""\]
-
-<br />{<br />"title\_id" : "http://api.netflix.com/catalog/movie/70141586",<br />"button\_type" : \["ADD\_BUTTON"\],<br />"show\_logo" : "true",<br />"x" : "350",<br />"y" : "850",<br />"dom\_id" : "myMovieLocation",<br />"application\_id" : "hz6t8ybr268jyct58t8v8uva"<br />}<br />
+⭐⭐⭐½
 
 *This post is part of my [Way late reviews](http://joshuahoover.com/2011/11/15/way-late-reviews/ "Way late reviews"). Read more reviews [here](http://joshuahoover.com/category/entertainment/movie-review/).*
 

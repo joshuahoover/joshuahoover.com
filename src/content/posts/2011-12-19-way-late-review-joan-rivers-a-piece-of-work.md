@@ -30,9 +30,7 @@ To say Rivers is outspoken is an understatement. Her comedy act is vulgar even b
 
 Whatever one thinks of Joan Rivers, A Piece of Work will likely challenge that opinion. It will also entertain. In place of talking heads endlessly praising Rivers' persistence, drive and talent we get an often times unflattering and raw look at her life. We get to see what drives her to success and come to understand that much of that drive is also what ails her.
 
-\[xrr rating=4/5 label=""\]
-
-<br />{<br />"title\_id" : "http://api.netflix.com/catalog/movie/70129356",<br />"button\_type" : \["PLAY\_BUTTON", "ADD\_BUTTON"\],<br />"show\_logo" : "true",<br />"x" : "350",<br />"y" : "850",<br />"dom\_id" : "myMovieLocation",<br />"application\_id" : "hz6t8ybr268jyct58t8v8uva"<br />}<br />
+⭐⭐⭐⭐
 
 *This post is part of my [Way late reviews](http://joshuahoover.com/2011/11/15/way-late-reviews/ "Way late reviews"). Read more reviews [here](http://joshuahoover.com/category/entertainment/movie-review/).*
 

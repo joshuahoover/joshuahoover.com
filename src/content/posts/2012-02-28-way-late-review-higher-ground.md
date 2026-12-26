@@ -34,9 +34,7 @@ The film's ending falls into a bit of a trap by making it crystal clear where Co
 
 Vera Farmiga succeeds in not only carrying the load of this film based on real life memoirs of Carolyn S. Briggs, she also directed it as a first time effort behind the camera. I admire her attempt to tackle a subject that is not a popular one in her circles and generally handling it with great care, never taking the easy route of cynically portraying her characters while also not hiding their struggles and faults.
 
-\[xrr rating=4/5 label=" "\]
-
-<br />{<br />"title\_id" : "http://api.netflix.com/catalog/movie/70167104",<br />"button\_type" : \["ADD\_BUTTON"\],<br />"show\_logo" : "true",<br />"x" : "350",<br />"y" : "850",<br />"dom\_id" : "myMovieLocation",<br />"application\_id" : "hz6t8ybr268jyct58t8v8uva"<br />}<br />
+⭐⭐⭐⭐
 
 *This post is part of my [Way late reviews](http://joshuahoover.com/2011/11/15/way-late-reviews/ "Way late reviews"). Read more reviews [here](http://joshuahoover.com/category/entertainment/movie-review/).*
 

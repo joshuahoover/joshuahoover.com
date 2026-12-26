@@ -29,9 +29,7 @@ The passive pursuit of discovering his destiny leads Jeff off his mission to pur
 
 I was at first convinced Jeff, Who Lives at Home was going to be another vulgar and cynical comedy; one that treats its characters with disdain by putting them through painfully awkward situations, only to watch them dangle in despair until the bitter end where there is a weak attempt at redemption. And while it is vulgar at times, there is a genuine care for these characters, all of whom are easy to make rash judgments about. The story is more than just a setup for laughs, though there are plenty of those. Jeff's obsession with his destiny may not jive with reality but it makes for a surprisingly compelling story with an emotional payoff.
 
-\[xrr rating=4.5/5 label=" "\]
-
-<br />{<br />"title\_id" : "http://api.netflix.com/catalog/movie/70208253",<br />"button\_type" : \["ADD\_BUTTON"\],<br />"show\_logo" : "true",<br />"x" : "350",<br />"y" : "850",<br />"dom\_id" : "myMovieLocation",<br />"application\_id" : "hz6t8ybr268jyct58t8v8uva"<br />}<br />
+⭐⭐⭐⭐½
 
 *This post is part of my [Way late reviews](http://joshuahoover.com/2011/11/15/way-late-reviews/ "Way late reviews"). Read more reviews [here](http://joshuahoover.com/category/entertainment/movie-review/).*
 

@@ -24,9 +24,7 @@ The plot may seem eye rolling, but no one can blame Crowe or anyone else involve
 
 We Bought a Zoo is one of those films I could probably pop in and pickup at any random point. There is nothing outstanding about it. The cast is enjoyable, the pacing is good, there are some humorous scenes and not too many cringe worthy ones. The music is hand picked from the past and sometimes a little too spot on. In other words, it's a Cameron Crowe film. And that tends to mean I like it more than I thought I would.
 
-\[xrr rating=3.5/5 label=" "\]
-
-<br />{<br />"title\_id" : "http://api.netflix.com/catalog/movie/70202131",<br />"button\_type" : \["ADD\_BUTTON"\],<br />"show\_logo" : "true",<br />"x" : "350",<br />"y" : "850",<br />"dom\_id" : "myMovieLocation",<br />"application\_id" : "hz6t8ybr268jyct58t8v8uva"<br />}<br />
+⭐⭐⭐½
 
 *This post is part of my [Way late reviews](http://joshuahoover.com/2011/11/15/way-late-reviews/ "Way late reviews"). Read more reviews [here](http://joshuahoover.com/category/entertainment/movie-review/).*
 

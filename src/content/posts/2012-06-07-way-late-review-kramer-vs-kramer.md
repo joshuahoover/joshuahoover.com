@@ -28,9 +28,7 @@ The courtroom drama that drives the last third of the film, and earns it its tit
 
 If you're feeling down about your own parenting, want to watch two of the finest actors alive today give landmark performances, or simply want to feel taller, Kramer vs. Kramer is a can't miss film.
 
-\[xrr rating=5/5 label=" "\]
-
-<br />{<br />"title\_id" : "http://api.netflix.com/catalog/movie/60010559",<br />"button\_type" : \["PLAY\_BUTTON", "ADD\_BUTTON"\],<br />"show\_logo" : "true",<br />"x" : "350",<br />"y" : "850",<br />"dom\_id" : "myMovieLocation",<br />"application\_id" : "hz6t8ybr268jyct58t8v8uva"<br />}<br />
+⭐⭐⭐⭐⭐
 
 *This post is part of my [Way late reviews](http://joshuahoover.com/2011/11/15/way-late-reviews/ "Way late reviews"). Read more reviews [here](http://joshuahoover.com/category/entertainment/movie-review/).*
 

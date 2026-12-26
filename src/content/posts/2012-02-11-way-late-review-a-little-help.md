@@ -31,9 +31,7 @@ There is a revelation in the later half of the film that isn't unbelievable but 
 
 I enjoyed A Little Help for what it is and respect it for not trying hard to be what it is not. It doesn't make attempts to be a laugh fest nor does it try hard to delve deep into the psyches of its characters, taking itself too serious. The situations and people in them are sometimes funny (albeit in a sad/awkward manner) and sometimes not. Kind of like life can be at times.
 
-\[xrr rating=3.5/5 label=" "\]
-
-<br />{<br />"title\_id" : "http://api.netflix.com/catalog/movie/70124093",<br />"button\_type" : \["PLAY\_BUTTON", "ADD\_BUTTON"\],<br />"show\_logo" : "true",<br />"x" : "350",<br />"y" : "850",<br />"dom\_id" : "myMovieLocation",<br />"application\_id" : "hz6t8ybr268jyct58t8v8uva"<br />}<br />
+⭐⭐⭐½
 
 *This post is part of my [Way late reviews](http://joshuahoover.com/2011/11/15/way-late-reviews/ "Way late reviews"). Read more reviews [here](http://joshuahoover.com/category/entertainment/movie-review/).*
 

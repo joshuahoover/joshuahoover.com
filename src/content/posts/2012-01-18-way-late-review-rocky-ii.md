@@ -34,9 +34,7 @@ Adrian awakes from her coma. She seems to have had time to think about Rocky ret
 
 The big battle in the ring is not unlike the first. Rocky may be the worst fighter to ever enter the ring. If he blocks a punch to the head it will be his first. Regardless, we cheer for our hero to take the punches and punch back even harder. In the end we get what we hoped for in the first. But one can't help but wonder what another round of success, even bigger this time around, will do to the newly crowned champ. He didn't exactly excel with the last opportunity, which is maybe why Rocky II sets up its sequel even better than the original did for it.
 
-\[xrr rating=4/5 label=" "\]
-
-<br />{<br />"title\_id" : "http://api.netflix.com/catalog/movie/2361637",<br />"button\_type" : \["ADD\_BUTTON"\],<br />"show\_logo" : "true",<br />"x" : "350",<br />"y" : "850",<br />"dom\_id" : "myMovieLocation",<br />"application\_id" : "hz6t8ybr268jyct58t8v8uva"<br />}<br />
+⭐⭐⭐⭐
 
 *This post is part of my [Way late reviews](http://joshuahoover.com/2011/11/15/way-late-reviews/ "Way late reviews"). Read more reviews [here](http://joshuahoover.com/category/entertainment/movie-review/).*
 

@@ -24,9 +24,7 @@ With that said, Rocky IV is not a bad movie. It's so over the top it's fun. The 
 
 It's highly doubtful I could ever argue that the good in Rocky IV outweighs the bad. Who am I kidding? Much of what I consider "good" in the movie is often quite bad. It's so bad it's good. Rocky IV is one of those movies. It takes itself super serious and yet it makes me smile every time I see it. Rocky IV is like Rocky III but on steroids, which is perfectly fitting.
 
-\[xrr rating=3/5 label=" "\]
-
-<br />{<br />"title\_id" : "http://api.netflix.com/catalog/movie/916061",<br />"button\_type" : \["ADD\_BUTTON"\],<br />"show\_logo" : "true",<br />"x" : "350",<br />"y" : "850",<br />"dom\_id" : "myMovieLocation",<br />"application\_id" : "hz6t8ybr268jyct58t8v8uva"<br />}<br />
+⭐⭐⭐
 
 *This post is part of my [Way late reviews](http://joshuahoover.com/2011/11/15/way-late-reviews/ "Way late reviews"). Read more reviews [here](http://joshuahoover.com/category/entertainment/movie-review/).*
 

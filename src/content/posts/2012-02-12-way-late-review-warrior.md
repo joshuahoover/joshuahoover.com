@@ -34,9 +34,7 @@ The back story for Tom is creative but likely takes things a step too far. I won
 
 There are no easy resolutions in Warrior. The anger, the hurt, the desperation for forgiveness and reconciliation are at times overwhelming. Instead of a feel good sports movie we get something different which is satisfying if not exactly uplifting. Overall it's a nice change of pace from the prototypical sports film.
 
-\[xrr rating=4/5 label=" "\]
-
-<br />{<br />"title\_id" : "http://api.netflix.com/catalog/movie/70141653",<br />"button\_type" : \["ADD\_BUTTON"\],<br />"show\_logo" : "true",<br />"x" : "350",<br />"y" : "850",<br />"dom\_id" : "myMovieLocation",<br />"application\_id" : "hz6t8ybr268jyct58t8v8uva"<br />}<br />
+⭐⭐⭐⭐
 
 *This post is part of my [Way late reviews](http://joshuahoover.com/2011/11/15/way-late-reviews/ "Way late reviews"). Read more reviews [here](http://joshuahoover.com/category/entertainment/movie-review/).*
 

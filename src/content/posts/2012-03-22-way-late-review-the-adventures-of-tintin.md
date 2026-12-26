@@ -20,9 +20,7 @@ wpLink: "https://joshuahoover.com/way-late-review-the-adventures-of-tintin/"
 
 Beyond the off putting looks of the characters in Tintin, there is a somewhat fun adventure movie buried underneath. Not a great screenplay by any stretch, as Tintin annoyingly rushes through endless iterations of journalistic "by golly, I've found another clue!" moments, the film sprints into action set pieces as if those will make up for the cold characters. Whatever magic Spielberg or Peter Jackson could lend the movie goes wasted on animation that fails to deliver and a mundane screenplay.
 
-\[xrr rating=2/5 label=" "\]
-
-<br />{<br />"title\_id" : "http://api.netflix.com/catalog/movie/70121502",<br />"button\_type" : \["ADD\_BUTTON"\],<br />"show\_logo" : "true",<br />"x" : "350",<br />"y" : "850",<br />"dom\_id" : "myMovieLocation",<br />"application\_id" : "hz6t8ybr268jyct58t8v8uva"<br />}<br />
+⭐⭐
 
 *This post is part of my [Way late reviews](http://joshuahoover.com/2011/11/15/way-late-reviews/ "Way late reviews"). Read more reviews [here](http://joshuahoover.com/category/entertainment/movie-review/).*
 

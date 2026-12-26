@@ -26,9 +26,7 @@ Even parents who did not grow up wealthy and in this hyper competitive setting o
 
 Tackling a topic that seems surreal to everyone outside of it should be an easy win. It's unfortunate that the narcissism on display never goes completely overboard to the point where it's so sad it's funny. And that is likely the result of a director who holds back on highlighting the truly ridiculous nature of his subject matter and the subjects themselves. Being fair to those who've let you film part of their lives is admirable, yet two rather famous documentarians Errol Morris and Werner Herzog prove it's possible for directors to walk the line between fair and exploitative for great results. Nursery University walks too closely to the safe side and ends up giving an informative and somewhat entertaining film.
 
-\[xrr rating=3/5 label=" "\]
-
-<br />{<br />"title\_id" : "http://api.netflix.com/catalog/movie/70115593",<br />"button\_type" : \["PLAY\_BUTTON", "ADD\_BUTTON"\],<br />"show\_logo" : "true",<br />"x" : "350",<br />"y" : "850",<br />"dom\_id" : "myMovieLocation",<br />"application\_id" : "hz6t8ybr268jyct58t8v8uva"<br />}<br />
+⭐⭐⭐
 
 *This post is part of my [Way late reviews](http://joshuahoover.com/2011/11/15/way-late-reviews/ "Way late reviews"). Read more reviews [here](http://joshuahoover.com/category/entertainment/movie-review/).*
 

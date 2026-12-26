@@ -28,9 +28,7 @@ Matt's penchant for telling the truth serves, at least at first, as Mavis' missi
 
 The journey to destroy a marriage and fulfill the selfish desires of a despicable character does not sound fun but the way that the screenplay writer, Diablo Cody (most famous for writing [Juno](http://www.imdb.com/title/tt0467406/ "IMDB page")), positions her extremely narcissistic main character with a backdrop of decent human beings makes things fun. We can never cheer for our main character. Her plans and her ways are never worth cheering for. But we can laugh at the absurdity of her behavior, realizing that when we give into our own notions of self-importance, our vanity, we transform into creatures not unlike Mavis. And in the end, Young Adult serves as a warning for those of us who might think we're far away from ever being like Mavis.
 
-\[xrr rating=4/5 label=" "\]
-
-<br />{<br />"title\_id" : "http://api.netflix.com/catalog/movie/70173046",<br />"button\_type" : \["ADD\_BUTTON"\],<br />"show\_logo" : "true",<br />"x" : "350",<br />"y" : "850",<br />"dom\_id" : "myMovieLocation",<br />"application\_id" : "hz6t8ybr268jyct58t8v8uva"<br />}<br />
+⭐⭐⭐⭐
 
 *This post is part of my [Way late reviews](http://joshuahoover.com/2011/11/15/way-late-reviews/ "Way late reviews"). Read more reviews [here](http://joshuahoover.com/category/entertainment/movie-review/).*
 

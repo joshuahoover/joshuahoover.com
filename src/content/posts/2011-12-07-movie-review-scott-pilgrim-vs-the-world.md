@@ -22,9 +22,7 @@ Everything about Scott Pilgrim felt cold and distant. The characters were carica
 
 I would dare to give Scott Pilgrim vs. The World a half star if it weren't for the innovative visuals. I'll give director Edgar Wright credit for that. Bump it up 1/2 a star for the interesting visuals. They play well in the trailer. Too bad the rest of the film is almost two hours of sludging through long repetitive scenes of shallow characters making it to an end that doesn't matter all that much.
 
-\[xrr rating=1/5 label=""\]
-
-<br />{<br />"title\_id" : "http://api.netflix.com/catalog/movie/70117312",<br />"button\_type" : \["ADD\_BUTTON"\],<br />"show\_logo" : "true",<br />"x" : "350",<br />"y" : "850",<br />"dom\_id" : "myMovieLocation",<br />"application\_id" : "hz6t8ybr268jyct58t8v8uva"<br />}<br />
+⭐
 
 *This post is part of my [Way late reviews](http://joshuahoover.com/2011/11/15/way-late-reviews/ "Way late reviews"). See more reviews [here](http://joshuahoover.com/category/entertainment/movie-review/).*
 

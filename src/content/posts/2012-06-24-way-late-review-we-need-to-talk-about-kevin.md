@@ -25,9 +25,7 @@ As strange as the reaction from the town's people are to Eva, the behavior of he
 
 The shocking ending is not much of a shock considering the sheer evil Kevin displays throughout much of the movie. Tilda Swinton puts on a stellar performance as a mom rattled by the reality that she has given birth to Satan's little helper and the negative impact he has on her from day one. Her conflicted responses to her son's actions would be compelling if Kevin wasn't so detestable. The ending was less surprise and more relief that there was no more time to spend with our anti-hero.
 
-\[xrr rating=2/5 label=" "\]
-
-<br />{<br />"title\_id" : "http://api.netflix.com/catalog/movie/70189353",<br />"button\_type" : \["ADD\_BUTTON"\],<br />"show\_logo" : "true",<br />"x" : "350",<br />"y" : "850",<br />"dom\_id" : "myMovieLocation",<br />"application\_id" : "hz6t8ybr268jyct58t8v8uva"<br />}<br />
+⭐⭐
 
 *This post is part of my [Way late reviews](http://joshuahoover.com/2011/11/15/way-late-reviews/ "Way late reviews"). Read more reviews [here](http://joshuahoover.com/category/entertainment/movie-review/).*
 

@@ -27,9 +27,7 @@ Perhaps the best part of this latest adventure with Christopher Robin's crew was
 
 I must confess something now. My daughter is not alone. I'm not the biggest Winnie the Pooh fan either. I enjoyed the movie for what it is, a short, fun, simple, and nicely animated film that doesn't wear out its welcome. And for that I give it a slightly higher rating than I'd probably give it otherwise.
 
-\[xrr rating=3.5/5 label=""\]
-
-<br />{<br />"title\_id" : "http://api.netflix.com/catalog/movie/70178626",<br />"button\_type" : \["ADD\_BUTTON"\],<br />"show\_logo" : "true",<br />"x" : "350",<br />"y" : "850",<br />"dom\_id" : "myMovieLocation",<br />"application\_id" : "hz6t8ybr268jyct58t8v8uva"<br />}<br />
+⭐⭐⭐½
 
 *This post is part of my [Way late reviews](http://joshuahoover.com/2011/11/15/way-late-reviews/ "Way late reviews"). Read more reviews [here](http://joshuahoover.com/category/entertainment/movie-review/).*
 

@@ -29,9 +29,7 @@ The last act in the film is a bit puzzling - neither good nor bad. The story gro
 
 A tight story focusing on a boy who struggles to find real love after his father left him, The Kid with a Bike never strays from the characters who are so real it's easy to forget you're watching a fictional tale. In a culture where cynicism and sarcasm rule the day, it's refreshing to watch a film which doesn't apologize for its melancholy nor shy away from its underlying altruism.
 
-\[xrr rating=4.5/5 label=" "\]
-
-\[netflix:70189306:img:false:end\]
+⭐⭐⭐⭐½
 
 *This post is part of my [Way late reviews](http://joshuahoover.com/2011/11/15/way-late-reviews/ "Way late reviews"). Read more reviews [here](http://joshuahoover.com/category/entertainment/movie-review/).*
 

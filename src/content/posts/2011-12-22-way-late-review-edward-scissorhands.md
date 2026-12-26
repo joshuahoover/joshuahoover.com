@@ -27,9 +27,7 @@ Even though it is only 1 hour and 40 minutes, Scissorhands can feel a bit long i
 
 Fortunately the last act is surprisingly good. When the world is a fairy tale with a pinch of reality, it can be hard to create tension and suspense, as everything can seem a bit off. The emotional connection with the characters can be hard to feel. The story can end without much oomph. But Burton makes magic happen and sees a story through to the end. He, Depp and the rest of the strong cast turn a simple tale into a mostly enchanting film.
 
-\[xrr rating=4/5 label=""\]
-
-<br />{<br />"title\_id" : "http://api.netflix.com/catalog/movie/60000527",<br />"button\_type" : \["PLAY\_BUTTON", "ADD\_BUTTON"\],<br />"show\_logo" : "true",<br />"x" : "350",<br />"y" : "850",<br />"dom\_id" : "myMovieLocation",<br />"application\_id" : "hz6t8ybr268jyct58t8v8uva"<br />}<br />
+⭐⭐⭐⭐
 
 *This post is part of my [Way late reviews](http://joshuahoover.com/2011/11/15/way-late-reviews/ "Way late reviews"). Read more reviews [here](http://joshuahoover.com/category/entertainment/movie-review/).*
 

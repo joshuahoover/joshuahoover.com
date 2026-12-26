@@ -32,9 +32,7 @@ When those who've known Bill the longest are asked about his personal life no on
 
 Bill Cunningham New York offers a glimpse into the world of a man who does what he does because he loves it. It's a documentary that does it's best to dive deeper but realizes that is likely to lead to a very different kind of story, one that misses the passion of Bill Cunningham's life long work.
 
-\[xrr rating=3.5/5 label=" "\]
-
-<br />{<br />"title\_id" : "http://api.netflix.com/catalog/movie/70141814",<br />"button\_type" : \["PLAY\_BUTTON", "ADD\_BUTTON"\],<br />"show\_logo" : "true",<br />"x" : "350",<br />"y" : "850",<br />"dom\_id" : "myMovieLocation",<br />"application\_id" : "hz6t8ybr268jyct58t8v8uva"<br />}<br />
+⭐⭐⭐½
 
 *This post is part of my [Way late reviews](http://joshuahoover.com/2011/11/15/way-late-reviews/ "Way late reviews"). Read more reviews [here](http://joshuahoover.com/category/entertainment/movie-review/).*
 

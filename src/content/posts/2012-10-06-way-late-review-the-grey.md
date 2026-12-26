@@ -28,9 +28,7 @@ Jump scares are plentiful. The sounds of wolf attacks are as brutal as anything 
 
 More than a wilderness survival thriller, The Grey takes the sub-genre and contemplates the biggest moment in all our lives - the end. There are no answers provided, no sermons preached. The men examine what matters most to them and often come up with little. Their fight against the odds is compelling. And, yes, you get to see Liam Neeson punch a wolf in the face.
 
-\[xrr rating=4/5 label=" "\]
-
-<br />{<br />"title\_id" : "http://api.netflix.com/catalog/movie/70216225",<br />"button\_type" : \["ADD\_BUTTON"\],<br />"show\_logo" : "true",<br />"x" : "350",<br />"y" : "850",<br />"dom\_id" : "myMovieLocation",<br />"application\_id" : "hz6t8ybr268jyct58t8v8uva"<br />}<br />
+⭐⭐⭐⭐
 
 *This post is part of my [Way late reviews](http://joshuahoover.com/2011/11/15/way-late-reviews/ "Way late reviews"). Read more reviews [here](http://joshuahoover.com/category/entertainment/movie-review/).*
 

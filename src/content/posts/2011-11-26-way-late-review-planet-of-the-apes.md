@@ -23,9 +23,7 @@ I enjoyed Planet of the Apes overall. I've always liked the idea of the story. T
 
 I love the idea of Planet of the Apes. When Charlton Heston gets to play the role of action hero, it's highly entertaining. Seeing him act so dramatically with these strange looking simians who ride around on horses was mostly fun. Discovering even more ways The Rise of the Planet of the Apes subtly made references to its original predecessor was also a lot of fun. The famous ending, complete with Heston's over the top reaction topped it all off in a way that was at once campy and oh so serious.
 
-\[xrr rating=3.5/5 label=""\]
-
-<br />{<br />"title\_id" : "http://api.netflix.com/catalog/movie/60000539",<br />"button\_type" : \["ADD\_BUTTON"\],<br />"show\_logo" : "true",<br />"x" : "350",<br />"y" : "850",<br />"dom\_id" : "myMovieLocation",<br />"application\_id" : "hz6t8ybr268jyct58t8v8uva"<br />}<br />
+⭐⭐⭐½
 
 *This post is part of my [Way late reviews](http://joshuahoover.com/2011/11/15/way-late-reviews/ "Way late reviews"). Read more reviews [here](http://joshuahoover.com/category/entertainment/movie-review/).*
 

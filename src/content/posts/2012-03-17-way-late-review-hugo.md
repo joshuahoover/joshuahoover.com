@@ -28,9 +28,7 @@ In a moment of chance Hugo discovers that Isabelle is wearing a key with a heart
 
 It's hard to imagine a more beautifully shot film than Hugo. Every scene is masterfully shot with colors dazzling and the motion of the camera purposefully setting every moment. And yet for all its beauty, the story and characters pale in comparison. A two hour film that should be at least twenty minutes shorter without losing an ounce of its cinematic grander, Hugo still entertains even while reminding the audience that it could have been so much better.
 
-\[xrr rating=3/5 label=" "\]
-
-<br />{<br />"title\_id" : "http://api.netflix.com/catalog/movie/70202136",<br />"button\_type" : \["ADD\_BUTTON"\],<br />"show\_logo" : "true",<br />"x" : "350",<br />"y" : "850",<br />"dom\_id" : "myMovieLocation",<br />"application\_id" : "hz6t8ybr268jyct58t8v8uva"<br />}<br />
+⭐⭐⭐
 
 *This post is part of my [Way late reviews](http://joshuahoover.com/2011/11/15/way-late-reviews/ "Way late reviews"). Read more reviews [here](http://joshuahoover.com/category/entertainment/movie-review/).*
 

@@ -30,9 +30,7 @@ If there is anything bringing Moneyball down it is the second act where the Oakl
 
 Watching Billy Beane struggle, even after he experiences a wild amount of success, makes Moneyball a special film. Most would have had the Oakland A's GM triumphantly proclaiming his loyalty for his team and ended it in a great David vs. Goliath story. Instead we get Billy Beane the always appearing calm figure who is never quite sure what to make of this game of baseball. Even in success he is unsure. His final decision to stick with the underdog feels like it's filled with doubt. As if Beane's decision to stick with the A's or go with the incredible offer from the Red Sox is lose-lose. To Billy Beane, there is no sure thing. The obvious first appeal of anything cannot be trusted.
 
-\[xrr rating=4.5/5 label=" "\]
-
-<br />{<br />"title\_id" : "http://api.netflix.com/catalog/movie/70201437",<br />"button\_type" : \["ADD\_BUTTON"\],<br />"show\_logo" : "true",<br />"x" : "350",<br />"y" : "850",<br />"dom\_id" : "myMovieLocation",<br />"application\_id" : "hz6t8ybr268jyct58t8v8uva"<br />}<br />
+⭐⭐⭐⭐½
 
 *This post is part of my [Way late reviews](http://joshuahoover.com/2011/11/15/way-late-reviews/ "Way late reviews"). Read more reviews [here](http://joshuahoover.com/category/entertainment/movie-review/).*
 

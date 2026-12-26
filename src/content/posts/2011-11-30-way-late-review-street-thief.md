@@ -27,9 +27,7 @@ The rest of the movie plays out with some twists which are definite spoilers. Th
 
 Street Thief succeeds more than it fails. Malik Bader as Kaspar Carr carries the film well. The contrast of Carr with interviews of a similar criminal in prison worked. The details revealed before, during and after each robbery were engaging. All this outweighs the shortcomings of the format (fictional documentary) of the film.
 
-\[xrr rating=3/5 label=""\]
-
-<br />{<br />"title\_id" : "http://api.netflix.com/catalog/movie/70077782",<br />"button\_type" : \["PLAY\_BUTTON", "ADD\_BUTTON"\],<br />"show\_logo" : "true",<br />"x" : "350",<br />"y" : "850",<br />"dom\_id" : "myMovieLocation",<br />"application\_id" : "hz6t8ybr268jyct58t8v8uva"<br />}<br />
+⭐⭐⭐
 
 *This post is part of my [Way late reviews](http://joshuahoover.com/2011/11/15/way-late-reviews/ "Way late reviews"). Read more reviews [here](http://joshuahoover.com/category/entertainment/movie-review/).*
 

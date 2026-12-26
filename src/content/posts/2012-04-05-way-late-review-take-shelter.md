@@ -24,9 +24,7 @@ After one too many painful dreams, Curtis realizes he needs to figure out what i
 
 To go further into the plot development is to potentially ruin one of the components that makes the film so compelling. Take Shelter is sure to leave some perplexed, others enthralled, and almost everyone thinking for days about what it all meant in the end. Count me in the camp of those enthralled. The performances, the overall mood, and the contrast between an everyday life and schizophrenia are done in a near perfect manner.
 
-\[xrr rating=5/5 label=" "\]
-
-<br />{<br />"title\_id" : "http://api.netflix.com/catalog/movie/70170060",<br />"button\_type" : \["ADD\_BUTTON"\],<br />"show\_logo" : "true",<br />"x" : "350",<br />"y" : "850",<br />"dom\_id" : "myMovieLocation",<br />"application\_id" : "hz6t8ybr268jyct58t8v8uva"<br />}<br />
+⭐⭐⭐⭐⭐
 
 *This post is part of my [Way late reviews](http://joshuahoover.com/2011/11/15/way-late-reviews/ "Way late reviews"). Read more reviews [here](http://joshuahoover.com/category/entertainment/movie-review/).*
 

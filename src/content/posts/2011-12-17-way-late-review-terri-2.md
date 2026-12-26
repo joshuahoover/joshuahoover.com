@@ -28,9 +28,7 @@ Once Terri wakes up the morning after, he heads to the school and finds Mr. Fitz
 
 The acting across the board is tremendous. The dialogue is authentic, the story strong enough, and the characters are interesting without becoming stereotypes. The first act of the film may test the patience, as it takes its time introducing the characters, but the reward is there for those who wait.
 
-\[xrr rating=4/5 label=" "\]
-
-<br />{<br />"title\_id" : "http://api.netflix.com/catalog/movie/70170061",<br />"button\_type" : \["ADD\_BUTTON"\],<br />"show\_logo" : "true",<br />"x" : "350",<br />"y" : "850",<br />"dom\_id" : "myMovieLocation",<br />"application\_id" : "hz6t8ybr268jyct58t8v8uva"<br />}<br />
+⭐⭐⭐⭐
 
 *This post is part of my [Way late reviews](http://joshuahoover.com/2011/11/15/way-late-reviews/ "Way late reviews"). Read more reviews [here](http://joshuahoover.com/category/entertainment/movie-review/).*
 

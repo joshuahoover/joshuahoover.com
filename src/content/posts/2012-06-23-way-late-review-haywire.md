@@ -25,9 +25,7 @@ What should be an action packed movie is mostly a lot of slowly paced scenes wit
 
 When there is action, it's quite good. The fighting is not cut up with quick edits and annoying close ups that obscure the action. Fights are given the room to breathe, which is a rarity these days where special effects and hyperactive editing make a mess of far too many action sequences. Those scenes are entertaining and leave one wondering why there are five minutes of action followed up by three times as much filler. If only Soderbergh took his sense of fun and style with Ocean's Eleven and mixed it with the energy of the fight scenes. Oh well.
 
-\[xrr rating=2.5/5 label=" "\]
-
-<br />{<br />"title\_id" : "http://api.netflix.com/catalog/movie/70138801",<br />"button\_type" : \["ADD\_BUTTON"\],<br />"show\_logo" : "true",<br />"x" : "350",<br />"y" : "850",<br />"dom\_id" : "myMovieLocation",<br />"application\_id" : "hz6t8ybr268jyct58t8v8uva"<br />}<br />
+⭐⭐½
 
 *This post is part of my [Way late reviews](http://joshuahoover.com/2011/11/15/way-late-reviews/ "Way late reviews"). Read more reviews [here](http://joshuahoover.com/category/entertainment/movie-review/).*
 

@@ -26,9 +26,7 @@ Listening to the horse whisperer dispense advice as he persuades rambunctious ho
 
 A nicely shot documentary, which is a refreshing change of pace from the run and gun lo-fi docs that dominate lately, Buck excels at putting together an entertaining and informative look at an incredibly gifted man who not only works miracles with horses but does a pretty amazing job with people too.
 
-\[xrr rating=4/5 label=" "\]
-
-<br />{<br />"title\_id" : "http://api.netflix.com/catalog/movie/70166239",<br />"button\_type" : \["PLAY\_BUTTON", "ADD\_BUTTON"\],<br />"show\_logo" : "true",<br />"x" : "350",<br />"y" : "850",<br />"dom\_id" : "myMovieLocation",<br />"application\_id" : "hz6t8ybr268jyct58t8v8uva"<br />}<br />
+⭐⭐⭐⭐
 
 *This post is part of my [Way late reviews](http://joshuahoover.com/2011/11/15/way-late-reviews/ "Way late reviews"). Read more reviews [here](http://joshuahoover.com/category/entertainment/movie-review/).*
 

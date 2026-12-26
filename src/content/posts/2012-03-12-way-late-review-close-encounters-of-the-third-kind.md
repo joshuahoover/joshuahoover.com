@@ -29,9 +29,7 @@ Spielberg has commented in the past that he wouldn't likely end Close Encounters
 
 Finally, it should be mentioned that this Blu-ray transfer is gorgeous, especially considering the age of the film. It gives me great hope for the release of Jaws, E.T. and the Indiana Jones series on Blu-ray yet this year. If you watch Close Encounters I highly recommend the Blu-ray release. Definitely worth the high-def treatment.
 
-\[xrr rating=4/5 label=" "\]
-
-<br />{<br />"title\_id" : "http://api.netflix.com/catalog/movie/60010238",<br />"button\_type" : \["ADD\_BUTTON"\],<br />"show\_logo" : "true",<br />"x" : "350",<br />"y" : "850",<br />"dom\_id" : "myMovieLocation",<br />"application\_id" : "hz6t8ybr268jyct58t8v8uva"<br />}<br />
+⭐⭐⭐⭐
 
 *This post is part of my [Way late reviews](http://joshuahoover.com/2011/11/15/way-late-reviews/ "Way late reviews"). Read more reviews [here](http://joshuahoover.com/category/entertainment/movie-review/).*
 

@@ -33,7 +33,7 @@ The happy ending is not quite so happy. One story is left incomplete, simply bec
 
 A beautifully shot film with a near perfect soundtrack, Indie Game: The Movie is a tribute to its subjects. The end result is a well told story that embraces the insanity of the creative process and captures the magic that comes about as a result of that endless tension that nearly breaks the games' creators.
 
-\[xrr rating=4.5/5 label=" "\]
+⭐⭐⭐⭐½
 
 *This post is part of my [Way late reviews](http://joshuahoover.com/2011/11/15/way-late-reviews/ "Way late reviews"). Read more reviews [here](http://joshuahoover.com/category/entertainment/movie-review/).*
 

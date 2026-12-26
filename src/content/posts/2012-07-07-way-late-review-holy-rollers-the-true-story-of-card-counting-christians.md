@@ -28,9 +28,7 @@ Possibly the worst moment, which should make every Christian cringe when they se
 
 Holy Rollers is a generally well paced documentary with a solid soundtrack. Unfortunately there aren't enough interesting subjects and the opportunities to counter the defensive stances from the team are never taken. The story is well told though it doesn't need more than an hour to tell it. For non-Christians, the film will likely only further suspicions of those who hold to the Christian faith. And for Christians, there are likely to be many conversations and looks of befuddlement as they try to work out exactly what the purpose of the doc was.
 
-\[xrr rating=3/5 label=" "\]
-
-<br />{<br />"title\_id" : "http://api.netflix.com/catalog/movie/70237101",<br />"button\_type" : \["PLAY\_BUTTON"\],<br />"show\_logo" : "true",<br />"x" : "350",<br />"y" : "850",<br />"dom\_id" : "myMovieLocation",<br />"application\_id" : "hz6t8ybr268jyct58t8v8uva"<br />}<br />
+⭐⭐⭐
 
 *This post is part of my [Way late reviews](http://joshuahoover.com/2011/11/15/way-late-reviews/ "Way late reviews"). Read more reviews [here](http://joshuahoover.com/category/entertainment/movie-review/).*
 

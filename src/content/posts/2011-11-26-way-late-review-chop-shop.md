@@ -24,9 +24,7 @@ Chop Shop had an odd effect on me as I found myself seeing Ale as a young adult,
 
 The film as a whole has a documentary like feel to it. The camera never strays far from its subjects. The acting never feels like acting. Every moment feels real, which also makes it a challenge to watch at times. The harsh realities for young homeless kids does not make for a feel good movie. After watching Chop Shop, I wondered if it would have been done even better as a documentary. The almost cold and sterile approach to the filmmaking combined with difficult subject matter makes for a challenging watch. Overall it's a well done film and the challenge to watch is most definitely rewarding.
 
-\[xrr rating=4/5 label=""\]
-
-<br />{<br />"title\_id" : "http://api.netflix.com/catalog/movie/70084093",<br />"button\_type" : \["PLAY\_BUTTON", "ADD\_BUTTON"\],<br />"show\_logo" : "true",<br />"x" : "300",<br />"y" : "900",<br />"dom\_id" : "myMovieLocation",<br />"application\_id" : "hz6t8ybr268jyct58t8v8uva"<br />}<br />
+⭐⭐⭐⭐
 
 *This post is part of my [Way late reviews](http://joshuahoover.com/2011/11/15/way-late-reviews/ "Way late reviews"). Read more reviews [here](http://joshuahoover.com/category/entertainment/movie-review/).*
 

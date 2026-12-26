@@ -25,9 +25,7 @@ The suspense of I Am Legend is solid until we get too much of a long look at the
 
 I don't want to go into spoilers, but I will say that one surprising complaint I heard about this film is the overt religious overtones. There is no doubt, they are there and maybe caused me to think a bit deeper about some of the themes. At its core, I Am Legend is an action thriller film but overcomes some poor special effects and potentially baffling plot lines with a solid lead by Will Smith, a quieter than normal first act, and a story that asks viewers to think a bit more than the usual summer blockbuster flick.
 
-\[xrr rating=3.5/5 label=" "\]
-
-<br />{<br />"title\_id" : "http://api.netflix.com/catalog/movie/70060015",<br />"button\_type" : \["ADD\_BUTTON"\],<br />"show\_logo" : "true",<br />"x" : "350",<br />"y" : "850",<br />"dom\_id" : "myMovieLocation",<br />"application\_id" : "hz6t8ybr268jyct58t8v8uva"<br />}<br />
+⭐⭐⭐½
 
 *This post is part of my [Way late reviews](http://joshuahoover.com/2011/11/15/way-late-reviews/ "Way late reviews"). Read more reviews [here](http://joshuahoover.com/category/entertainment/movie-review/).*
 

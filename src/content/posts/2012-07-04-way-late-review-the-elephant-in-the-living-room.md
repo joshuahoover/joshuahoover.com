@@ -26,9 +26,7 @@ Once the problem of exotic pets is hammered home from numerous directions, Webbe
 
 What could have been not much more than an issue documentary turns into a rather sophisticated look at two men involved in the thick of the topic. The human story is what ends up driving the film home and puts it over the top of an already solid educational look at the problem of exotic animals as pets problem in the US.
 
-\[xrr rating=5/5 label=" "\]
-
-<br />{<br />"title\_id" : "http://api.netflix.com/catalog/movie/70180345",<br />"button\_type" : \["PLAY\_BUTTON", "ADD\_BUTTON"\],<br />"show\_logo" : "true",<br />"x" : "350",<br />"y" : "850",<br />"dom\_id" : "myMovieLocation",<br />"application\_id" : "hz6t8ybr268jyct58t8v8uva"<br />}<br />
+⭐⭐⭐⭐⭐
 
 *This post is part of my [Way late reviews](http://joshuahoover.com/2011/11/15/way-late-reviews/ "Way late reviews"). Read more reviews [here](http://joshuahoover.com/category/entertainment/movie-review/).*
 

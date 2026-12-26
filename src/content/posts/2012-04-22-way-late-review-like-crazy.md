@@ -26,9 +26,7 @@ The story continues of first loves never able to forget one another and reconnec
 
 Like Crazy is appropriately titled. The obstacles our young love birds must overcome are absurdly small when put in any perspective. Jacob and Anna are driven by their feelings in some bizarre ways, but never driven enough to see things through to one conclusion or another. They chase feelings from one fleeting moment to another only to find that it leaves them feeling empty. An artful tale that falls short but serves a good study for all who feel in love but have little more than emotions to lean on.
 
-\[xrr rating=3/5 label=" "\]
-
-<br />{<br />"title\_id" : "http://api.netflix.com/catalog/movie/70167118",<br />"button\_type" : \["ADD\_BUTTON"\],<br />"show\_logo" : "true",<br />"x" : "350",<br />"y" : "850",<br />"dom\_id" : "myMovieLocation",<br />"application\_id" : "hz6t8ybr268jyct58t8v8uva"<br />}<br />
+⭐⭐⭐
 
 *This post is part of my [Way late reviews](http://joshuahoover.com/2011/11/15/way-late-reviews/ "Way late reviews"). Read more reviews [here](http://joshuahoover.com/category/entertainment/movie-review/).*
 

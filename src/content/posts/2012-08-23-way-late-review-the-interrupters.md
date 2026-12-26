@@ -28,9 +28,7 @@ Sad stories permeate with only glimpses of hope. Those who do their jobs as part
 
 While reality TV has trained most of us to build a cynical force field to what we see on the television, documentaries like The Interrupters pierce our hearts, not with emotional trickery but by displaying slices of life otherwise unnoticed by most.
 
-\[xrr rating=5/5 label=" "\]
-
-<br />{<br />"title\_id" : "http://api.netflix.com/catalog/movie/70167110",<br />"button\_type" : \["ADD\_BUTTON"\],<br />"show\_logo" : "true",<br />"x" : "350",<br />"y" : "850",<br />"dom\_id" : "myMovieLocation",<br />"application\_id" : "hz6t8ybr268jyct58t8v8uva"<br />}<br />
+⭐⭐⭐⭐⭐
 
 *This post is part of my [Way late reviews](http://joshuahoover.com/2011/11/15/way-late-reviews/ "Way late reviews"). Read more reviews [here](http://joshuahoover.com/category/entertainment/movie-review/).*
 

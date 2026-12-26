@@ -33,9 +33,7 @@ Once the games begin the excitement is less than one might expect considering th
 
 There is an unevenness to The Hunger Games, which is at least partially due to there being two more books to cover. The story is good and the execution is solid if not spectacular. Our reluctant heroine holds interest throughout, even in those moments when the parts don't make a cohesive whole. There is enough here to serve as a good launching point for the next films. Of course, if we're to read the tea leaves set forth by its predecessors (Harry Potter, Twilight), we'll likely see more than two films follow this one. For better or worse.
 
-\[xrr rating=3.5/5 label=" "\]
-
-<br />{<br />"title\_id" : "http://api.netflix.com/catalog/movie/70206672",<br />"button\_type" : \["ADD\_BUTTON"\],<br />"show\_logo" : "true",<br />"x" : "350",<br />"y" : "850",<br />"dom\_id" : "myMovieLocation",<br />"application\_id" : "hz6t8ybr268jyct58t8v8uva"<br />}<br />
+⭐⭐⭐½
 
 *This post is part of my [Way late reviews](http://joshuahoover.com/2011/11/15/way-late-reviews/ "Way late reviews"). Read more reviews [here](http://joshuahoover.com/category/entertainment/movie-review/).*
 

@@ -26,9 +26,7 @@ The first two thirds of Rocky are filled with a certain sadness. There are laugh
 
 The transformation of Rocky from the smoking, drinking, seldom motivated individual to the lean and mean boxer is always inspiring. The soundtrack and montage of Rocky training endlessly can take credit for that. With that said, it's easy to overlook the fact that Rocky is not ready to the win fight. He spends the night before looking at the ring, wondering what he's got himself into. As he enters the fight he has less the look of a man ready to upset the champ and more the look of one who is about to take the beating of a lifetime. Even in its most emotional moments, the movie tempers those emotions with reality. The ending, as emotionally charged as it is, maintains that reality. And that may be why Rocky is one of the all time great sports movies. We love our sports heros and we love them even more when they have flaws (just like us) and overcome them, even when it means not obtaining the ultimate fairy tale ending.
 
-\[xrr rating=5/5 label=" "\]
-
-<br />{<br />"title\_id" : "http://api.netflix.com/catalog/movie/915927",<br />"button\_type" : \["PLAY\_BUTTON", "ADD\_BUTTON"\],<br />"show\_logo" : "true",<br />"x" : "350",<br />"y" : "850",<br />"dom\_id" : "myMovieLocation",<br />"application\_id" : "hz6t8ybr268jyct58t8v8uva"<br />}<br />
+⭐⭐⭐⭐⭐
 
 *This post is part of my [Way late reviews](http://joshuahoover.com/2011/11/15/way-late-reviews/ "Way late reviews"). Read more reviews [here](http://joshuahoover.com/category/entertainment/movie-review/).*
 

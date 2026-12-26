@@ -24,9 +24,7 @@ Justin Duerr is the ring leader. He is front in center as the curious amateur de
 
 By the time the mystery is solved, or at least as solved as it's likely to ever be solved, there is a letdown. The big payoff isn't there and the journey of exploring the major suspects turns up only a few interesting moments. What starts off as a fast paced thrill ride ends more like a tame carousel. Still, the dedication to chasing the story to its end is admirable. And the first third of the movie is as engaging as any mystery, fiction or non-fiction. Sometimes the premise of a documentary is far more intriguing than its end reveals. There is only so much a director can do to remedy that and Jon Foy does his best to put it all together in an entertaining and informative package.
 
-\[xrr rating=3.5/5 label=" "\]
-
-<br />{<br />"title\_id" : "http://api.netflix.com/catalog/movie/70170048",<br />"button\_type" : \["ADD\_BUTTON"\],<br />"show\_logo" : "true",<br />"x" : "350",<br />"y" : "850",<br />"dom\_id" : "myMovieLocation",<br />"application\_id" : "hz6t8ybr268jyct58t8v8uva"<br />}<br />
+⭐⭐⭐½
 
 *This post is part of my [Way late reviews](http://joshuahoover.com/2011/11/15/way-late-reviews/ "Way late reviews"). Read more reviews [here](http://joshuahoover.com/category/entertainment/movie-review/).*
 

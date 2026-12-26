@@ -25,9 +25,7 @@ While watching If a Tree Falls I couldn't help but run through various "what if"
 
 At last, we're left with a promising premise for a documentary with no shortage of exciting characters and stories to tell, only to be given one of the least interesting subjects one would think to find in such a fascinating group as the Earth Liberation Front.
 
-\[xrr rating=2.5/5 label=""\]
-
-<br />{<br />"title\_id" : "http://api.netflix.com/catalog/movie/70167108",<br />"button\_type" : \["PLAY\_BUTTON", "ADD\_BUTTON"\],<br />"show\_logo" : "true",<br />"x" : "350",<br />"y" : "850",<br />"dom\_id" : "myMovieLocation",<br />"application\_id" : "hz6t8ybr268jyct58t8v8uva"<br />}<br />
+⭐⭐½
 
 *This post is part of my [Way late reviews](http://joshuahoover.com/2011/11/15/way-late-reviews/ "Way late reviews"). See more reviews [here](http://joshuahoover.com/category/entertainment/movie-review/).*
 

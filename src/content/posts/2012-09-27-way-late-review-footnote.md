@@ -27,9 +27,7 @@ The one sided bitterness changes quickly once Eliezer gets a call telling him he
 
 Great performances and an intriguing story of a father-son relationship carry Footnote through a first half which provides many laughs and a second half which expresses the deep hurt a long and painful father and son journey inevitably delivers. An original film told in an originally, if not jarring manner. Refreshing.
 
-\[xrr rating=4/5 label=" "\]
-
-<br />{<br />"title\_id" : "http://api.netflix.com/catalog/movie/70189300",<br />"button\_type" : \["ADD\_BUTTON"\],<br />"show\_logo" : "true",<br />"x" : "350",<br />"y" : "850",<br />"dom\_id" : "myMovieLocation",<br />"application\_id" : "hz6t8ybr268jyct58t8v8uva"<br />}<br />
+⭐⭐⭐⭐
 
 *This post is part of my [Way late reviews](http://joshuahoover.com/2011/11/15/way-late-reviews/ "Way late reviews"). Read more reviews [here](http://joshuahoover.com/category/entertainment/movie-review/).*
 

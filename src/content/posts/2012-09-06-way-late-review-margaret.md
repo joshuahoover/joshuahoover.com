@@ -28,9 +28,7 @@ In between all the chaos is Lisa's attempt at ensuring justice is served to the 
 
 A two and a half hour sprawling drama centered on a generally unlikeable character does not sound appealing. Oddly enough it's also not a chore, thanks mostly to director and writer Kenneth Lonergan's penchant for writing scenes that more than hold interest. Margaret is at least two very good films hiding inside one good one. A strange formula but fitting for a film with such a struggle in getting a final release.
 
-\[xrr rating=3.5/5 label=" "\]
-
-<br />{<br />"title\_id" : "http://api.netflix.com/catalog/movie/70117593",<br />"button\_type" : \["ADD\_BUTTON"\],<br />"show\_logo" : "true",<br />"x" : "350",<br />"y" : "850",<br />"dom\_id" : "myMovieLocation",<br />"application\_id" : "hz6t8ybr268jyct58t8v8uva"<br />}<br />
+⭐⭐⭐½
 
 *This post is part of my [Way late reviews](http://joshuahoover.com/2011/11/15/way-late-reviews/ "Way late reviews"). Read more reviews [here](http://joshuahoover.com/category/entertainment/movie-review/).*
 

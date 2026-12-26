@@ -31,9 +31,7 @@ When the credits rolled there was a decent amount of real footage and photos fro
 
 Big Miracle had promise being based on a true and somewhat bizarre story. Filled with conflicts between all the various people involved, the film could have been a decent little comedy. Unfortunately, we are put through an experience much like that of the whales. We're stuck in a frigid film and the highlight is getting just enough decent moments every so often to keep us going. Those moments make for an almost tolerable experience. Almost.
 
-\[xrr rating=2/5 label=" "\]
-
-<br />{<br />"title\_id" : "http://api.netflix.com/catalog/movie/70212504",<br />"button\_type" : \["ADD\_BUTTON"\],<br />"show\_logo" : "true",<br />"x" : "350",<br />"y" : "850",<br />"dom\_id" : "myMovieLocation",<br />"application\_id" : "hz6t8ybr268jyct58t8v8uva"<br />}<br />
+⭐⭐
 
 *This post is part of my [Way late reviews](http://joshuahoover.com/2011/11/15/way-late-reviews/ "Way late reviews"). Read more reviews [here](http://joshuahoover.com/category/entertainment/movie-review/).*
 

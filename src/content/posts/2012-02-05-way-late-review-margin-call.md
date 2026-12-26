@@ -26,9 +26,7 @@ The film is dialogue heavy, not quite at [Glengarry Glenn Ross](http://www.imdb.
 
 The tone never changes throughout, for better or worse. It's a slow burn of a film. Certain characters seem to grow the 24 hour time span while others start a new path in their life that is likely to be filled with regret. The ending is as sad and poignant as one can imagine without resorting to cheap plot twists. Margin Call serves as an admirable tale for our times.
 
-\[xrr rating=4.5/5 label=" "\]
-
-<br />{<br />"title\_id" : "http://api.netflix.com/catalog/movie/70167125",<br />"button\_type" : \["ADD\_BUTTON"\],<br />"show\_logo" : "true",<br />"x" : "350",<br />"y" : "850",<br />"dom\_id" : "myMovieLocation",<br />"application\_id" : "hz6t8ybr268jyct58t8v8uva"<br />}<br />
+⭐⭐⭐⭐½
 
 *This post is part of my [Way late reviews](http://joshuahoover.com/2011/11/15/way-late-reviews/ "Way late reviews"). Read more reviews [here](http://joshuahoover.com/category/entertainment/movie-review/).*
 

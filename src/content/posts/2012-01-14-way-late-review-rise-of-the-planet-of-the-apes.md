@@ -35,9 +35,7 @@ Eventually the big pay off happens. Some of the best action sequences I've seen 
 
 Rise of the Planet of the Apes may not get a lot of love on people's top films of 2011 but it should. It's one of those rare sci-fi action films that is so well paced and executed that you forget the challenge it overcame, following a long line of predecessors, many of which weren't all that good and some that were simply awful.
 
-\[xrr rating=4.5/5 label=" "\]
-
-<br />{<br />"title\_id" : "http://api.netflix.com/catalog/movie/70155535",<br />"button\_type" : \["ADD\_BUTTON"\],<br />"show\_logo" : "true",<br />"x" : "350",<br />"y" : "850",<br />"dom\_id" : "myMovieLocation",<br />"application\_id" : "hz6t8ybr268jyct58t8v8uva"<br />}<br />
+⭐⭐⭐⭐½
 
 *This post is part of my [Way late reviews](http://joshuahoover.com/2011/11/15/way-late-reviews/ "Way late reviews"). Read more reviews [here](http://joshuahoover.com/category/entertainment/movie-review/).*
 

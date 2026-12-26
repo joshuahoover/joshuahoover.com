@@ -28,9 +28,7 @@ While I understand the need to use typical sports movie tropes, it's hard to ign
 
 Soul Surfer is enjoyable when you go along for the ride. As long as expectations are more along the lines of [Rocky IV](http://www.imdb.com/title/tt0075148/ "IMDB page") rather than [Rocky](http://www.imdb.com/title/tt0089927/ "IMDB page"), the movie is harmless and fun. There are far worst movies for my six year old daughter to be enthralled by.
 
-\[xrr rating=3/5 label=" "\]
-
-<br />{<br />"title\_id" : "http://api.netflix.com/catalog/movie/70138639",<br />"button\_type" : \["ADD\_BUTTON"\],<br />"show\_logo" : "true",<br />"x" : "350",<br />"y" : "850",<br />"dom\_id" : "myMovieLocation",<br />"application\_id" : "hz6t8ybr268jyct58t8v8uva"<br />}<br />
+⭐⭐⭐
 
 *This post is part of my [Way late reviews](http://joshuahoover.com/2011/11/15/way-late-reviews/ "Way late reviews"). Read more reviews [here](http://joshuahoover.com/category/entertainment/movie-review/).*
 

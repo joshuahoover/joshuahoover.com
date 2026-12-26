@@ -30,9 +30,7 @@ A more unwieldy chain of events takes place that leads Terry into the ring. He's
 
 Chiwetel Ejiofor commands every moment on the screen. Mamet's dialog is as crisp as always. In fact, the dialog often feels as though it's human beings speaking and not uber smart beings that only appear to be human. This is a problem I've found some of Mamet's other screenplays have suffered from. The story could stand one or two less hard to believe connected events that turn into one well orchestrated con. But when the pacing is so fast and the acting so strong the faults become slight.
 
-\[xrr rating=4/5 label=" "\]
-
-<br />{<br />"title\_id" : "http://api.netflix.com/catalog/movie/70097571",<br />"button\_type" : \["ADD\_BUTTON"\],<br />"show\_logo" : "true",<br />"x" : "350",<br />"y" : "850",<br />"dom\_id" : "myMovieLocation",<br />"application\_id" : "hz6t8ybr268jyct58t8v8uva"<br />}<br />
+⭐⭐⭐⭐
 
 *This post is part of my [Way late reviews](http://joshuahoover.com/2011/11/15/way-late-reviews/ "Way late reviews"). Read more reviews [here](http://joshuahoover.com/category/entertainment/movie-review/).*
 

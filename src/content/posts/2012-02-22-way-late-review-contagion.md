@@ -23,9 +23,7 @@ Beth Emhoff (Gwyneth Paltrow), one of the first victims of the disease, arrives 
 
 Never completely satisfying as a drama or thriller, Contagion finds its sweet spot somewhere in between genres. And though it never connects on a deep emotional level, the end result is a well done film that tells a believable story about a scenario none of us wishes to experience.
 
-\[xrr rating=4/5 label=" "\]
-
-<br />{<br />"title\_id" : "http://api.netflix.com/catalog/movie/70185071",<br />"button\_type" : \["ADD\_BUTTON"\],<br />"show\_logo" : "true",<br />"x" : "350",<br />"y" : "850",<br />"dom\_id" : "myMovieLocation",<br />"application\_id" : "hz6t8ybr268jyct58t8v8uva"<br />}<br />
+⭐⭐⭐⭐
 
 *This post is part of my [Way late reviews](http://joshuahoover.com/2011/11/15/way-late-reviews/ "Way late reviews"). Read more reviews [here](http://joshuahoover.com/category/entertainment/movie-review/).*
 

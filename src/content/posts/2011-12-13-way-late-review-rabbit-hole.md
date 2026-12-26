@@ -22,9 +22,7 @@ Rabbit Hole is all about watching a couple deal with the loss of their young chi
 
 When dealing with such an emotional subject it's hard to fault any character for their behavior. Yet Rabbit Hole made it hard throughout the film to empathize with Becca. I felt as though I was supposed to empathize with the couple as a whole, but as time passed it got harder to pull for Becca. Her behavior was erratic and only seemed to get worse as time went on, which seemed to be a key driver for Howie's poor choices in the second half of the film. By the end, I was finding it hard to like either character because both seemed to dive deeper into self absorption with little hope for redemption. And maybe that's OK. It's all about a couple reeling from the hole the death of their son has left in their lives. That makes for an emotionally grueling movie with excellent acting yet little to truly enjoy in the end.
 
-\[xrr rating=3/5 label=""\]
-
-<br />{<br />"title\_id" : "http://api.netflix.com/catalog/movie/70124092",<br />"button\_type" : \["PLAY\_BUTTON", "ADD\_BUTTON"\],<br />"show\_logo" : "true",<br />"x" : "350",<br />"y" : "850",<br />"dom\_id" : "myMovieLocation",<br />"application\_id" : "hz6t8ybr268jyct58t8v8uva"<br />}<br />
+⭐⭐⭐
 
 *This post is part of my [Way late reviews](http://joshuahoover.com/2011/11/15/way-late-reviews/ "Way late reviews"). Read more reviews [here](http://joshuahoover.com/category/entertainment/movie-review/).*
 

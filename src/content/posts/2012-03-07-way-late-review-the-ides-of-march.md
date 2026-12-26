@@ -24,9 +24,7 @@ Ryan Gosling plays Stephen Meyers, a relatively young but experienced press spok
 
 Not a bad movie by any means, Ides of March is stacked with talented actors who, for the most part, give fine performances. The problem is that the movie takes a while to get going and then once it hits its stride the twists and turns that make up this political thriller aren't quite as thrilling as Clooney the director seems to think they are. What is left is an above average film stacked with talent.
 
-\[xrr rating=3/5 label=" "\]
-
-<br />{<br />"title\_id" : "http://api.netflix.com/catalog/movie/70202140",<br />"button\_type" : \["ADD\_BUTTON"\],<br />"show\_logo" : "true",<br />"x" : "350",<br />"y" : "850",<br />"dom\_id" : "myMovieLocation",<br />"application\_id" : "hz6t8ybr268jyct58t8v8uva"<br />}<br />
+⭐⭐⭐
 
 *This post is part of my [Way late reviews](http://joshuahoover.com/2011/11/15/way-late-reviews/ "Way late reviews"). Read more reviews [here](http://joshuahoover.com/category/entertainment/movie-review/).*
 

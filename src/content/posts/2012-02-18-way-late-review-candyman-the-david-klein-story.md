@@ -24,9 +24,7 @@ Highly charismatic on camera, Klein makes for an interesting subject regardless 
 
 Even though we feel bad for Klein's predicament with Jelly Belly there is a sense of joy that remains throughout. The man remains hopeful that not everyone is out to pull a fast one on him. Besides, he's still making all sorts of candy and selling it to this day. It may not be millions of dollars worth but that doesn't seem to bother the candyman. He keeps on doing what he does best.
 
-\[xrr rating=3.5/5 label=" "\]
-
-<br />{<br />"title\_id" : "http://api.netflix.com/catalog/movie/70130154",<br />"button\_type" : \["PLAY\_BUTTON"\],<br />"show\_logo" : "true",<br />"x" : "350",<br />"y" : "850",<br />"dom\_id" : "myMovieLocation",<br />"application\_id" : "hz6t8ybr268jyct58t8v8uva"<br />}<br />
+⭐⭐⭐½
 
 *This post is part of my [Way late reviews](http://joshuahoover.com/2011/11/15/way-late-reviews/ "Way late reviews"). Read more reviews [here](http://joshuahoover.com/category/entertainment/movie-review/).*
 
