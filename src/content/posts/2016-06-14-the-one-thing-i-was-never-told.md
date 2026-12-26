@@ -4,10 +4,8 @@ description: "During the last 2+ years, since being hit by a driver of an SUV wh
 pubDate: 2016-06-14T17:13:17.000Z
 updatedDate: 2021-05-14T21:07:20.000Z
 categories:
-  - "Uncategorized"
-tags:
-  - "agile"
-  - "lean"
+  - "Bicycling: Recovering from being hit by a vehicle"
+tags: []
 draft: false
 permalink: "the-one-thing-i-was-never-told"
 wpId: 4195
@@ -22,4 +20,4 @@ I don't write this to lay blame on anyone. I'm writing this for those who may co
 
 * * *
 
-*I’m capturing my journey towards recovery after being hit by an SUV while riding my bicycle on February 8th, 2014. I’ve learned quite a bit along the way and want to share those lessons. I’m not a doctor, lawyer, or any other sort of expert in this area. Any insights I provide along the way should be taken as my insights to my particular situation. In other words, seek professional counsel if you find yourself in similar circumstances. See more [here](/series/bicycling-recovering-from-being-hit-by-a-vehicle).*
+*I’m capturing my journey towards recovery after being hit by an SUV while riding my bicycle on February 8th, 2014. I’ve learned quite a bit along the way and want to share those lessons. I’m not a doctor, lawyer, or any other sort of expert in this area. Any insights I provide along the way should be taken as my insights to my particular situation. In other words, seek professional counsel if you find yourself in similar circumstances. See more [here](/categories/bicycling-recovering-from-being-hit-by-a-vehicle/).*

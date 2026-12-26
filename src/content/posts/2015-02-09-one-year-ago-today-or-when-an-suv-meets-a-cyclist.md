@@ -4,7 +4,7 @@ description: "I was riding my bike 5 minutes from my house one year ago today wh
 pubDate: 2015-02-09T06:05:57.000Z
 updatedDate: 2015-02-09T06:13:37.000Z
 categories:
-  - "Uncategorized"
+  - "Bicycling: Recovering from being hit by a vehicle"
 tags: []
 draft: false
 permalink: "one-year-ago-today-or-when-an-suv-meets-a-cyclist"

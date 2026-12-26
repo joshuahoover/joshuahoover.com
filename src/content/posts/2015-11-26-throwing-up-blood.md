@@ -4,10 +4,8 @@ description: "I'm starting to capture my journey towards recovery after being hi
 pubDate: 2015-11-26T04:32:41.000Z
 updatedDate: 2021-05-14T21:07:24.000Z
 categories:
-  - "Uncategorized"
-tags:
-  - "agile"
-  - "lean"
+  - "Bicycling: Recovering from being hit by a vehicle"
+tags: []
 draft: false
 permalink: "throwing-up-blood"
 wpId: 4072

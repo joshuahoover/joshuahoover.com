@@ -4,10 +4,8 @@ description: "[](/images/wp/2015/02/wpid-wp-1423461031105.jpeg) I vaguely recall
 pubDate: 2015-12-07T05:45:30.000Z
 updatedDate: 2021-05-14T21:07:24.000Z
 categories:
-  - "Uncategorized"
-tags:
-  - "agile"
-  - "lean"
+  - "Bicycling: Recovering from being hit by a vehicle"
+tags: []
 draft: false
 permalink: "sometimes-i-sit-and-think-and-sometimes-i-just-sit"
 wpId: 4095
@@ -32,4 +30,4 @@ The first week was a haze. I had no expectation of when I would feel better. I o
 
 * * *
 
-*I’m capturing my journey towards recovery after being hit by an SUV while riding my bicycle on February 8th, 2014. I’ve learned quite a bit along the way and want to share those lessons. I’m not a doctor, lawyer, or any other sort of expert in this area. Any insights I provide along the way should be taken as my insights to my particular situation. In other words, seek professional counsel if you find yourself in similar circumstances. See more [here](/series/bicycling-recovering-from-being-hit-by-a-vehicle).*
+*I’m capturing my journey towards recovery after being hit by an SUV while riding my bicycle on February 8th, 2014. I’ve learned quite a bit along the way and want to share those lessons. I’m not a doctor, lawyer, or any other sort of expert in this area. Any insights I provide along the way should be taken as my insights to my particular situation. In other words, seek professional counsel if you find yourself in similar circumstances. See more [here](/categories/bicycling-recovering-from-being-hit-by-a-vehicle/).*

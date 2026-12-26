@@ -4,10 +4,8 @@ description: "I like to think that I’m in control of much more than I am. Gett
 pubDate: 2015-12-24T04:33:18.000Z
 updatedDate: 2021-05-14T21:07:22.000Z
 categories:
-  - "Uncategorized"
-tags:
-  - "agile"
-  - "lean"
+  - "Bicycling: Recovering from being hit by a vehicle"
+tags: []
 draft: false
 permalink: "with-more-than-a-little-help-from-my-friends"
 wpId: 4137
@@ -28,4 +26,4 @@ I had a lot of help along the way. I am truly thankful.
 
 * * *
 
-*I’m capturing my journey towards recovery after being hit by an SUV while riding my bicycle on February 8th, 2014. I’ve learned quite a bit along the way and want to share those lessons. I’m not a doctor, lawyer, or any other sort of expert in this area. Any insights I provide along the way should be taken as my insights to my particular situation. In other words, seek professional counsel if you find yourself in similar circumstances. See more [here](/series/bicycling-recovering-from-being-hit-by-a-vehicle).*
+*I’m capturing my journey towards recovery after being hit by an SUV while riding my bicycle on February 8th, 2014. I’ve learned quite a bit along the way and want to share those lessons. I’m not a doctor, lawyer, or any other sort of expert in this area. Any insights I provide along the way should be taken as my insights to my particular situation. In other words, seek professional counsel if you find yourself in similar circumstances. See more [here](/categories/bicycling-recovering-from-being-hit-by-a-vehicle/).*
