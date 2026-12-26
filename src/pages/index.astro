@@ -2,6 +2,7 @@
 import { SITE_AUTHOR, SITE_DESCRIPTION, SITE_TITLE } from '../consts';
 
 const LINKEDIN_URL = 'https://www.linkedin.com/in/joshuahoover';
+const STRAVA_URL = 'https://strava.app.link/JbnJWUCYb9b';
 const canonical = new URL('/', Astro.site).toString();
 ---
 
@@ -128,7 +129,7 @@ const canonical = new URL('/', Astro.site).toString();
 				position: relative;
 				z-index: 3;
 				width: 100%;
-				max-width: 680px;
+				max-width: 780px;
 				padding: 2rem 1.5rem clamp(2.25rem, 6vh, 4rem);
 				text-align: center;
 				display: flex;
@@ -164,7 +165,7 @@ const canonical = new URL('/', Astro.site).toString();
 				align-items: center;
 				justify-content: center;
 				gap: 0.7rem;
-				min-width: 210px;
+				min-width: 190px;
 				padding: 0.9rem 1.45rem;
 				border-radius: 10px;
 				background: rgba(14, 30, 30, 0.78);
@@ -275,6 +276,22 @@ const canonical = new URL('/', Astro.site).toString();
 								></path>
 							</svg>
 							<span>LinkedIn</span>
+						</a>
+					</li>
+					<li>
+						<a
+							id="link-strava"
+							class="hero-link"
+							href={STRAVA_URL}
+							target="_blank"
+							rel="noopener noreferrer"
+						>
+							<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+								<path
+									d="M15.387 17.944l-2.089-4.116h-3.065L15.387 24l5.15-10.172h-3.066m-7.008-5.599l2.836 5.598h4.172L10.463 0l-7 13.828h4.169"
+								></path>
+							</svg>
+							<span>Strava</span>
 						</a>
 					</li>
 				</ul>
