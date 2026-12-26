@@ -1,0 +1,19 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+
+<BaseLayout title="Page not found" description="The page you requested could not be found.">
+	<header class="page-header">
+		<p class="section-label" style="margin-bottom: 0.35rem;">404</p>
+		<h1 class="page-title">Page not found</h1>
+		<p class="page-subtitle">
+			That link may have moved during the WordPress migration or no longer exists.
+		</p>
+	</header>
+
+	<div class="taxonomy-row">
+		<a class="taxonomy-card-link" href="/">Go home</a>
+		<a class="taxonomy-card-link" href="/archive/">Browse archive</a>
+		<a class="taxonomy-card-link" href="/search/">Search posts</a>
+	</div>
+</BaseLayout>

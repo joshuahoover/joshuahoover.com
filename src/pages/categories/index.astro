@@ -1,0 +1,56 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { getPublishedPosts, getTaxonomyCounts } from '../../lib/posts';
+
+const posts = await getPublishedPosts();
+const categories = getTaxonomyCounts(posts, 'categories');
+const tags = getTaxonomyCounts(posts, 'tags');
+---
+
+<BaseLayout title="Topics" description="Browse posts by category and tag on joshuahoover.com.">
+	<header class="page-header">
+		<p class="section-label" style="margin-bottom: 0.35rem;">Index</p>
+		<h1 class="page-title">Topics</h1>
+		<p class="page-subtitle">Browse writing by category or jump to tags.</p>
+	</header>
+
+	<section aria-labelledby="categories-heading" style="margin-bottom: 3rem;">
+		<h2 id="categories-heading" class="section-label">Categories</h2>
+		{
+			categories.length === 0 ? (
+				<p style="color: var(--muted);">No categories yet.</p>
+			) : (
+				<ul class="taxonomy-grid">
+					{categories.map((cat) => (
+						<li>
+							<a class="taxonomy-card-link" href={`/categories/${cat.slug}/`}>
+								<span>{cat.name}</span>
+								<span class="taxonomy-count">{cat.count}</span>
+							</a>
+						</li>
+					))}
+				</ul>
+			)
+		}
+	</section>
+
+	<section aria-labelledby="tags-heading">
+		<h2 id="tags-heading" class="section-label">Tags</h2>
+		{
+			tags.length === 0 ? (
+				<p style="color: var(--muted);">No tags yet.</p>
+			) : (
+				<ul class="taxonomy-grid">
+					{tags.map((tag) => (
+						<li>
+							<a class="taxonomy-card-link" href={`/tags/${tag.slug}/`}>
+								<span>#{tag.name}</span>
+								<span class="taxonomy-count">{tag.count}</span>
+							</a>
+						</li>
+					))}
+				</ul>
+			)
+		}
+	</section>
+</BaseLayout>

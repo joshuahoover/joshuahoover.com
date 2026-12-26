@@ -1,0 +1,30 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { getPublishedPosts, getTaxonomyCounts } from '../../lib/posts';
+
+const posts = await getPublishedPosts();
+const tags = getTaxonomyCounts(posts, 'tags');
+---
+
+<BaseLayout title="Tags" description="Browse all tags on joshuahoover.com.">
+	<header class="page-header">
+		<p class="section-label" style="margin-bottom: 0.35rem;">Index</p>
+		<h1 class="page-title">Tags</h1>
+		<p class="page-subtitle">
+			{tags.length} {tags.length === 1 ? 'tag' : 'tags'} across {posts.length} posts.
+		</p>
+	</header>
+
+	<ul class="taxonomy-grid">
+		{
+			tags.map((tag) => (
+				<li>
+					<a class="taxonomy-card-link" href={`/tags/${tag.slug}/`}>
+						<span>#{tag.name}</span>
+						<span class="taxonomy-count">{tag.count}</span>
+					</a>
+				</li>
+			))
+		}
+	</ul>
+</BaseLayout>

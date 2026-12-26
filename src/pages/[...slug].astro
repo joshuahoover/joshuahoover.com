@@ -1,0 +1,117 @@
+---
+import { render } from 'astro:content';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import {
+	formatDate,
+	getExcerpt,
+	getPostSlug,
+	getPostUrl,
+	getPublishedPosts,
+	getReadingTime,
+	slugify,
+	type Post,
+} from '../lib/posts';
+
+export async function getStaticPaths() {
+	const posts = await getPublishedPosts();
+	return posts.map((post, index) => ({
+		params: { slug: getPostSlug(post) },
+		props: {
+			post,
+			prevPost: posts[index + 1] ?? null,
+			nextPost: posts[index - 1] ?? null,
+		},
+	}));
+}
+
+interface Props {
+	post: Post;
+	prevPost: Post | null;
+	nextPost: Post | null;
+}
+
+const { post, prevPost, nextPost } = Astro.props;
+const { Content } = await render(post);
+const readingTime = getReadingTime(post.body);
+const description = getExcerpt(post, 160);
+---
+
+<BaseLayout
+	title={post.data.title}
+	description={description}
+	type="article"
+	pubDate={post.data.pubDate}
+>
+	<article data-pagefind-body>
+		<header class="page-header">
+			<div class="post-meta" data-pagefind-ignore>
+				<time datetime={post.data.pubDate.toISOString()}>{formatDate(post.data.pubDate)}</time>
+				<span aria-hidden="true">&middot;</span>
+				<span>{readingTime} min read</span>
+				{
+					post.data.updatedDate &&
+						post.data.updatedDate.valueOf() !== post.data.pubDate.valueOf() && (
+							<>
+								<span aria-hidden="true">&middot;</span>
+								<span>Updated {formatDate(post.data.updatedDate)}</span>
+							</>
+						)
+				}
+			</div>
+
+			<h1 class="page-title">{post.data.title}</h1>
+
+			{
+				post.data.categories.length > 0 && (
+					<div class="taxonomy-row" style="margin-top: 1rem;" data-pagefind-ignore>
+						{post.data.categories.map((cat) => (
+							<a class="pill-link" href={`/categories/${slugify(cat)}/`}>
+								{cat}
+							</a>
+						))}
+					</div>
+				)
+			}
+		</header>
+
+		<div class="prose">
+			<Content />
+		</div>
+
+		{
+			post.data.tags.length > 0 && (
+				<footer class="post-footer" data-pagefind-ignore>
+					<p class="post-footer-label">Tags</p>
+					<div class="taxonomy-row">
+						{post.data.tags.map((tag) => (
+							<a class="pill-link" href={`/tags/${slugify(tag)}/`}>
+								#{tag}
+							</a>
+						))}
+					</div>
+				</footer>
+			)
+		}
+
+		{
+			(prevPost || nextPost) && (
+				<nav class="post-nav" aria-label="Post navigation" data-pagefind-ignore>
+					{prevPost ? (
+						<a class="post-nav-link prev" href={getPostUrl(prevPost)}>
+							<span class="post-nav-dir">&larr; Older</span>
+							<span class="post-nav-title">{prevPost.data.title}</span>
+						</a>
+					) : (
+						<span />
+					)}
+					{nextPost && (
+						<a class="post-nav-link next" href={getPostUrl(nextPost)}>
+							<span class="post-nav-dir">Newer &rarr;</span>
+							<span class="post-nav-title">{nextPost.data.title}</span>
+						</a>
+					)}
+				</nav>
+			)
+		}
+	</article>
+</BaseLayout>

@@ -1,0 +1,42 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+---
+
+<BaseLayout title="Search" description="Search all posts and pages on joshuahoover.com.">
+	<header class="page-header">
+		<p class="section-label" style="margin-bottom: 0.35rem;">Search</p>
+		<h1 class="page-title">Find a post</h1>
+		<p class="page-subtitle">Fast, client-side search across the entire archive.</p>
+	</header>
+
+	<div class="search-shell">
+		<div id="search"></div>
+		<noscript>
+			<p style="color: var(--muted);">
+				Search requires JavaScript. You can also browse the <a href="/archive/">archive</a> or{' '}
+				<a href="/categories/">topics</a>.
+			</p>
+		</noscript>
+	</div>
+
+	<link href="/pagefind/pagefind-ui.css" rel="stylesheet" />
+	<script src="/pagefind/pagefind-ui.js" is:inline></script>
+	<script is:inline>
+		window.addEventListener('DOMContentLoaded', () => {
+			if (typeof PagefindUI === 'undefined') {
+				const target = document.getElementById('search');
+				if (target) {
+					target.innerHTML =
+						'<p style="color: var(--muted);">Search index is generated during <code>npm run build</code>.</p>';
+				}
+				return;
+			}
+			new PagefindUI({
+				element: '#search',
+				showSubResults: true,
+				showImages: false,
+				autofocus: true,
+			});
+		});
+	</script>
+</BaseLayout>

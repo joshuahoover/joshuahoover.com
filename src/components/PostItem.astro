@@ -1,0 +1,47 @@
+---
+import {
+	formatDate,
+	getExcerpt,
+	getPostUrl,
+	getReadingTime,
+	slugify,
+	type Post,
+} from '../lib/posts';
+
+interface Props {
+	post: Post;
+}
+
+const { post } = Astro.props;
+const url = getPostUrl(post);
+const excerpt = getExcerpt(post);
+const readingTime = getReadingTime(post.body);
+---
+
+<li class="post-item">
+	<article>
+		<div class="post-meta">
+			<time datetime={post.data.pubDate.toISOString()}>{formatDate(post.data.pubDate)}</time>
+			<span aria-hidden="true">&middot;</span>
+			<span>{readingTime} min read</span>
+		</div>
+
+		<h2 class="post-item-title">
+			<a href={url}>{post.data.title}</a>
+		</h2>
+
+		{excerpt && <p class="post-excerpt">{excerpt}</p>}
+
+		{
+			post.data.categories.length > 0 && (
+				<div class="taxonomy-row">
+					{post.data.categories.map((cat) => (
+						<a class="pill-link" href={`/categories/${slugify(cat)}/`}>
+							{cat}
+						</a>
+					))}
+				</div>
+			)
+		}
+	</article>
+</li>

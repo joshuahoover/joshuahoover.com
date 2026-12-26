@@ -1,0 +1,45 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { formatShortDate, getPostUrl, getPublishedPosts, groupPostsByYear } from '../../lib/posts';
+
+const posts = await getPublishedPosts();
+const groups = groupPostsByYear(posts);
+---
+
+<BaseLayout
+	title="Archive"
+	description={`All ${posts.length} posts published on joshuahoover.com, grouped by year.`}
+>
+	<header class="page-header">
+		<p class="section-label" style="margin-bottom: 0.35rem;">Archive</p>
+		<h1 class="page-title">All writing</h1>
+		<p class="page-subtitle">
+			{posts.length} {posts.length === 1 ? 'post' : 'posts'} grouped by year.
+		</p>
+	</header>
+
+	{
+		groups.map(({ year, posts: yearPosts }) => (
+			<section class="archive-year-group" aria-labelledby={`year-${year}`}>
+				<h2 id={`year-${year}`} class="archive-year">
+					<span>{year}</span>
+					<span class="archive-year-count">
+						{yearPosts.length} {yearPosts.length === 1 ? 'post' : 'posts'}
+					</span>
+				</h2>
+				<ul class="archive-list">
+					{yearPosts.map((post) => (
+						<li class="archive-row">
+							<time class="archive-date" datetime={post.data.pubDate.toISOString()}>
+								{formatShortDate(post.data.pubDate)}
+							</time>
+							<a class="archive-link" href={getPostUrl(post)}>
+								{post.data.title}
+							</a>
+						</li>
+					))}
+				</ul>
+			</section>
+		))
+	}
+</BaseLayout>
