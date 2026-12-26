@@ -87,20 +87,57 @@ export function groupPostsByYear(posts: Post[]): Array<{ year: number; posts: Po
 		.map(([year, items]) => ({ year, posts: items }));
 }
 
-export function getExcerpt(post: Post, maxLength = 210): string {
-	if (post.data.description && post.data.description.trim()) {
-		return post.data.description.trim();
-	}
-	const raw = (post.body ?? '')
+export function stripMarkdown(input: string): string {
+	return input
 		.replace(/^>+\s?/gm, '')
 		.replace(/```[\s\S]*?```/g, '')
 		.replace(/`([^`]+)`/g, '$1')
-		.replace(/!\[[^\]]*\]\([^)]*\)/g, '')
+		// Linked images: [![alt](img "title")](href "title")
+		.replace(/\[!\[[^\]]*\]\([^)]*\)\]\([^)]*\)/g, ' ')
+		// Standalone images: ![alt](img "title")
+		.replace(/!\[[^\]]*\]\([^)]*\)/g, ' ')
+		// Empty links left behind after stripping images: [](href "title")
+		.replace(/\[\s*\]\([^)]*\)/g, ' ')
+		// Regular markdown links: [label](href)
 		.replace(/\[([^\]]+)\]\([^)]*\)/g, '$1')
+		// Unclosed trailing empty link fragments from truncated descriptions
+		.replace(/\[\s*\]\([^)]*$/g, ' ')
+		// WordPress captions/shortcodes
+		.replace(/\[\/?[a-z_-]+[^\]]*\]/gi, ' ')
 		.replace(/[#*_~]+/g, '')
 		.replace(/<[^>]+>/g, ' ')
 		.replace(/\s+/g, ' ')
 		.trim();
+}
+
+export function getFirstImage(post: Post): { src: string; alt: string } | null {
+	const body = post.body ?? '';
+	// Match Markdown image: ![alt](url "optional title")
+	const mdMatch = body.match(/!\[([^\]]*)\]\(([^\s)"]+)(?:\s+"[^"]*")?\)/);
+	if (mdMatch) {
+		return {
+			src: mdMatch[2],
+			alt: mdMatch[1].trim() || post.data.title,
+		};
+	}
+	// Fallback: HTML <img> tag
+	const htmlMatch = body.match(/<img[^>]+src=["']([^"']+)["'][^>]*>/i);
+	if (htmlMatch) {
+		const altMatch = htmlMatch[0].match(/alt=["']([^"']*)["']/i);
+		return {
+			src: htmlMatch[1],
+			alt: altMatch?.[1]?.trim() || post.data.title,
+		};
+	}
+	return null;
+}
+
+export function getExcerpt(post: Post, maxLength = 210): string {
+	// If description contains leftover markdown link/image syntax, derive a clean excerpt from body
+	const rawDesc = post.data.description?.trim() ?? '';
+	const descHasArtifacts = /\[\s*\]\(|!\[/.test(rawDesc);
+	const source = !rawDesc || descHasArtifacts ? (post.body ?? '') : rawDesc;
+	const raw = stripMarkdown(source);
 	if (raw.length <= maxLength) return raw;
 	return `${raw.slice(0, maxLength).replace(/\s+\S*$/, '')}…`;
 }

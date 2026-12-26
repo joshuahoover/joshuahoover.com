@@ -279,6 +279,39 @@ main {
 	border-bottom: none;
 }
 
+.post-item-article.has-thumb {
+	display: grid;
+	grid-template-columns: 1fr 96px;
+	gap: 1.35rem;
+	align-items: start;
+}
+
+.post-item-body {
+	min-width: 0;
+}
+
+.post-thumb-link {
+	display: block;
+	margin-top: 0.25rem;
+	border-radius: var(--radius-sm);
+	overflow: hidden;
+	border: 1px solid var(--border);
+	background: var(--bg-subtle);
+	transition: border-color 0.15s ease, transform 0.15s ease;
+}
+
+.post-thumb-link:hover {
+	border-color: var(--accent);
+	transform: translateY(-1px);
+}
+
+.post-thumb {
+	display: block;
+	width: 96px;
+	height: 96px;
+	object-fit: cover;
+}
+
 .post-meta {
 	display: flex;
 	align-items: center;
@@ -741,5 +774,15 @@ main {
 	.post-nav-link.next {
 		text-align: left;
 		grid-column: 1;
+	}
+
+	.post-item-article.has-thumb {
+		grid-template-columns: 1fr 76px;
+		gap: 1rem;
+	}
+
+	.post-thumb {
+		width: 76px;
+		height: 76px;
 	}
 }

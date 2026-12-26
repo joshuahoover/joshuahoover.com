@@ -166,7 +166,9 @@ function buildDescription(excerptRaw, markdownBody) {
 	const plain = markdownBody
 		.replace(/^>+\s?/gm, '')
 		.replace(/```[\s\S]*?```/g, '')
-		.replace(/!\[[^\]]*\]\([^)]*\)/g, '')
+		.replace(/\[!\[[^\]]*\]\([^)]*\)\]\([^)]*\)/g, ' ')
+		.replace(/!\[[^\]]*\]\([^)]*\)/g, ' ')
+		.replace(/\[\s*\]\([^)]*\)/g, ' ')
 		.replace(/\[([^\]]+)\]\([^)]*\)/g, '$1')
 		.replace(/[#*_`~]+/g, '')
 		.replace(/\s+/g, ' ')
