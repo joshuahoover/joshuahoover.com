@@ -8,6 +8,7 @@ interface Props {
 	type?: 'website' | 'article';
 	pubDate?: Date;
 	canonicalUrl?: string;
+	markdownUrl?: string;
 }
 
 const {
@@ -16,6 +17,7 @@ const {
 	type = 'website',
 	pubDate,
 	canonicalUrl,
+	markdownUrl,
 } = Astro.props;
 
 const pageTitle = title ? `${title} — ${SITE_TITLE}` : `${SITE_TITLE} — ${SITE_DESCRIPTION}`;
@@ -43,6 +45,22 @@ function isActive(href: string): boolean {
 			title={SITE_TITLE}
 			href={new URL('/rss.xml', Astro.site)}
 		/>
+		<link
+			rel="alternate"
+			type="text/plain"
+			title="LLMs.txt"
+			href={new URL('/llms.txt', Astro.site)}
+		/>
+		{
+			markdownUrl && (
+				<link
+					rel="alternate"
+					type="text/markdown"
+					title={`${title ?? SITE_TITLE} (Markdown)`}
+					href={new URL(markdownUrl, Astro.site)}
+				/>
+			)
+		}
 		<link rel="icon" href="/favicon.ico" sizes="48x48" />
 		<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
 		<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
@@ -168,6 +186,7 @@ function isActive(href: string): boolean {
 					<a href="/tags/">Tags</a>
 					<a href="/search/">Search</a>
 					<a href="/rss.xml">RSS</a>
+					<a href="/llms.txt">LLMs</a>
 				</div>
 			</div>
 		</footer>

@@ -1,8 +1,6 @@
 ---
-import { SITE_AUTHOR, SITE_DESCRIPTION, SITE_TITLE } from '../consts';
+import { LINKEDIN_URL, SITE_AUTHOR, SITE_DESCRIPTION, SITE_TITLE, STRAVA_URL } from '../consts';
 
-const LINKEDIN_URL = 'https://www.linkedin.com/in/joshuahoover';
-const STRAVA_URL = 'https://strava.app.link/JbnJWUCYb9b';
 const canonical = new URL('/', Astro.site).toString();
 ---
 
@@ -20,6 +18,18 @@ const canonical = new URL('/', Astro.site).toString();
 			type="application/rss+xml"
 			title={SITE_TITLE}
 			href={new URL('/rss.xml', Astro.site)}
+		/>
+		<link
+			rel="alternate"
+			type="text/plain"
+			title="LLMs.txt"
+			href={new URL('/llms.txt', Astro.site)}
+		/>
+		<link
+			rel="alternate"
+			type="text/markdown"
+			title={`${SITE_TITLE} (Markdown)`}
+			href={new URL('/index.md', Astro.site)}
 		/>
 		<link rel="icon" href="/favicon.ico" sizes="48x48" />
 		<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />

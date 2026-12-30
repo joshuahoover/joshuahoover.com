@@ -1,6 +1,7 @@
 ---
 import { render } from 'astro:content';
 import BaseLayout from '../layouts/BaseLayout.astro';
+import { getPostMarkdownUrl } from '../lib/llms';
 import {
 	formatDate,
 	getExcerpt,
@@ -41,6 +42,7 @@ const description = getExcerpt(post, 160);
 	description={description}
 	type="article"
 	pubDate={post.data.pubDate}
+	markdownUrl={getPostMarkdownUrl(post)}
 >
 	<article data-pagefind-body>
 		<header class="page-header">

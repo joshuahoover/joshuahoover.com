@@ -9,7 +9,8 @@ Personal blog migrated from WordPress to **Astro** and deployed on **Cloudflare*
 - Chronological archive (`/archive/`), and categories & tags (`/categories/`, `/tags/`)
 - Client-side search powered by **Pagefind** (`/search/`)
 - RSS feed (`/rss.xml`) with automatic `/feed/` → `/rss.xml` redirect
-- XML sitemap (`/sitemap-index.xml`)
+- XML sitemap (`/sitemap-index.xml`) and `robots.txt` (`/robots.txt`)
+- LLM-friendly site map and Markdown views (`/llms.txt`, `/llms-full.txt`, and `.md` endpoints for every post and index page), generated automatically on every build
 - Automated Cloudflare deployment via GitHub Actions (`.github/workflows/deploy.yml`)
 
 ## Migrating Your WordPress Export

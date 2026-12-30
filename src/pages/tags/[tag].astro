@@ -11,6 +11,7 @@ export async function getStaticPaths() {
 		params: { tag: tag.slug },
 		props: {
 			tagName: tag.name,
+			tagSlug: tag.slug,
 			posts: posts.filter((post) => post.data.tags.some((t) => slugify(t) === tag.slug)),
 		},
 	}));
@@ -18,13 +19,18 @@ export async function getStaticPaths() {
 
 interface Props {
 	tagName: string;
+	tagSlug: string;
 	posts: Post[];
 }
 
-const { tagName, posts } = Astro.props;
+const { tagName, tagSlug, posts } = Astro.props;
 ---
 
-<BaseLayout title={`#${tagName}`} description={`Posts tagged #${tagName}.`}>
+<BaseLayout
+	title={`#${tagName}`}
+	description={`Posts tagged #${tagName}.`}
+	markdownUrl={`/tags/${tagSlug}.md`}
+>
 	<header class="page-header">
 		<p class="section-label" style="margin-bottom: 0.35rem;">
 			<a href="/tags/" style="color: inherit; text-decoration: none;">Tags</a>

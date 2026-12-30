@@ -1,0 +1,9 @@
+# Allow all crawlers and AI agents
+User-agent: *
+Allow: /
+
+Sitemap: https://joshuahoover.com/sitemap-index.xml
+
+# LLM-friendly index and full content
+# https://joshuahoover.com/llms.txt
+# https://joshuahoover.com/llms-full.txt

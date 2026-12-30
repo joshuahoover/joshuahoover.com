@@ -11,6 +11,7 @@ export async function getStaticPaths() {
 		params: { category: cat.slug },
 		props: {
 			categoryName: cat.name,
+			categorySlug: cat.slug,
 			posts: posts.filter((post) => post.data.categories.some((c) => slugify(c) === cat.slug)),
 		},
 	}));
@@ -18,13 +19,18 @@ export async function getStaticPaths() {
 
 interface Props {
 	categoryName: string;
+	categorySlug: string;
 	posts: Post[];
 }
 
-const { categoryName, posts } = Astro.props;
+const { categoryName, categorySlug, posts } = Astro.props;
 ---
 
-<BaseLayout title={categoryName} description={`Posts filed under ${categoryName}.`}>
+<BaseLayout
+	title={categoryName}
+	description={`Posts filed under ${categoryName}.`}
+	markdownUrl={`/categories/${categorySlug}.md`}
+>
 	<header class="page-header">
 		<p class="section-label" style="margin-bottom: 0.35rem;">
 			<a href="/categories/" style="color: inherit; text-decoration: none;">Topics</a> / Category
